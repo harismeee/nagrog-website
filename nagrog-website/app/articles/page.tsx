@@ -17,8 +17,23 @@ export const metadata: Metadata = {
 export default function ArticlesPage() {
   const articles = getAllArticles();
 
+  const itemListSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: 'Artikel AI Teknologi & Bisnis Indonesia 2026',
+    url: 'https://nagrog.com/articles',
+    numberOfItems: articles.length,
+    itemListElement: articles.map((a, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      url: `https://nagrog.com/articles/${a.slug}`,
+      name: a.title,
+    })),
+  };
+
   return (
     <main className="relative z-10 min-h-screen">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }} />
       <header className="border-b border-ink/20 px-6 py-5 md:px-12">
         <div className="flex items-center justify-between">
           <Link href="/" className="flex items-baseline gap-3">

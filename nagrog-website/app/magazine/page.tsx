@@ -18,8 +18,23 @@ export const metadata: Metadata = {
 export default function MagazinePage() {
   const editions = getAllItems('magazine');
 
+  const itemListSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: 'AI Horizons Magazine — Edisi Harian Indonesia 2026',
+    url: 'https://nagrog.com/magazine',
+    numberOfItems: editions.length,
+    itemListElement: editions.map((e, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      url: `https://nagrog.com/magazine/${e.slug}`,
+      name: e.title,
+    })),
+  };
+
   return (
     <main className="relative z-10 min-h-screen">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }} />
       <Header subtitle="Corp · Magazine" />
 
       <section className="px-6 py-16 md:px-12 md:py-24">

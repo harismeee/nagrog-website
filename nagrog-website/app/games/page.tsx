@@ -18,8 +18,23 @@ export const metadata: Metadata = {
 export default function GamesPage() {
   const games = getAllItems('games');
 
+  const itemListSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: 'Game Concept Mobile Indonesia 2026',
+    url: 'https://nagrog.com/games',
+    numberOfItems: games.length,
+    itemListElement: games.map((g, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      url: `https://nagrog.com/games/${g.slug}`,
+      name: g.title,
+    })),
+  };
+
   return (
     <main className="relative z-10 min-h-screen">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }} />
       <Header subtitle="Corp · Games" />
 
       <section className="px-6 py-16 md:px-12 md:py-24">

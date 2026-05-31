@@ -18,8 +18,23 @@ export const metadata: Metadata = {
 export default function ComicsPage() {
   const comics = getAllItems('comics');
 
+  const itemListSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: 'Komik AI Original Indonesia 2026',
+    url: 'https://nagrog.com/comics',
+    numberOfItems: comics.length,
+    itemListElement: comics.map((c, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      url: `https://nagrog.com/comics/${c.slug}`,
+      name: c.title,
+    })),
+  };
+
   return (
     <main className="relative z-10 min-h-screen">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }} />
       <Header subtitle="Corp · Comics" />
 
       <section className="px-6 py-16 md:px-12 md:py-24">
