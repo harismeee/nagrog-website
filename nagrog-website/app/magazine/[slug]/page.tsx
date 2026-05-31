@@ -48,6 +48,10 @@ export default async function MagazineDetailPage({ params }: { params: Promise<{
     image: `${SITE_URL}/og-image.png`,
     datePublished: `${item.date}T01:00:00+07:00`,
     ...(item.edition ? { issueNumber: item.edition } : {}),
+    dateModified: `${item.date}T01:00:00+07:00`,
+    ...(item.primaryKeyword && {
+      keywords: [item.primaryKeyword, ...(item.secondaryKeywords || [])].join(', '),
+    }),
     author: { '@type': 'Organization', name: 'Nagrog Corp AI Editorial', url: SITE_URL },
     publisher: {
       '@type': 'Organization',

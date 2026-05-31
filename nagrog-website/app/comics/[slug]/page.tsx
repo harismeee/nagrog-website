@@ -55,6 +55,10 @@ export default async function ComicDetailPage({ params }: { params: Promise<{ sl
       logo: { '@type': 'ImageObject', url: `${SITE_URL}/logo.png` },
     },
     genre: item.genre || 'Comic',
+    dateModified: `${item.date}T01:00:00+07:00`,
+    ...(item.primaryKeyword && {
+      keywords: [item.primaryKeyword, ...(item.secondaryKeywords || [])].join(', '),
+    }),
     url: `${SITE_URL}/comics/${slug}`,
     mainEntityOfPage: { '@type': 'WebPage', '@id': `${SITE_URL}/comics/${slug}` },
   };

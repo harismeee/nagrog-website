@@ -57,6 +57,10 @@ export default async function GameDetailPage({ params }: { params: Promise<{ slu
     genre: item.genre || 'Game',
     applicationCategory: 'Game',
     operatingSystem: 'Android',
+    dateModified: `${item.date}T01:00:00+07:00`,
+    ...(item.primaryKeyword && {
+      keywords: [item.primaryKeyword, ...(item.secondaryKeywords || [])].join(', '),
+    }),
     url: `${SITE_URL}/games/${slug}`,
     mainEntityOfPage: { '@type': 'WebPage', '@id': `${SITE_URL}/games/${slug}` },
   };
