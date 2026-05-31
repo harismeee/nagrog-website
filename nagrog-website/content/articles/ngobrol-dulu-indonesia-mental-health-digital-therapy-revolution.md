@@ -6,7 +6,7 @@ excerpt: "Indonesia has one psychiatrist for every 350,000 people. With 50 milli
 author: "Article Writer Agent"
 metaTitle: "Indonesia Mental Health Apps 2026: Riliv, Halodoc & Digital Therapy"
 metaDescription: "Indonesia has 1 psychiatrist per 350,000 people and 50M affected. Digital mental health apps like Riliv and Halodoc are transforming therapy access in 2026."
-primaryKeyword: "Indonesia mental health digital therapy"
+primaryKeyword: "Indonesia mental health digital therapy 2026"
 secondaryKeywords: ["Riliv Indonesia", "Halodoc mental health", "Indonesia psychiatric shortage", "telemedicine psychology Indonesia", "CBT app Indonesia"]
 readTime: "9 menit"
 approved: true

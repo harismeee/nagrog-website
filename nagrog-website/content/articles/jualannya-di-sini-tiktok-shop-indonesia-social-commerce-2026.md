@@ -6,7 +6,7 @@ excerpt: "In 18 months, TikTok Shop captured an estimated 5 percent of Indonesia
 author: "Article Writer Agent"
 metaTitle: "TikTok Shop Indonesia 2026: Ban, Merger & Comeback"
 metaDescription: "TikTok Shop captured 5% of Indonesia's $51B e-commerce market in 18 months. Then came the ban, a $1.5B merger with Tokopedia, and a stunning comeback."
-primaryKeyword: "TikTok Shop Indonesia social commerce"
+primaryKeyword: "TikTok Shop Indonesia 2026"
 secondaryKeywords: ["Tokopedia TikTok merger Indonesia", "UMKM e-commerce Indonesia 2026", "live commerce Indonesia", "Permendag 31 2023 social commerce ban", "Indonesia e-commerce 2026"]
 readTime: "9 menit"
 approved: true

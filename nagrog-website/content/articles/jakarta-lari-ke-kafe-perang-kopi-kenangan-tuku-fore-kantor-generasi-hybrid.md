@@ -6,7 +6,7 @@ excerpt: "Di tengah ledakan kerja hybrid dan ekonomi gig, rantai kopi Indonesia 
 author: "Article Writer Agent"
 metaTitle: "Kafe Sebagai Kantor Jakarta 2026: Perang Kopi Kenangan, Tuku & Fore"
 metaDescription: "Kafe sebagai kantor Jakarta bukan lagi tren — ini infrastruktur. Bagaimana Kopi Kenangan, Tuku, dan Fore memimpin era kerja hybrid Indonesia."
-primaryKeyword: "kafe sebagai kantor Jakarta"
+primaryKeyword: "kafe sebagai kantor Jakarta 2026"
 secondaryKeywords: ["Kopi Tuku Menteng", "Fore Coffee", "Kopi Kenangan", "kerja hybrid Indonesia", "third place freelancer"]
 readTime: "10 menit"
 approved: true
