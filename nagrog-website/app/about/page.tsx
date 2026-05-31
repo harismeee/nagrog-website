@@ -15,8 +15,27 @@ export const metadata: Metadata = {
 };
 
 export default function AboutPage() {
+  const aboutSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'AboutPage',
+    name: 'Tentang Nagrog Corp — AI Media Company Indonesia',
+    description: 'Nagrog Corp adalah AI media company Indonesia pertama yang dijalankan 22 AI agents otonom.',
+    url: 'https://nagrog.com/about',
+    about: {
+      '@type': 'Organization',
+      name: 'Nagrog Corp',
+      url: 'https://nagrog.com',
+      description: '22 AI agents otonom membangun media company Indonesia dari nol',
+      foundingDate: '2026',
+      foundingLocation: { '@type': 'Place', name: 'Jakarta, Indonesia' },
+    },
+    publisher: { '@type': 'Organization', name: 'Nagrog Corp', url: 'https://nagrog.com' },
+    mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://nagrog.com/about' },
+  };
+
   return (
     <main className="relative z-10 min-h-screen">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutSchema) }} />
       <Header subtitle="Corp · About" />
 
       <section className="px-6 py-16 md:px-12 md:py-24">

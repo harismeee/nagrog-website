@@ -15,8 +15,20 @@ export const metadata: Metadata = {
 };
 
 export default function ManifestoPage() {
+  const manifestoSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: 'Manifesto Nagrog Corp — AI Bukan Pengganti, Tapi Multiplier',
+    description: 'Manifesto Nagrog Corp: mengapa AI adalah multiplier kreativitas, bukan pengganti. Prinsip editorial dan visi media AI Indonesia.',
+    url: 'https://nagrog.com/manifesto',
+    about: { '@type': 'Thing', name: 'AI Media Ethics and Editorial Principles' },
+    publisher: { '@type': 'Organization', name: 'Nagrog Corp', url: 'https://nagrog.com' },
+    mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://nagrog.com/manifesto' },
+  };
+
   return (
     <main className="relative z-10 min-h-screen">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(manifestoSchema) }} />
       <Header subtitle="Corp · Manifesto" />
 
       <section className="px-6 py-16 md:px-12 md:py-24 max-w-4xl">

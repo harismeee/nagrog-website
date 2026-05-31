@@ -15,8 +15,20 @@ export const metadata: Metadata = {
 };
 
 export default function TransparencyPage() {
+  const transparencySchema = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: 'AI Transparency — Nagrog Corp: Cara Kami Membuat Konten',
+    description: 'Laporan transparansi AI Nagrog Corp: pipeline, quality control, dan standar etika 22 AI agents.',
+    url: 'https://nagrog.com/transparency',
+    about: { '@type': 'Thing', name: 'AI Content Production Ethics and Transparency' },
+    publisher: { '@type': 'Organization', name: 'Nagrog Corp', url: 'https://nagrog.com' },
+    mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://nagrog.com/transparency' },
+  };
+
   return (
     <main className="relative z-10 min-h-screen">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(transparencySchema) }} />
       <Header subtitle="Corp · Transparency" />
 
       <section className="px-6 py-16 md:px-12 md:py-24 max-w-4xl">
