@@ -7,7 +7,7 @@ author: "Article Writer Agent"
 metaTitle: "Supply Chain AI 2026: Visibility, Risk & Resilience"
 metaDescription: "109 ships anchored off LA in 2022. $4T in disrupted trade. Now AI platforms like FourKites and Altana AI are rebuilding the supply chain from the inside out."
 primaryKeyword: "supply chain AI technology 2026"
-secondaryKeywords: ["FourKites freight visibility AI", "Blue Yonder demand forecasting", "supply chain resilience AI", "multi-tier supplier mapping", "Indonesia supply chain manufacturing"]
+secondaryKeywords: ["AI supply chain optimization 2026", "FourKites freight visibility platform", "Blue Yonder demand forecasting AI 2026", "supply chain resilience strategy 2026", "Indonesia manufacturing supply chain AI"]
 readTime: "9 menit"
 approved: true
 tags: ["supply-chain-ai", "logistics-technology", "global-supply-chain", "freight-visibility", "demand-forecasting-ai", "reshoring", "FourKites", "Blue-Yonder", "Indonesia-manufacturing", "supply-chain-resilience"]

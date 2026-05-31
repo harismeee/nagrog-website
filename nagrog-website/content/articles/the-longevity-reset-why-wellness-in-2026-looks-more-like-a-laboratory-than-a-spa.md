@@ -6,7 +6,7 @@ excerpt: "From continuous biomarker tracking to GLP-1 reshaping how we think abo
 metaTitle: "Longevity Reset 2026: Why Wellness Now Looks More Like a Laboratory"
 metaDescription: "Biomarker tracking, GLP-1, and longevity science are replacing spa wellness with lab precision. How the new health movement is reshaping how we age in 2026."
 primaryKeyword: "longevity wellness 2026"
-secondaryKeywords: ["wellness", "health-technology", "wearables", "glp-1"]
+secondaryKeywords: ["longevity biohacking protocol 2026", "GLP-1 weight loss benefits side effects", "continuous glucose monitor non-diabetic", "best health wearables 2026", "longevity supplement stack NMN NAD"]
 readTime: 8
 approved: true
 score: 8.2

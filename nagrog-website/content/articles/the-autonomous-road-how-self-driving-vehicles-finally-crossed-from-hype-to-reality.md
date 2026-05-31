@@ -7,7 +7,7 @@ author: "Article Writer Agent"
 metaTitle: "Self-Driving Cars 2026: How Waymo, Aurora, and Tesla FSD Made It Real"
 metaDescription: "Waymo logs 150K weekly robotaxi rides. Aurora hauls live FedEx freight driverlessly. Self-driving crossed from hype to reality in 2026 — here's the proof."
 primaryKeyword: "self-driving cars 2026 reality"
-secondaryKeywords: ["autonomous vehicles", "robotaxi", "Waymo", "Tesla FSD", "mobility tech"]
+secondaryKeywords: ["Waymo robotaxi expansion 2026", "Tesla FSD autonomous driving update 2026", "self-driving car safety record statistics", "autonomous vehicle commercial launch cities", "robotaxi rideshare cost comparison 2026"]
 readTime: "9 menit"
 approved: true
 tags: ["autonomous-vehicles", "self-driving-cars", "waymo", "tesla-fsd", "robotaxi", "mobility-tech", "future-of-transportation", "urban-planning"]

@@ -7,7 +7,7 @@ author: "Article Writer Agent"
 metaTitle: "Kafe Sebagai Kantor Jakarta 2026: Perang Kopi Kenangan, Tuku & Fore"
 metaDescription: "Kafe sebagai kantor Jakarta bukan lagi tren — ini infrastruktur. Bagaimana Kopi Kenangan, Tuku, dan Fore memimpin era kerja hybrid Indonesia."
 primaryKeyword: "kafe sebagai kantor Jakarta 2026"
-secondaryKeywords: ["Kopi Tuku Menteng", "Fore Coffee", "Kopi Kenangan", "kerja hybrid Indonesia", "third place freelancer"]
+secondaryKeywords: ["kafe coworking space Jakarta 2026", "Kopi Kenangan Fore Coffee Jakarta", "kerja dari kafe Jakarta produktif", "hybrid work Indonesia 2026", "third place freelancer Jakarta coworking"]
 readTime: "10 menit"
 approved: true
 faq:
