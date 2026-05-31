@@ -12,15 +12,15 @@ readTime: "8 menit"
 approved: true
 tags: ["lifestyle", "digital-minimalism", "slow-tech", "wellness", "dumbphone", "consumer-trends", "attention-economy", "wellbeing"]
 faq:
-  - question: "What should you know about a generation putting the phone down?"
+  - question: "Why are young people cutting back on smartphone use in 2026?"
     answer: "Walk through any cafe in Brooklyn, Berlin, or Bangkok in 2026 and you will see something that would have been almost unimaginable five years ago: tables of people in their twenties reading paperback books, scribbling in dot-grid notebooks, and â€” most striking of all â€” using small, plastic phones that cannot run a single social media app. The."
-  - question: "What is The Paper Renaissance?"
+  - question: "Why are paper notebooks and analog tools making a commercial comeback?"
     answer: "Nowhere is the slow-tech turn more visible than in the resurgence of analog productivity tools. The category that was supposed to have been killed by the smartphone â€” paper planners, journals, and notebooks â€” is in the middle of an unmistakable revival."
-  - question: "What is The Rise of the Analog Hour?"
+  - question: "What is the analog hour trend and how are people deliberately disconnecting from technology?"
     answer: "Beyond products, slow tech has become a service category and even an urban planning trend. Restaurants, bars, and coworking spaces in major cities are designating phone-free hours or even phone-free zones, with locked pouches at the door or visible 'analog only' signage."
-  - question: "What should you know about children, schools, and the smartphone reckoning?"
+  - question: "Should smartphones be banned in schools?"
     answer: "If there is a single domain in which the slow tech movement has crossed from cultural mood into hard policy, it is education. Following the publication of Jonathan Haidt's 'The Anxious Generation' in 2024 and a parallel wave of academic research, dozens of jurisdictions across the United States, Europe, and Asia have introduced bans or strict."
-  - question: "What is The Cost of Friction, and Why People Will Pay for It?"
+  - question: "Why are people paying more for deliberately slower, low-tech experiences?"
     answer: "What is most striking about the slow tech backlash is what it implies about consumer psychology in a saturated digital economy. For most of the past two decades, the dominant assumption in product design has been that friction is bad and should be removed wherever possible."
 ---
 

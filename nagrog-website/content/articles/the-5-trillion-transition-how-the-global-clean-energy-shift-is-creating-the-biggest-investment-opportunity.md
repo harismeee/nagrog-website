@@ -12,15 +12,15 @@ readTime: "9 menit"
 approved: true
 tags: ["clean-energy", "energy-transition", "climate-investment", "solar-power", "batteries", "green-hydrogen", "esg", "business"]
 faq:
-  - question: "What is The Capital Has Already Moved?"
+  - question: "How much capital has shifted into clean energy investment globally?"
     answer: "The first thing to understand about the global energy transition is that it is no longer a future event. The capital reallocation has been underway for a decade and reached a decisive threshold in 2023 when, for the first time, global investment in clean energy surpassed $1 trillion in a single year â€” exceeding investment in fossil fuel supply."
-  - question: "What should you know about solar's stunning cost collapse?"
+  - question: "How much has the cost of solar energy fallen in the last decade?"
     answer: "No single technology story better captures the energy transition than the cost trajectory of solar photovoltaics. In 2010, the global average levelized cost of electricity from utility-scale solar was approximately $350 per megawatt-hour â€” expensive by almost any comparison, viable only with substantial subsidies, and dismissed by mainstream."
-  - question: "What should you know about batteries, storage, and the missing piece?"
+  - question: "Why is energy storage the biggest unsolved problem in the clean energy transition?"
     answer: "The central challenge of a renewable-dominated electricity system is intermittency. Solar doesn't generate power at night."
-  - question: "Where the Smart Money Is Going?"
+  - question: "Which clean energy sectors attract the most institutional investment in 2026?"
     answer: "The investment landscape for the energy transition has evolved rapidly from a category dominated by government subsidies and development bank financing into one where private capital â€” institutional, venture, private equity, and corporate â€” is the dominant force. Climate-focused venture capital investment reached $70 billion globally in 2023."
-  - question: "What is The Risks That Don't Show Up in the Pitch Deck?"
+  - question: "What are the hidden risks in clean energy investments?"
     answer: "The energy transition investment opportunity is real, but it is not without substantial risks that deserve clear-eyed assessment alongside the growth narrative. The most acute near-term risk is policy â€” specifically, the dependence of clean energy economics on a policy environment that has proven susceptible to reversal."
 ---
 

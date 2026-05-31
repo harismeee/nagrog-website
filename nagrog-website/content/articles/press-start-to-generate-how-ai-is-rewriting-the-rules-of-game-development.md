@@ -12,13 +12,13 @@ readTime: "9 menit"
 approved: true
 tags: ["generative-ai", "game-development", "artificial-intelligence", "indie-games", "game-design", "creative-technology", "labor-and-ai", "procedural-generation"]
 faq:
-  - question: "What should you know about a new player has entered the game?"
+  - question: "How is AI changing the game development industry in 2026?"
     answer: "For decades, video game development has been one of the most labor-intensive creative endeavors in the entertainment industry. A blockbuster title can take hundreds of developers five or more years to produce, with budgets that rival Hollywood films."
   - question: "What is words on demand and how does it relate to transforming narrative and dialogue?"
     answer: "Narrative design has long been one of game development's most underappreciated bottlenecks. A single major role-playing game might require tens of thousands of lines of dialogue, spanning companion banter, quest exposition, ambient world-building, and branching player choices."
   - question: "What is code and quality and how does it relate to ai as the developer's copilot?"
     answer: "Beyond art and narrative, generative AI is making significant inroads into the engineering side of game development. GitHub Copilot, powered by OpenAI's Codex model, has been adopted by thousands of game programmers who use it to autocomplete functions, debug logic, and generate boilerplate code at speeds that compress development cycles."
-  - question: "What is the human cost and how does it relate to labor, ethics, and the industry's reckoning?"
+  - question: "How many game development jobs has AI automation eliminated?"
     answer: "The efficiencies that generative AI promises are not arriving without friction. The games industry is already in the midst of a painful contraction, with major studios including Microsoft, Sony, and EA having announced significant layoffs in recent years."
   - question: "What Comes Next: The Road Ahead for AI and Games?"
     answer: "Looking forward, the integration of generative AI into game development appears not just likely but inevitable. The questions that remain are not whether AI will be used, but how deeply it will penetrate the creative process, who will own and regulate the tools, and how the industry will negotiate the human dimensions of this technological shift."

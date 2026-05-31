@@ -12,15 +12,15 @@ readTime: "8 menit"
 approved: true
 tags: ["sleep", "wellness", "public-health", "sleep-technology", "cbt-i", "wearables", "insomnia", "lifestyle"]
 faq:
-  - question: "What is The Great Sleep Collapse?"
+  - question: "Why are people sleeping worse today than previous generations?"
     answer: "Americans sleep an average of 6.8 hours per night, down from 7.9 hours in 1942 according to Gallup tracking data â€” a reduction of over an hour per night in less than a century, representing one of the largest behavioral shifts in modern public health history. The United Kingdom's sleep average sits at 6.4 hours."
   - question: "What Sleep Deprivation Actually Does to the Body and Brain?"
     answer: "The physiological consequences of chronic sleep restriction are profound and affect virtually every organ system in the human body. The cardiovascular system is among the most severely affected."
-  - question: "What is The Wearable Revolution and What It Has Taught Us?"
+  - question: "What have sleep tracking wearables revealed about sleep quality?"
     answer: "The proliferation of consumer sleep-tracking devices over the past decade has produced a paradox: never in human history have so many people had access to objective data about their own sleep architecture, and yet sleep quality across the tracked population has not meaningfully improved. The Oura Ring, which monitors heart rate variability, skin."
   - question: "What is cbt-i and how does it relate to the therapy that works, and almost nobody knows about it?"
     answer: "Cognitive Behavioral Therapy for Insomnia, abbreviated CBT-I, is the most effective treatment available for chronic insomnia â€” more effective than any sleeping medication in head-to-head trials, with durable results that persist after treatment ends, without the dependency, tolerance, and cognitive side effects that accompany pharmacological."
-  - question: "What is the business of better sleep and how does it relate to a $100 billion market nobody built for outcomes?"
+  - question: "Why has the $100 billion sleep industry failed to actually improve sleep outcomes?"
     answer: "The global sleep economy is frequently cited at figures between $50 billion and $150 billion, depending on the categories included â€” mattresses and bedding, sleep technology, pharmacological sleep aids, supplements, clinics, apps, and the broader category of sleep-adjacent wellness products. The range illustrates the definitional ambiguity, but."
 ---
 

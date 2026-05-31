@@ -12,15 +12,15 @@ readTime: "9 menit"
 approved: true
 tags: ["artificial-intelligence", "journalism", "media", "misinformation", "newsroom-automation", "deepfakes", "press-freedom", "digital-media"]
 faq:
-  - question: "What should you know about a profession at a crossroads?"
+  - question: "How is AI disrupting the journalism profession in 2026?"
     answer: "Journalism has survived the printing press, the radio, the television, and the internet. Each technological wave forced the profession to adapt, shed old habits, and discover new purposes."
-  - question: "What is the rise of generative ai and how does it relate to a more complex challenge?"
+  - question: "What is the impact of generative AI on newsroom workflows and editorial processes?"
     answer: "The emergence of large language models â€” systems like GPT-4, Claude, and Google's Gemini â€” has introduced a more nuanced and, for many journalists, more troubling dimension to the AI conversation. Unlike earlier automation tools that operated within strict templates, generative AI can produce fluent, contextually rich prose on virtually any."
-  - question: "What is the human element and how does it relate to what algorithms cannot replace?"
+  - question: "What can human journalists do that AI cannot replicate?"
     answer: "Amid the anxiety about automation, it is worth dwelling on what AI genuinely cannot do â€” at least not yet, and perhaps not ever in the ways that matter most. Journalism at its finest is an act of witness."
-  - question: "What should you know about business models, job displacement, and the labor question?"
+  - question: "How many journalism jobs are at risk from AI automation?"
     answer: "The business pressures driving AI adoption in journalism are not abstract. The past two decades have seen newsroom employment in the United States fall by more than half, as classified advertising revenues collapsed and digital advertising dollars migrated to tech platforms rather than publishers."
-  - question: "What should you know about a future worth fighting for?"
+  - question: "What is the future of human journalism in an AI-dominated media landscape?"
     answer: "It would be easy to read the AI story in journalism as a tale of inevitable decline â€” of algorithms slowly consuming a profession already weakened by economic disruption. But that framing misses something important about both journalism and human ingenuity."
 ---
 

@@ -12,15 +12,15 @@ readTime: "9 menit"
 approved: true
 tags: ["artificial-intelligence", "creative-industries", "generative-ai", "music", "film", "visual-art", "copyright", "future-of-work"]
 faq:
-  - question: "What should you know about a new muse in the room?"
+  - question: "How are artists and writers using AI as a creative tool in 2026?"
     answer: "Something unprecedented is happening in the world of human creativity. For the first time in history, the tools artists use are beginning to talk back."
-  - question: "What should you know about hollywood meets the algorithm?"
+  - question: "How is Hollywood using AI for film production and screenwriting?"
     answer: "Few industries illustrate AI's creative incursion more vividly than film and television. The 2023 Hollywood strikes, in which writers and actors walked off the job for months, placed AI squarely at the center of one of the most consequential labor disputes in entertainment history."
-  - question: "What should you know about music, visual art, and the originality question?"
+  - question: "Can AI-generated music and art be considered truly original?"
     answer: "In music, the debate over AI's role has been sharpened by a series of high-profile provocations. When a fake Drake and The Weeknd collaboration, produced entirely by AI, went viral in 2023, it exposed just how porous the boundaries of musical authenticity had become."
-  - question: "What is The Human Artist's Evolving Role?"
+  - question: "What is the role of human artists in an AI-dominated creative industry?"
     answer: "Amid the disruption, a more nuanced picture of the human artist's future is beginning to emerge â€” one that is less about replacement and more about transformation. The most successful creative practitioners of the near future may be those who master what might be called 'AI fluency': the ability to direct, curate, and meaningfully shape AI."
-  - question: "What is the road ahead and how does it relate to collaboration or competition?"
+  - question: "Will AI collaborate with human artists or replace them entirely?"
     answer: "The most honest assessment of AI's future in the creative industries is that it will be neither the utopia of infinite democratized creativity nor the dystopia of mass artistic unemployment â€” but something messier, more contested, and more interesting than either extreme. The technology will continue to improve at a rate that outpaces regulatory."
 ---
 
