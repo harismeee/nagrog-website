@@ -12,15 +12,15 @@ readTime: "9 menit"
 approved: true
 tags: ["nuclear energy", "small modular reactors", "SMR", "clean energy", "energy transition", "climate tech", "future of energy", "TerraPower", "NuScale"]
 faq:
-  - question: "What is The Atom, Reimagined?"
+  - question: "Are small modular reactors safer than traditional nuclear power plants?"
     answer: "For most of the past forty years, nuclear power has been the energy source the world could not quite bring itself to trust. Chernobyl in 1986 and Fukushima in 2011 etched permanent images of catastrophic failure into the public consciousness, and the economics of conventional large-scale reactors -- billion-dollar overruns, decade-long."
-  - question: "What is The Companies Leading the Race?"
+  - question: "Which companies are building small modular reactors in 2026?"
     answer: "The SMR landscape is crowded with competitors, each betting on a different reactor physics and fuel strategy. NuScale Power, a Portland-based company, became the first SMR developer to receive design certification from the U.S. Nuclear Regulatory Commission in 2022 -- a milestone that took years of rigorous review and represents genuine regulatory."
-  - question: "Why the Grid Problem Changes the Calculus?"
+  - question: "Why do utilities need small modular reactors for grid reliability?"
     answer: "To understand why serious energy analysts and major technology companies are paying close attention to SMRs despite their uncertain economics, you have to understand the grid reliability problem that high penetrations of solar and wind are creating. Renewable energy is cheap, zero-carbon, and rapidly scalable -- but it is also intermittent."
-  - question: "What should you know about big tech enters the nuclear equation?"
+  - question: "Why are Microsoft, Google, and Amazon investing in nuclear energy?"
     answer: "One of the more striking developments in the SMR story in 2024 and 2025 has been the entry of major technology companies as nuclear power purchasers and investors. The immediate driver is electricity demand: the explosive growth of AI data centers has created a power appetite that utilities are struggling to meet, and data center operators are."
-  - question: "What is the road ahead and how does it relate to a pivotal decade?"
+  - question: "When will the first commercial small modular reactor be operational?"
     answer: "The 2026 to 2035 period will be genuinely pivotal for the SMR industry. The first Western commercial deployments -- in Romania, Canada, the United Kingdom, and the United States -- will generate real-world data on construction costs, timelines, and operating performance that will either validate or definitively challenge the economic case for."
 ---
 

@@ -8,7 +8,7 @@ author: "Comic Creator AI"
 metaTitle: "Jasa Titip Rindu — Komik Drama Slice of Life Indonesia 2026"
 metaDescription: "Bu Ningsih menitipkan rindu ke anaknya di Surabaya lewat toko Jasa Titip — karena teleponnya tak pernah diangkat. Komik drama slice-of-life Indonesia 2026."
 primaryKeyword: "komik drama Indonesia 2026"
-secondaryKeywords: ["komik slice-of-life Indonesia", "komik keluarga Indonesia 2026", "komik emosional Indonesia", "Nagrog Corp comics"]
+secondaryKeywords: ["komik slice-of-life Indonesia 2026", "komik keluarga Indonesia 2026", "komik emosional Indonesia 2026", "Nagrog Corp comics"]
 panels: 12
 approved: true
 ---
