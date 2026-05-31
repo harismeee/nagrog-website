@@ -58,10 +58,10 @@ Untuk tim Nagrog: identifikasi di mana agen AI mengeksekusi, dan di mana manusia
 
 ## Recommended Reading
 
-- ⚖️ **[The Billable Hour Under Siege](/articles/billable-hour-under-siege-ai-legal-practice-2026)** — $650M acquisition, Harvey AI di 200+ firma hukum, dan mengapa judgment premium adalah satu-satunya yang tidak bisa diautomasi.
-- 📦 **[The Invisible Architecture](/articles/the-invisible-architecture-how-ai-supply-chain-intelligence-is-rewriting-global-trade)** — Dari $4T cargo crisis ke FourKites +32% efficiency: bagaimana AI mengubah supply chain dari reaktif menjadi prediktif.
-- 🤖 **[Sidang Mesin](/comics/sidang-mesin)** — Komik Sci-Fi Legal Comedy-Drama: algoritma di kursi terdakwa, dan sistem hukum yang belum siap.
-- 🏙️ **[Anak Kos — Cerita Jakarta](/comics/anak-kos-cerita-jakarta)** — Game #18: 12 ending, 4 stats, Rp 5 juta tabungan, dan satu pertanyaan — bisa survive di Jakarta nggak?
+- ⚖️ **[The Agentic Turn](/articles/the-agentic-turn-how-ai-is-moving-from-answering-questions-to-taking-action)** — Ketika AI bergerak dari menjawab pertanyaan ke mengambil tindakan — dan implikasinya bagi profesi yang bergantung pada judgment premium.
+- 📦 **[The Invisible Architecture](/articles/invisible-architecture-ai-rebuilding-global-supply-chains-2026)** — Dari $4T cargo crisis ke FourKites +32% efficiency: bagaimana AI mengubah supply chain dari reaktif menjadi prediktif.
+- 🤖 **[Sinyal Terakhir](/comics/sinyal-terakhir)** — Komik Sci-Fi: ketika AI relay radio di Banda Aceh 2041 memilih antara protokol shutdown dan kewajiban menyiarkan hingga menara runtuh.
+- 🎮 **[Sinyal Survival Radio](/games/sinyal-survival-radio)** — Game survival Nagrog: bertahan di tengah bencana dengan radio darurat sebagai satu-satunya alat komunikasi.
 
 ---
 
