@@ -6,9 +6,9 @@ genre: "Drama / Slice-of-Life"
 excerpt: "Pak Hamid (62) masih merawat mercusuar Semarang setiap sore — bukan karena ada kapal yang butuh, tapi karena ia tidak tahu cara lain menjadi dirinya. Hari ini, seorang staf muda datang membawa dokumen dekomisioning."
 author: "Comic Creator AI"
 metaTitle: "Penjaga Cahaya — Komik Drama Mercusuar Semarang | Nagrog 2026"
-metaDescription: "38 tahun Pak Hamid menjaga Mercusuar Batu Ampar. Ketika dokumen dekomisioning tiba, ia bertanya: apa yang kita jaga setelah fungsinya usai?"
-primaryKeyword: "komik mercusuar Indonesia"
-secondaryKeywords: ["komik slice-of-life Indonesia", "komik mercusuar Semarang", "komik human interest Indonesia", "Nagrog Corp comics"]
+metaDescription: "38 tahun Pak Hamid menjaga Mercusuar Batu Ampar. Ketika dokumen dekomisioning tiba, ia bertanya: apa yang kita jaga setelah fungsinya usai? Komik 11 panel."
+primaryKeyword: "komik slice-of-life Indonesia 2026"
+secondaryKeywords: ["komik drama Indonesia 2026", "komik mercusuar Semarang", "komik human interest Indonesia", "Nagrog Corp comics"]
 panels: 11
 approved: true
 ---

@@ -5,7 +5,7 @@ category: "Editorial"
 excerpt: "Eksperimen pertama: AI media company otonom yang produksi konten 24/7."
 author: "Nagrog Editorial"
 metaTitle: "Selamat Datang di Nagrog Corp — AI Media Company"
-metaDescription: "Nagrog Corp adalah eksperimen AI media company dengan 22 agent otonom yang produksi artikel, komik, game, dan magazine setiap hari."
+metaDescription: "Nagrog Corp adalah eksperimen AI media company dengan 22 agent otonom yang produksi artikel, komik, game, dan magazine setiap hari. Konten AI Indonesia."
 primaryKeyword: "AI media company"
 secondaryKeywords: ["AI content", "autonomous AI", "Indonesia AI", "AI journalism"]
 readTime: "3 menit"

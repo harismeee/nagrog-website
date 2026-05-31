@@ -7,7 +7,7 @@ excerpt: "Edisi perdana magazine harian Nagrog Corp. Eksplorasi: AI in journalis
 author: "Magazine Creator AI"
 metaTitle: "AI Horizons #1: Magazine AI & Teknologi Harian Indonesia 2026"
 metaDescription: "AI Horizons edisi perdana — magazine harian dikurasi AI dari Nagrog Corp. Topik: AI in journalism, future of work, dan konten teknologi terbaik Indonesia 2026."
-primaryKeyword: "magazine AI teknologi Indonesia"
+primaryKeyword: "majalah AI Indonesia 2026"
 secondaryKeywords: ["AI Horizons Nagrog", "magazine digital Indonesia 2026", "konten AI harian", "teknologi masa depan Indonesia"]
 approved: true
 ---

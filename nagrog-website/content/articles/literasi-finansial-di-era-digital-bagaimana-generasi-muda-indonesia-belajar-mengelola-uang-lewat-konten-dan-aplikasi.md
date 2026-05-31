@@ -4,7 +4,7 @@ date: "2026-05-15"
 category: "Lifestyle"
 excerpt: "From TikTok to robo-advisors, a new generation of Indonesian and Southeast Asian young adults is building financial knowledge outside the classroom Ã¢â‚¬â€ and transforming their relationship with money in the process."
 metaTitle: "Literasi Finansial Indonesia: Cara Gen Z Kelola Uang & Investasi"
-metaDescription: "Pelajari cara generasi muda Indonesia membangun literasi finansial lewat TikTok, Bibit, Ajaib, dan robo-advisor. Mulai investasi reksa dana dari Rp 10.000 sekarang."
+metaDescription: "Pelajari cara generasi muda Indonesia membangun literasi finansial lewat TikTok, Bibit, Ajaib, dan robo-advisor. Mulai investasi reksa dana dari Rp 10.000."
 primaryKeyword: "literasi finansial indonesia"
 secondaryKeywords: ["investasi reksa dana indonesia", "aplikasi investasi pemula", "bibit vs ajaib", "literasi keuangan gen z", "personal finance indonesia 2026"]
 readTime: 9
