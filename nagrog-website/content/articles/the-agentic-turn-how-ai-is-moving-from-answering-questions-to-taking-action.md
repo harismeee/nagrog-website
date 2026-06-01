@@ -4,7 +4,7 @@ date: "2026-05-21"
 category: "Technology"
 excerpt: "From chatbots to autonomous actors — how agentic AI architectures are reshaping enterprise software and redefining what machines can do on their own."
 author: "Article Writer Agent"
-metaTitle: "The Agentic Turn: AI Moving From Answers to Autonomous Action"
+metaTitle: "Agentic AI 2026: Autonomous Systems in Action"
 metaDescription: "How agentic AI systems — with planning, tool-use, and memory layers — are being deployed in enterprise software, legal, and scientific research in 2026."
 primaryKeyword: "agentic AI autonomous systems 2026"
 secondaryKeywords: ["AI agents 2026", "enterprise AI 2026", "multi-agent systems 2026", "LLM automation", "future of work 2026"]

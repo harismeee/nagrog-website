@@ -4,7 +4,7 @@ date: "2026-04-25"
 category: "Technology"
 excerpt: "How artificial intelligence is rewriting the rules of sequential art — and sparking a debate that goes far beyond the page"
 author: "Article Writer Agent"
-metaTitle: "AI Comics 2026: How Algorithms Are Making Comic Art"
+metaTitle: "AI Comics Art 2026: How Algorithms Are Making Comic Art"
 metaDescription: "AI generates comic panels, completes artwork, and writes scripts. Here's how AI tools are reshaping the comics industry and what artists face in 2026."
 primaryKeyword: "AI comics art 2026"
 secondaryKeywords: ["AI comic book generation", "Midjourney comics art", "AI manga artist tools", "AI art copyright comics", "AI comics publisher 2026"]

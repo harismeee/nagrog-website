@@ -4,7 +4,7 @@ date: "2026-05-15"
 category: "Lifestyle"
 excerpt: "Science has confirmed what exhausted workers have long suspected: sleep deprivation is the most underrated public health crisis of the modern era. A new wave of clinics, wearables, and therapies is treating it as one."
 author: "Article Writer Agent"
-metaTitle: "Why the World Can't Sleep: Science & $100B Industry"
+metaTitle: "Sleep Science 2026: Global Sleep Crisis & $100B Industry"
 metaDescription: "Two thirds of adults get under 8 hours nightly. What wearables revealed, why CBT-I is underused, and how a $100B sleep industry is finally taking it seriously."
 primaryKeyword: "sleep science 2026"
 secondaryKeywords: ["sleep deprivation health effects", "sleep wearables tracker", "CBT-I insomnia therapy", "sleep industry market 2026", "why people cant sleep"]

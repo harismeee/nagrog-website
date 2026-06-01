@@ -4,7 +4,7 @@ date: "2026-05-15"
 category: "Business"
 excerpt: "The energy transition is no longer a policy aspiration — it is the largest capital allocation story on earth, and the companies, investors, and nations that move decisively are building positions that will compound for decades."
 author: "Article Writer Agent"
-metaTitle: "Clean Energy Transition: The $5 Trillion Shift 2026"
+metaTitle: "Clean Energy Investment 2026: The $5 Trillion Transition"
 metaDescription: "Solar is the cheapest electricity in history. Here is where the $5 trillion clean energy investment wave flows in 2026 and the hidden risks no one discusses."
 primaryKeyword: "clean energy investment 2026"
 secondaryKeywords: ["solar energy cost collapse", "battery storage investment", "clean energy transition risks", "green energy stocks 2026", "climate investment opportunity"]
