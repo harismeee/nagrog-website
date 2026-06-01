@@ -4,7 +4,7 @@ date: "2026-04-30"
 category: "Business"
 excerpt: "From content generation to audience monetization, artificial intelligence is rewriting the rules of how media companies operate — and who profits"
 author: "Article Writer Agent"
-metaTitle: "AI and Media Business 2026: The Editorial Algorithm"
+metaTitle: "AI Media Business 2026: How the Editorial Algorithm Works"
 metaDescription: "AI reshapes media from content creation to distribution. How newsrooms and AI publishers navigate editorial disruption and monetization shifts in 2026."
 primaryKeyword: "AI media business 2026"
 secondaryKeywords: ["AI journalism economics", "AI content publishing 2026", "media monetization AI", "editorial algorithm media", "AI native media company"]

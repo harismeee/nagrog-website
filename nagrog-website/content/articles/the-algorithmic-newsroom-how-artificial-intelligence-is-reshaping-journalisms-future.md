@@ -4,7 +4,7 @@ date: "2026-04-25"
 category: "Technology"
 excerpt: "From automated breaking news to deepfake detection, AI is rewriting the rules of reporting — and forcing journalists to ask who, or what, they really are"
 author: "Article Writer Agent"
-metaTitle: "AI Journalism 2026: The Algorithmic Newsroom Future"
+metaTitle: "AI Journalism Newsroom 2026: The Algorithmic Future"
 metaDescription: "AI automation and deepfakes are reshaping journalism. Here's how the algorithmic newsroom works in 2026, what machines do well, and what only humans can do."
 primaryKeyword: "AI journalism newsroom 2026"
 secondaryKeywords: ["AI newsroom automation", "deepfake journalism 2026", "AI news writing tools", "journalism job displacement AI", "algorithmic news distribution"]

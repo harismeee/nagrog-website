@@ -4,7 +4,7 @@ date: "2026-05-23"
 category: "Technology"
 excerpt: "After decades on the sidelines, nuclear power is staging an unlikely revival -- and this time, the reactors are designed to fit on a truck."
 author: "Article Writer Agent"
-metaTitle: "SMR Nuclear 2026: The Small Modular Reactor Comeback"
+metaTitle: "Small Modular Reactors 2026: The SMR Nuclear Comeback"
 metaDescription: "Small modular reactors are entering commercial deployment in 2026. Here's how SMRs work, who leads the race, and why Big Tech is signing nuclear power deals."
 primaryKeyword: "small modular reactors 2026"
 secondaryKeywords: ["SMR nuclear energy", "NuScale reactor commercial", "Big Tech nuclear energy", "nuclear power clean energy 2026", "nuclear renaissance energy"]

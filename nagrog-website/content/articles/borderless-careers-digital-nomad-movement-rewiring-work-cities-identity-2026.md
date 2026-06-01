@@ -4,7 +4,7 @@ date: "2026-05-25"
 category: "Lifestyle"
 excerpt: "What began as a fringe lifestyle choice has grown into a $787 billion economic force — reshaping urban planning, tax policy, and the very meaning of professional identity."
 author: "Article Writer Agent"
-metaTitle: "Digital Nomad Economy 2026: Borderless Careers Reshaping Work"
+metaTitle: "Digital Nomad 2026: Borderless Careers Reshaping Work"
 metaDescription: "The digital nomad movement is now a $787 billion economy reshaping cities, tax policy, and career design in 2026. Here's what the data and lived reality reveal."
 primaryKeyword: "digital nomad 2026"
 secondaryKeywords: ["remote work economy", "digital nomad visa", "location-independent career", "nomad cities 2026", "borderless work lifestyle"]

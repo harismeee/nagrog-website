@@ -4,7 +4,7 @@ date: "2026-05-13"
 category: "Lifestyle"
 excerpt: "Dumbphones, paper planners, screen-free Sundays, and 'analog hours' in major cities — a meaningful share of consumers are pulling back from the always-on internet, and a new wave of products and services is meeting them where they are."
 author: "Article Writer Agent"
-metaTitle: "Slow Tech 2026: The Anti-Digital Lifestyle Backlash"
+metaTitle: "Slow Tech Movement 2026: The Anti-Digital Lifestyle Backlash"
 metaDescription: "Paper planners, dumb phones, and offline hours are trending in 2026. Here's how the quiet backlash against always-on digital living is reshaping the economy."
 primaryKeyword: "slow tech movement 2026"
 secondaryKeywords: ["digital detox lifestyle 2026", "dumb phone trend", "analog living economy", "screen time backlash", "slow living lifestyle economy"]

@@ -4,7 +4,7 @@ date: "2026-04-30"
 category: "Technology"
 excerpt: "From procedural worlds to AI-written dialogue, generative artificial intelligence is transforming every layer of how video games are made — and who gets to make them."
 author: "Article Writer Agent"
-metaTitle: "AI in Game Dev 2026: Rewriting the Rules of Gaming"
+metaTitle: "AI Game Development 2026: Rewriting the Rules of Gaming"
 metaDescription: "AI is rewriting every layer of game development — art, narrative, code, and QA. Here's how studios big and small are adapting, and what it means for players."
 primaryKeyword: "AI game development 2026"
 secondaryKeywords: ["AI game art generation", "AI NPC dialogue generation", "procedural content AI games", "indie game AI tools 2026", "AI game developer jobs"]

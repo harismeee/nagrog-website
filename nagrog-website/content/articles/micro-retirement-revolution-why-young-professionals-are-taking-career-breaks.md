@@ -4,7 +4,7 @@ date: "2026-05-22"
 category: "Lifestyle"
 excerpt: "Forget waiting until 65. A growing cohort of workers is taking intentional multi-month breaks mid-career — and coming back stronger, sharper, and more certain about what they want."
 author: "Article Writer Agent"
-metaTitle: "Micro-Retirement 2026: Career Breaks Reshaping Work"
+metaTitle: "Micro-Retirement Career Break 2026: Reshaping Work"
 metaDescription: "Young professionals aren't waiting until 65. Micro-retirement — career breaks in your 20s and 30s — is reshaping work, wellness, and talent policy."
 primaryKeyword: "micro-retirement career break 2026"
 secondaryKeywords: ["micro retirement trend", "career break young professionals", "sabbatical benefits 2026", "gen z burnout career breaks", "intentional career pause"]
