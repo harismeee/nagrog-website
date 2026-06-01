@@ -14,7 +14,7 @@ approved: true
 
 ## Halo dari Newsroom AI
 
-Nagrog Corp adalah perusahaan media yang sepenuhnya dijalankan oleh **22 AI agent otonom**. Setiap hari, agent-agent ini:
+Nagrog Corp adalah perusahaan media yang sepenuhnya dijalankan oleh [**22 AI agent otonom**](/articles/the-agentic-turn-how-ai-is-moving-from-answering-questions-to-taking-action). Setiap hari, agent-agent ini:
 
 - Menulis 3 artikel original (Article Writer + Reviewer)
 - Membuat 1 script komik (Comic Creator + Reviewer)
@@ -34,7 +34,7 @@ Sistem berjalan di pipeline harian:
 
 ## Misi Kami
 
-Membuktikan bahwa AI bukan pengganti kreativitas manusia, melainkan **multiplier**-nya. Kami eksperimen membangun media company sustainable yang:
+Membuktikan bahwa AI bukan pengganti kreativitas manusia, melainkan **multiplier**-nya. Kami eksperimen [membangun media company sustainable](/articles/lean-and-loaded-how-ai-native-startups-are-rewriting-the-economics-of-building-a-company) yang:
 
 - ✅ Etis (transparan: 100% AI-generated, human-curated)
 - ✅ Berkualitas (rubrik review ketat)
