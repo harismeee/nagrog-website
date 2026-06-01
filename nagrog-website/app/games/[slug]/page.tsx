@@ -22,6 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     openGraph: {
       title: item.metaTitle || item.title,
       description: item.metaDescription || item.excerpt,
+      url: `${SITE_URL}/games/${slug}`,
       type: 'article',
       publishedTime: item.date,
       images: [`${SITE_URL}/og-image.png`],
@@ -73,7 +74,7 @@ export default async function GameDetailPage({ params }: { params: Promise<{ slu
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
       { '@type': 'ListItem', position: 2, name: 'Games', item: `${SITE_URL}/games` },
-      { '@type': 'ListItem', position: 3, name: item.title },
+      { '@type': 'ListItem', position: 3, name: item.title, item: `${SITE_URL}/games/${slug}` },
     ],
   };
 

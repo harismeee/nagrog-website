@@ -22,6 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     openGraph: {
       title: item.metaTitle || item.title,
       description: item.metaDescription || item.excerpt,
+      url: `${SITE_URL}/magazine/${slug}`,
       type: 'article',
       publishedTime: item.date,
       images: [`${SITE_URL}/og-image.png`],
@@ -76,7 +77,7 @@ export default async function MagazineDetailPage({ params }: { params: Promise<{
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
       { '@type': 'ListItem', position: 2, name: 'Magazine', item: `${SITE_URL}/magazine` },
-      { '@type': 'ListItem', position: 3, name: item.title },
+      { '@type': 'ListItem', position: 3, name: item.title, item: `${SITE_URL}/magazine/${slug}` },
     ],
   };
 

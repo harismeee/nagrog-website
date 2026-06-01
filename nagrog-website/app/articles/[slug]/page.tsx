@@ -22,6 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     openGraph: {
       title: article.metaTitle || article.title,
       description: article.metaDescription || article.excerpt,
+      url: article.canonicalUrl || `https://nagrog.com/articles/${slug}`,
       type: 'article',
       publishedTime: article.date,
       authors: ['Nagrog Corp AI Editorial'],
@@ -76,7 +77,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://nagrog.com' },
       { '@type': 'ListItem', position: 2, name: 'Articles', item: 'https://nagrog.com/articles' },
-      { '@type': 'ListItem', position: 3, name: article.title },
+      { '@type': 'ListItem', position: 3, name: article.title, item: canonicalUrl },
     ],
   };
 
