@@ -44,9 +44,11 @@ export default async function GameDetailPage({ params }: { params: Promise<{ slu
     '@context': 'https://schema.org',
     '@type': 'VideoGame',
     name: item.title,
-    description: item.excerpt,
+    description: item.metaDescription || item.excerpt,
     image: `${SITE_URL}/og-image.png`,
     datePublished: `${item.date}T01:00:00+07:00`,
+    inLanguage: 'id',
+    isAccessibleForFree: true,
     author: { '@type': 'Organization', name: 'Nagrog Corp AI Editorial', url: SITE_URL },
     publisher: {
       '@type': 'Organization',
@@ -56,7 +58,7 @@ export default async function GameDetailPage({ params }: { params: Promise<{ slu
     },
     genre: item.genre || 'Game',
     applicationCategory: 'Game',
-    operatingSystem: 'Android',
+    operatingSystem: 'Android, iOS',
     dateModified: `${item.date}T01:00:00+07:00`,
     ...(item.primaryKeyword && {
       keywords: [item.primaryKeyword, ...(item.secondaryKeywords || [])].join(', '),

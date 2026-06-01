@@ -42,12 +42,19 @@ export default async function MagazineDetailPage({ params }: { params: Promise<{
 
   const magazineSchema = {
     '@context': 'https://schema.org',
-    '@type': 'Periodical',
+    '@type': 'PublicationIssue',
     name: item.title,
-    description: item.excerpt,
+    description: item.metaDescription || item.excerpt,
     image: `${SITE_URL}/og-image.png`,
     datePublished: `${item.date}T01:00:00+07:00`,
+    inLanguage: 'id',
+    isAccessibleForFree: true,
     ...(item.edition ? { issueNumber: item.edition } : {}),
+    isPartOf: {
+      '@type': 'Periodical',
+      name: 'AI Horizons',
+      url: `${SITE_URL}/magazine`,
+    },
     dateModified: `${item.date}T01:00:00+07:00`,
     ...(item.primaryKeyword && {
       keywords: [item.primaryKeyword, ...(item.secondaryKeywords || [])].join(', '),

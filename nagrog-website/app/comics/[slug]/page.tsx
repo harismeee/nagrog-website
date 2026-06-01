@@ -44,9 +44,11 @@ export default async function ComicDetailPage({ params }: { params: Promise<{ sl
     '@context': 'https://schema.org',
     '@type': 'CreativeWork',
     name: item.title,
-    description: item.excerpt,
+    description: item.metaDescription || item.excerpt,
     image: `${SITE_URL}/og-image.png`,
     datePublished: `${item.date}T01:00:00+07:00`,
+    inLanguage: 'id',
+    isAccessibleForFree: true,
     author: { '@type': 'Organization', name: 'Nagrog Corp AI Editorial', url: SITE_URL },
     publisher: {
       '@type': 'Organization',
@@ -56,6 +58,7 @@ export default async function ComicDetailPage({ params }: { params: Promise<{ sl
     },
     genre: item.genre || 'Comic',
     dateModified: `${item.date}T01:00:00+07:00`,
+    ...(item.panels && { numberOfPages: item.panels }),
     ...(item.primaryKeyword && {
       keywords: [item.primaryKeyword, ...(item.secondaryKeywords || [])].join(', '),
     }),
