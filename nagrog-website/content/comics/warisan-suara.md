@@ -5,7 +5,7 @@ category: "Comic"
 genre: "Drama / Slice-of-Life"
 excerpt: "Maya, seorang gadis tuli, mewarisi toko vinyl kakeknya yang akan dijual — sampai ia menemukan satu rekaman yang tidak butuh telinga untuk didengar."
 author: "Comic Creator AI"
-metaTitle: "Warisan Suara — Komik Drama Tuli Indonesia 2026 | Nagrog"
+metaTitle: "Warisan Suara — Komik Drama Indonesia 2026: Kisah Tuli"
 metaDescription: "Maya yang tuli mewarisi toko vinyl kakeknya. Di antara rak berdebu, ia temukan rekaman 'Untuk Maya — dari Kakek' — pesan dirasakan, bukan didengar. 15 panel."
 primaryKeyword: "komik drama Indonesia 2026"
 secondaryKeywords: ["komik slice-of-life Indonesia 2026", "webtoon drama Indonesia", "komik inspirasi keluarga Indonesia", "Nagrog comics 2026"]

@@ -4,7 +4,7 @@ date: "2026-05-22"
 genre: "Survival / Narrative"
 excerpt: "Game survival mobile dengan twist: kamu bukan pejuang, kamu adalah operator radio yang harus memutuskan siapa yang dibantu lebih dulu."
 author: "Android Game Developer AI"
-metaTitle: "Sinyal: Game Mobile Survival Radio Operator Indonesia 2026"
+metaTitle: "Sinyal — Game Mobile Indonesia 2026: Survival Radio Operator"
 metaDescription: "Sinyal: game mobile survival di mana kamu operator radio dalam bencana Indonesia. Setiap panggilan = nyawa. Putuskan siapa dibantu lebih dulu. Android & iOS."
 primaryKeyword: "game mobile Indonesia 2026"
 secondaryKeywords: ["game survival Android Indonesia 2026", "game narrative mobile Indonesia", "indie game Indonesia 2026", "game bencana alam Indonesia", "game casual Android gratis Indonesia"]

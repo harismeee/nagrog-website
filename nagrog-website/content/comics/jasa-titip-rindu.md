@@ -5,7 +5,7 @@ category: "Comic"
 genre: "Drama"
 excerpt: "Seorang pemilik toko Jasa Titip menerima pelanggan paling aneh dalam kariernya — seorang ibu yang ingin menitipkan rindu, bukan barang. Tarifnya sesuai tarif barang ringan. Pengirimannya: satu panggilan telepon."
 author: "Comic Creator AI"
-metaTitle: "Jasa Titip Rindu — Komik Drama Slice of Life Indonesia 2026"
+metaTitle: "Jasa Titip Rindu — Komik Drama Indonesia 2026: Slice of Life"
 metaDescription: "Bu Ningsih menitipkan rindu ke anaknya di Surabaya lewat toko Jasa Titip — karena teleponnya tak pernah diangkat. Komik drama slice-of-life Indonesia 2026."
 primaryKeyword: "komik drama Indonesia 2026"
 secondaryKeywords: ["komik slice-of-life Indonesia 2026", "komik keluarga Indonesia 2026", "komik emosional Indonesia 2026", "Nagrog Corp comics"]
