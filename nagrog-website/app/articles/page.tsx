@@ -31,9 +31,19 @@ export default function ArticlesPage() {
     })),
   };
 
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://nagrog.com' },
+      { '@type': 'ListItem', position: 2, name: 'Articles' },
+    ],
+  };
+
   return (
     <main className="relative z-10 min-h-screen">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <header className="border-b border-ink/20 px-6 py-5 md:px-12">
         <div className="flex items-center justify-between">
           <Link href="/" className="flex items-baseline gap-3">

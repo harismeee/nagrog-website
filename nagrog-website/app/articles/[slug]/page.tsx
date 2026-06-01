@@ -57,6 +57,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       name: 'Nagrog Corp',
       logo: { '@type': 'ImageObject', url: 'https://nagrog.com/logo.png' },
     },
+    isAccessibleForFree: true,
+    ...(article.readTime && { timeRequired: `PT${parseInt(String(article.readTime))}M` }),
     ...(article.primaryKeyword && {
       keywords: [article.primaryKeyword, ...(article.secondaryKeywords || [])].join(', '),
     }),
