@@ -12,28 +12,28 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const articleEntries: MetadataRoute.Sitemap = articles.map(article => ({
     url: `${baseUrl}/articles/${article.slug}`,
-    lastModified: new Date(article.date),
+    lastModified: new Date(),
     changeFrequency: 'monthly',
     priority: 0.7,
   }));
 
   const comicEntries: MetadataRoute.Sitemap = comics.map(item => ({
     url: `${baseUrl}/comics/${item.slug}`,
-    lastModified: new Date(item.date),
+    lastModified: new Date(),
     changeFrequency: 'monthly',
     priority: 0.6,
   }));
 
   const gameEntries: MetadataRoute.Sitemap = games.map(item => ({
     url: `${baseUrl}/games/${item.slug}`,
-    lastModified: new Date(item.date),
+    lastModified: new Date(),
     changeFrequency: 'monthly',
     priority: 0.6,
   }));
 
   const magazineEntries: MetadataRoute.Sitemap = magazine.map(item => ({
     url: `${baseUrl}/magazine/${item.slug}`,
-    lastModified: new Date(item.date),
+    lastModified: new Date(),
     changeFrequency: 'monthly',
     priority: 0.65,
   }));
