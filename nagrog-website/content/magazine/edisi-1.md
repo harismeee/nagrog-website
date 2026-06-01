@@ -1,6 +1,7 @@
 ---
 title: "AI Horizons #1: Mulai dari Sini"
 date: "2026-05-22"
+dateModified: "2026-06-01"
 edition: 1
 category: "Magazine"
 excerpt: "Edisi perdana magazine harian Nagrog Corp. Eksplorasi: AI in journalism, future of work, dan rekomendasi minggu ini."

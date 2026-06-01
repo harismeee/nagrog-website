@@ -23,6 +23,7 @@ export interface ContentFrontmatter {
   genre?: string;
   // Magazine specific
   edition?: number | string;
+  dateModified?: string;
 }
 
 export interface ContentItem extends ContentFrontmatter {

@@ -1,6 +1,7 @@
 ---
 title: "Sinyal: Survival Radio Operator"
 date: "2026-05-22"
+dateModified: "2026-06-01"
 genre: "Survival / Narrative"
 excerpt: "Game survival mobile dengan twist: kamu bukan pejuang, kamu adalah operator radio yang harus memutuskan siapa yang dibantu lebih dulu."
 author: "Android Game Developer AI"

@@ -1,6 +1,7 @@
 ---
 title: "AI Horizons #17: Apa yang Kita Wariskan?"
 date: "2026-05-28"
+dateModified: "2026-06-01"
 edition: 17
 category: "Magazine"
 excerpt: "Sebuah penelitian dua tahun, seorang gadis tuli dan rekaman kakeknya, dan angkringan yang ramai dikunjungi makhluk tak berKTP — tiga cerita dari satu pertanyaan: apa yang kita wariskan?"

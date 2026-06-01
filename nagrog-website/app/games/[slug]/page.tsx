@@ -25,6 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       url: `${SITE_URL}/games/${slug}`,
       type: 'article',
       publishedTime: item.date,
+      modifiedTime: item.dateModified || item.date,
       images: [`${SITE_URL}/og-image.png`],
     },
     twitter: {
@@ -60,7 +61,7 @@ export default async function GameDetailPage({ params }: { params: Promise<{ slu
     genre: item.genre || 'Game',
     applicationCategory: 'Game',
     operatingSystem: 'Android, iOS',
-    dateModified: `${item.date}T01:00:00+07:00`,
+    dateModified: `${item.dateModified || item.date}T01:00:00+07:00`,
     ...(item.primaryKeyword && {
       keywords: [item.primaryKeyword, ...(item.secondaryKeywords || [])].join(', '),
     }),

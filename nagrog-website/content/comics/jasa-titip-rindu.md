@@ -1,6 +1,7 @@
 ---
 title: "Jasa Titip Rindu"
 date: "2026-05-27"
+dateModified: "2026-06-01"
 category: "Comic"
 genre: "Drama"
 excerpt: "Seorang pemilik toko Jasa Titip menerima pelanggan paling aneh dalam kariernya — seorang ibu yang ingin menitipkan rindu, bukan barang. Tarifnya sesuai tarif barang ringan. Pengirimannya: satu panggilan telepon."

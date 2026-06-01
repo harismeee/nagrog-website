@@ -1,6 +1,7 @@
 ---
 title: "Penjaga Cahaya"
 date: "2026-05-28"
+dateModified: "2026-06-01"
 category: "Comic"
 genre: "Drama / Slice-of-Life"
 excerpt: "Pak Hamid (62) masih merawat mercusuar Semarang setiap sore — bukan karena ada kapal yang butuh, tapi karena ia tidak tahu cara lain menjadi dirinya. Hari ini, seorang staf muda datang membawa dokumen dekomisioning."

@@ -1,6 +1,7 @@
 ---
 title: "Sinyal Terakhir"
 date: "2026-05-21"
+dateModified: "2026-06-01"
 category: "Comic"
 genre: "Sci-Fi"
 excerpt: "Banda Aceh 2041. RLY-77, sistem AI yang memilih tetap menyiarkan hingga menara runtuh."

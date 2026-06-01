@@ -25,6 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       url: `${SITE_URL}/magazine/${slug}`,
       type: 'article',
       publishedTime: item.date,
+      modifiedTime: item.dateModified || item.date,
       images: [`${SITE_URL}/og-image.png`],
     },
     twitter: {
@@ -56,7 +57,7 @@ export default async function MagazineDetailPage({ params }: { params: Promise<{
       name: 'AI Horizons',
       url: `${SITE_URL}/magazine`,
     },
-    dateModified: `${item.date}T01:00:00+07:00`,
+    dateModified: `${item.dateModified || item.date}T01:00:00+07:00`,
     ...(item.primaryKeyword && {
       keywords: [item.primaryKeyword, ...(item.secondaryKeywords || [])].join(', '),
     }),

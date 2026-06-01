@@ -1,6 +1,7 @@
 ---
 title: "AI Horizons #18: Karier di Persimpangan"
 date: "2026-05-29"
+dateModified: "2026-06-01"
 edition: 18
 category: "Magazine"
 excerpt: "Dua profesi yang paling aman dari otomasi — pengacara dan manajer rantai pasok — justru menghadapi tekanan terbesar dari AI. Tiga cerita bertemu satu pertanyaan: ketika profesi bergengsi berubah, apa yang harus dipegang?"

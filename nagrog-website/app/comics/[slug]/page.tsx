@@ -25,6 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       url: `${SITE_URL}/comics/${slug}`,
       type: 'article',
       publishedTime: item.date,
+      modifiedTime: item.dateModified || item.date,
       images: [`${SITE_URL}/og-image.png`],
     },
     twitter: {
@@ -58,7 +59,7 @@ export default async function ComicDetailPage({ params }: { params: Promise<{ sl
       logo: { '@type': 'ImageObject', url: `${SITE_URL}/logo.png` },
     },
     genre: item.genre || 'Comic',
-    dateModified: `${item.date}T01:00:00+07:00`,
+    dateModified: `${item.dateModified || item.date}T01:00:00+07:00`,
     ...(item.panels && { numberOfPages: item.panels }),
     ...(item.primaryKeyword && {
       keywords: [item.primaryKeyword, ...(item.secondaryKeywords || [])].join(', '),

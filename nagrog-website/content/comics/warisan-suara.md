@@ -1,6 +1,7 @@
 ---
 title: "Warisan Suara"
 date: "2026-05-28"
+dateModified: "2026-06-01"
 category: "Comic"
 genre: "Drama / Slice-of-Life"
 excerpt: "Maya, seorang gadis tuli, mewarisi toko vinyl kakeknya yang akan dijual — sampai ia menemukan satu rekaman yang tidak butuh telinga untuk didengar."
