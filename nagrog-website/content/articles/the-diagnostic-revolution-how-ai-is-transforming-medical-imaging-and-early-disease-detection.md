@@ -7,7 +7,7 @@ metaTitle: "AI Medical Imaging 2026: The Diagnostic Revolution in Early Detectio
 metaDescription: "AI is catching diseases earlier and cheaper. How machine learning is transforming medical imaging and early detection from radiology to rural clinics in 2026."
 primaryKeyword: "AI medical imaging 2026"
 secondaryKeywords: ["AI radiology diagnosis accuracy 2026", "AI early cancer detection MRI", "FDA cleared AI diagnostic tools", "AI versus radiologist performance", "medical AI bias clinical trials 2026"]
-readTime: 9
+readTime: "9 menit"
 approved: true
 score: 8.0
 reviewedSession: "Sesi #4"

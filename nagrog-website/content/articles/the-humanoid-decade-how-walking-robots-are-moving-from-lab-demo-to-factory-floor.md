@@ -7,7 +7,7 @@ metaTitle: "Humanoid Decade 2026: Walking Robots Moving From Lab to Factory Floo
 metaDescription: "Figure, Agility, and Tesla robots are landing on real factory floors in 2026. How humanoid machines are reshaping labor, capital, and uptime in manufacturing."
 primaryKeyword: "humanoid robots 2026"
 secondaryKeywords: ["humanoid robot factory automation", "Figure robot manufacturing", "Tesla Optimus 2026", "walking robots factory floor", "industrial AI robotics 2026"]
-readTime: 9
+readTime: "9 menit"
 approved: true
 score: 8.0
 reviewedSession: "Sesi #2"

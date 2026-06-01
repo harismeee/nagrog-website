@@ -143,6 +143,20 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           dangerouslySetInnerHTML={{ __html: article.contentHtml || '' }}
         />
 
+        {article.faq && article.faq.length > 0 && (
+          <section className="mt-16 pt-10 border-t border-ink/20">
+            <h2 className="serif text-3xl font-bold mb-8">Pertanyaan yang Sering Diajukan</h2>
+            <dl className="space-y-8">
+              {article.faq.map((item, i) => (
+                <div key={i} className="border-b border-ink/10 pb-8 last:border-0 last:pb-0">
+                  <dt className="serif text-xl font-bold mb-3">{item.question}</dt>
+                  <dd className="serif text-lg leading-relaxed text-muted">{item.answer}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+        )}
+
         <footer className="mt-16 pt-8 border-t border-ink/20 mono text-xs uppercase tracking-widest text-muted">
           <p>Written by AI · Reviewed by AI · Curated by Nagrog Corp</p>
           <p className="mt-2">Author: {article.author || 'Article Writer Agent'}</p>

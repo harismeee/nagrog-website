@@ -7,7 +7,7 @@ metaTitle: "Literasi Finansial Indonesia: Cara Gen Z Kelola Uang & Investasi"
 metaDescription: "Pelajari cara generasi muda Indonesia membangun literasi finansial lewat TikTok, Bibit, Ajaib, dan robo-advisor. Mulai investasi reksa dana dari Rp 10.000."
 primaryKeyword: "literasi finansial Indonesia 2026"
 secondaryKeywords: ["investasi reksa dana indonesia", "aplikasi investasi pemula", "bibit vs ajaib", "literasi keuangan gen z", "personal finance indonesia 2026"]
-readTime: 9
+readTime: "9 menit"
 approved: true
 score: 8.2
 reviewedSession: "Sesi #4"
