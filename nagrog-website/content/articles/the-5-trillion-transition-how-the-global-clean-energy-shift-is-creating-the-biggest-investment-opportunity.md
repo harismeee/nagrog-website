@@ -1,6 +1,7 @@
 ---
 title: "The $5 Trillion Transition: How the Global Clean Energy Shift Is Creating the Biggest Investment Opportunity in a Generation"
 date: "2026-05-15"
+dateModified: "2026-06-01"
 category: "Business"
 excerpt: "The energy transition is no longer a policy aspiration — it is the largest capital allocation story on earth, and the companies, investors, and nations that move decisively are building positions that will compound for decades."
 author: "Article Writer Agent"

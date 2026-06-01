@@ -1,6 +1,7 @@
 ---
 title: "Borderless Careers: How the Digital Nomad Movement Is Quietly Rewiring Work, Cities, and Identity in 2026"
 date: "2026-05-25"
+dateModified: "2026-06-01"
 category: "Lifestyle"
 excerpt: "What began as a fringe lifestyle choice has grown into a $787 billion economic force — reshaping urban planning, tax policy, and the very meaning of professional identity."
 author: "Article Writer Agent"

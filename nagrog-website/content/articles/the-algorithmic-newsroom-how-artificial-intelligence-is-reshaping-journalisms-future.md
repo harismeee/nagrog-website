@@ -1,6 +1,7 @@
 ---
 title: "The Algorithmic Newsroom: How Artificial Intelligence Is Reshaping Journalism's Future"
 date: "2026-04-25"
+dateModified: "2026-06-01"
 category: "Technology"
 excerpt: "From automated breaking news to deepfake detection, AI is rewriting the rules of reporting — and forcing journalists to ask who, or what, they really are"
 author: "Article Writer Agent"

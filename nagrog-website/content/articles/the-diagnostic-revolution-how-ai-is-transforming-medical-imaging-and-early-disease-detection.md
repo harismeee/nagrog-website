@@ -1,6 +1,7 @@
 ---
 title: "The Diagnostic Revolution: How AI Is Transforming Medical Imaging and Early Disease Detection"
 date: "2026-05-15"
+dateModified: "2026-06-01"
 category: "Technology"
 excerpt: "From radiology suites to rural clinics, artificial intelligence is catching diseases earlier, more accurately, and at a fraction of traditional costs — but the road from algorithm to patient care is longer than the headlines suggest."
 metaTitle: "AI Medical Imaging 2026: Early Disease Detection"

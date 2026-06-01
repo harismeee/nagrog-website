@@ -1,6 +1,7 @@
 ---
 title: "The End of Per-Seat: How AI Is Forcing B2B Software to Reinvent What It Sells"
 date: "2026-05-27"
+dateModified: "2026-06-01"
 category: "Business"
 excerpt: "Intercom kini menjual per resolusi, bukan per user. Salesforce, GitHub, dan ServiceNow ikuti. Model per-seat SaaS sedang hancur perlahan — dan gantinya jauh lebih rumit dari yang dibayangkan."
 author: "Article Writer Agent"

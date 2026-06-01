@@ -1,6 +1,7 @@
 ---
 title: "The Stablecoin Surge: How Dollar-Pegged Digital Currencies Are Quietly Rewiring Global Commerce"
 date: "2026-05-13"
+dateModified: "2026-06-01"
 category: "Business"
 excerpt: "Once dismissed as a crypto sideshow, stablecoins have become a $300-billion-plus settlement layer used by remitters, fintechs, and increasingly the world's biggest banks — and regulators are finally catching up."
 metaTitle: "Stablecoin Dollar Digital Currency 2026: Impact"

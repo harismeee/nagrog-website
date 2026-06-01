@@ -1,6 +1,7 @@
 ---
 title: "UMKM Goes Digital: How Indonesia's 65 Million Small Businesses Are Becoming the Engine of a Trillion-Dollar Digital Economy"
 date: "2026-05-25"
+dateModified: "2026-06-01"
 category: "Business"
 excerpt: "Indonesia's 65.5 million UMKM contribute 61% of GDP but fewer than 20% are meaningfully digital. QRIS, AI credit scoring, and super-app integration are changing that at scale."
 author: "Article Writer Agent"

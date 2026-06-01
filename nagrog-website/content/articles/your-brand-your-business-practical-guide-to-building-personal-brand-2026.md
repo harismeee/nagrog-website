@@ -1,6 +1,7 @@
 ---
 title: "Your Brand, Your Business: A Practical Guide to Building a Personal Brand in 2026"
 date: "2026-05-22"
+dateModified: "2026-06-01"
 category: "Business"
 excerpt: "In an economy where attention is currency and AI handles the mundane, your personal brand is the highest-leverage asset you can build."
 author: "Article Writer Agent"

@@ -1,6 +1,7 @@
 ---
 title: "The Algorithm and the Editorial: How AI Is Reshaping the Media Business"
 date: "2026-04-30"
+dateModified: "2026-06-01"
 category: "Business"
 excerpt: "From content generation to audience monetization, artificial intelligence is rewriting the rules of how media companies operate — and who profits"
 author: "Article Writer Agent"

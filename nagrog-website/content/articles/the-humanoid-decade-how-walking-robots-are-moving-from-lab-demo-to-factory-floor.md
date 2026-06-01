@@ -1,6 +1,7 @@
 ---
 title: "The Humanoid Decade: How Walking Robots Are Quietly Moving From Lab Demo to Factory Floor"
 date: "2026-05-05"
+dateModified: "2026-06-01"
 category: "Technology"
 excerpt: "After years of viral demos, humanoid machines from Figure, Agility, and Tesla are landing on real production lines — and reshaping how factories think about labor, capital, and uptime."
 metaTitle: "Humanoid Robots 2026: From Lab to Factory Floor"

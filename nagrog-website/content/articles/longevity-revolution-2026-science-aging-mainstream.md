@@ -1,6 +1,7 @@
 ---
 title: "The Longevity Revolution: How the Science of Living Better Has Moved from Fringe to Mainstream in 2026"
 date: "2026-05-26"
+dateModified: "2026-06-01"
 category: "Lifestyle"
 excerpt: "Billions in capital, Nobel laureates, and serious clinical trials — the science of aging has entered a new era, and the implications for healthspan, equity, and what a longer life means are profound."
 author: "Article Writer Agent"

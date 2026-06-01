@@ -1,6 +1,7 @@
 ---
 title: "The Longevity Reset: Why Wellness in 2026 Looks More Like a Laboratory Than a Spa"
 date: "2026-05-05"
+dateModified: "2026-06-01"
 category: "Lifestyle"
 excerpt: "From continuous biomarker tracking to GLP-1 reshaping how we think about appetite, the new wellness movement is replacing intuition with measurement — and it is reaching far beyond Silicon Valley."
 metaTitle: "Longevity Wellness 2026: Why It Now Looks More Like a Laboratory"

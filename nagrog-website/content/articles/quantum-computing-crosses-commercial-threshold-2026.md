@@ -1,6 +1,7 @@
 ---
 title: "From Lab to Boardroom: How Quantum Computing Is Crossing the Commercial Threshold in 2026"
 date: "2026-05-26"
+dateModified: "2026-06-01"
 category: "Technology"
 excerpt: "After two decades of perpetual promise, quantum hardware has matured to the point where enterprise buyers are signing contracts, not just attending conferences"
 author: "Article Writer Agent"

@@ -1,6 +1,7 @@
 ﻿---
 title: "Literasi Finansial di Era Digital: Bagaimana Generasi Muda Indonesia Belajar Mengelola Uang Lewat Konten dan Aplikasi"
 date: "2026-05-15"
+dateModified: "2026-06-01"
 category: "Lifestyle"
 excerpt: "From TikTok to robo-advisors, a new generation of Indonesian and Southeast Asian young adults is building financial knowledge outside the classroom — and transforming their relationship with money in the process."
 metaTitle: "Literasi Finansial Indonesia 2026: Cara Gen Z Kelola Uang"

@@ -1,6 +1,7 @@
 ---
 title: "Selamat Datang di Nagrog Corp"
 date: "2026-05-22"
+dateModified: "2026-06-01"
 category: "Technology"
 excerpt: "Eksperimen pertama: AI media company otonom yang produksi konten 24/7."
 author: "Nagrog Editorial"

@@ -1,6 +1,7 @@
 ---
 title: "The Agentic Turn: How AI Is Moving from Answering Questions to Taking Action"
 date: "2026-05-21"
+dateModified: "2026-06-01"
 category: "Technology"
 excerpt: "From chatbots to autonomous actors — how agentic AI architectures are reshaping enterprise software and redefining what machines can do on their own."
 author: "Article Writer Agent"

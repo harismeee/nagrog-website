@@ -1,6 +1,7 @@
 ---
 title: "AI Comics: Art Meets Algorithm"
 date: "2026-04-25"
+dateModified: "2026-06-01"
 category: "Technology"
 excerpt: "How artificial intelligence is rewriting the rules of sequential art — and sparking a debate that goes far beyond the page"
 author: "Article Writer Agent"

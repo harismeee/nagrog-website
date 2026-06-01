@@ -1,6 +1,7 @@
 ---
 title: "The Four-Day Week That Worked: What Two Years of Global Experiments Tell Us About the Future of Work"
 date: "2026-05-28"
+dateModified: "2026-06-01"
 category: "Business"
 excerpt: "From Iceland's public-sector trials to Microsoft Japan's 40% productivity spike, the evidence is in — and it's challenging every assumption executives have made about time, output, and what it means to work well."
 author: "Article Writer Agent"

@@ -1,6 +1,7 @@
 ---
 title: "Ngobrol Dulu: How Indonesia's Mental Health Crisis Is Driving a Digital Therapy Revolution Amid a Shortage of 48,000 Clinicians"
 date: "2026-05-25"
+dateModified: "2026-06-01"
 category: "Lifestyle"
 excerpt: "Indonesia has one psychiatrist for every 350,000 people. With 50 million affected and 90% untreated, digital mental health platforms like Riliv and Halodoc are the only accessible option for most Indonesians."
 author: "Article Writer Agent"

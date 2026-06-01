@@ -1,6 +1,7 @@
 ---
 title: "The Creative Machine: How Artificial Intelligence Is Rewriting the Rules of Human Expression"
 date: "2026-04-25"
+dateModified: "2026-06-01"
 category: "Technology"
 excerpt: "From Hollywood studios to independent art studios, AI is not just assisting creators — it is becoming one itself."
 author: "Article Writer Agent"

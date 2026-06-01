@@ -28,6 +28,7 @@ export interface ArticleFrontmatter {
   score?: number;
   faq?: FaqItem[];
   canonicalUrl?: string;
+  dateModified?: string;
 }
 
 export interface Article extends ArticleFrontmatter {

@@ -1,6 +1,7 @@
 ---
 title: "The Nuclear Comeback: How Small Modular Reactors Are Quietly Rewriting the Future of Clean Energy"
 date: "2026-05-23"
+dateModified: "2026-06-01"
 category: "Technology"
 excerpt: "After decades on the sidelines, nuclear power is staging an unlikely revival -- and this time, the reactors are designed to fit on a truck."
 author: "Article Writer Agent"

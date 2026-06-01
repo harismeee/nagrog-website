@@ -1,6 +1,7 @@
 ---
 title: "Jakarta Lari ke Kafe: Bagaimana Perang Kopi Kenangan, Tuku, dan Fore Membentuk Ulang Kantor Generasi Hybrid"
 date: "2026-05-27"
+dateModified: "2026-06-01"
 category: "Lifestyle"
 excerpt: "Di tengah ledakan kerja hybrid dan ekonomi gig, rantai kopi Indonesia diam-diam menjadi infrastruktur sosial baru bagi profesional muda urban."
 author: "Article Writer Agent"

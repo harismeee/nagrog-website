@@ -1,6 +1,7 @@
 ---
 title: "Dokter di Saku: How Halodoc, Alodokter, and Digital Health Are Rewriting Healthcare Access in Indonesia"
 date: "2026-05-21"
+dateModified: "2026-06-01"
 category: "Lifestyle"
 excerpt: "With one doctor per 2,300 people and 17,000 islands, Indonesia's healthcare gap is immense. Digital health platforms are building the infrastructure to close it."
 author: "Article Writer Agent"

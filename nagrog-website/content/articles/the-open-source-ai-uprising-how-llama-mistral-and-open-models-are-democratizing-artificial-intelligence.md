@@ -1,6 +1,7 @@
 ---
 title: "The Open-Source AI Uprising: How Llama, Mistral, and the New Wave of Open Models Are Democratizing Artificial Intelligence"
 date: "2026-05-15"
+dateModified: "2026-06-01"
 category: "Technology"
 excerpt: "Meta, Mistral, and a coalition of research labs are releasing powerful AI models for free — and the consequences for closed-model companies, enterprise technology, and global AI development could be seismic."
 author: "Article Writer Agent"

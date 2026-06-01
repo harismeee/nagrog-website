@@ -1,6 +1,7 @@
 ---
 title: "Money, Machines, and Trust: How AI Is Rewriting Financial Services in 2026"
 date: "2026-05-25"
+dateModified: "2026-06-01"
 category: "Business"
 excerpt: "The banking sector spent years watching AI from a cautious distance. Now, with technology maturing and competitive pressure intensifying, the transformation is accelerating — reshaping everything from home loans to hedge funds."
 author: "Article Writer Agent"

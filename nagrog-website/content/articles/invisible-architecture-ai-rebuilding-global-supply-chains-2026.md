@@ -1,6 +1,7 @@
 ---
 title: "The Invisible Architecture: How AI Is Rebuilding Global Supply Chains in Real Time"
 date: "2026-05-26"
+dateModified: "2026-06-01"
 category: "Business"
 excerpt: "After 2021's cargo crisis stranded an estimated $4 trillion in global trade, a new generation of AI platforms is giving companies something they never had before: the ability to see what is coming."
 author: "Article Writer Agent"

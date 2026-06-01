@@ -1,6 +1,7 @@
 ---
 title: "The Mechanical Coworker Arrives: How Humanoid Robots Are Quietly Walking Into the Factory Floor"
 date: "2026-05-27"
+dateModified: "2026-06-01"
 category: "Technology"
 excerpt: "Figure, Apptronik, Tesla, dan Boston Dynamics bukan lagi sekadar menjalankan demo — mereka menjalankan shift nyata di BMW, Mercedes, Hyundai, dan Amazon. Inilah mengapa 2026 adalah titik balik."
 author: "Article Writer Agent"

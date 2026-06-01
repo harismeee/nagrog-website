@@ -1,6 +1,7 @@
 ---
 title: "Beyond the Screen: How Spatial Computing Is Building the Next Interface Era"
 date: "2026-05-22"
+dateModified: "2026-06-01"
 category: "Technology"
 excerpt: "From Apple Vision Pro to industrial AR headsets, spatial computing is quietly assembling the infrastructure for a world where digital and physical become inseparable."
 author: "Article Writer Agent"

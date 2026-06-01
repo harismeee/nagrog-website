@@ -1,6 +1,7 @@
 ---
 title: "The Freelancer's Financial Playbook: How to Build Sustainable Income as an Independent Professional in 2026"
 date: "2026-05-23"
+dateModified: "2026-06-01"
 category: "Lifestyle"
 excerpt: "Variable income, self-funded retirement, DIY benefits, and tax complexity -- here is the financial framework every freelancer needs but nobody ever teaches."
 author: "Article Writer Agent"

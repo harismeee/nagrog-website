@@ -1,6 +1,7 @@
 ---
 title: "Jualannya di Sini: How TikTok Shop Rewrote Indonesia's Social Commerce Rulebook"
 date: "2026-05-26"
+dateModified: "2026-06-01"
 category: "Lifestyle"
 excerpt: "In 18 months, TikTok Shop captured an estimated 5 percent of Indonesia's $51 billion e-commerce market. Then the government banned it. Then ByteDance paid $1.5 billion to buy back in — and the Indonesian digital economy was never quite the same."
 author: "Article Writer Agent"

@@ -1,6 +1,7 @@
 ---
 title: "Lean and Loaded: How AI-Native Startups Are Rewriting the Economics of Building a Company"
 date: "2026-05-04"
+dateModified: "2026-06-01"
 category: "Business"
 excerpt: "A new generation of founders is reaching tens of millions of dollars in revenue with teams smaller than a single venture-capital partner's calendar — and the playbook they are writing will outlast the hype."
 author: "Article Writer Agent"

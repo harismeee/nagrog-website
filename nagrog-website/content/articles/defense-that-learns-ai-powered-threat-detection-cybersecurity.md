@@ -1,6 +1,7 @@
 ---
 title: "The Defense That Learns: How AI-Powered Threat Detection Is Transforming the Impossible Job of Securing Modern Networks"
 date: "2026-05-25"
+dateModified: "2026-06-01"
 category: "Technology"
 excerpt: "With $4.88M average breach costs and a 3.4-million professional talent gap, AI-powered threat detection has become the only viable path for enterprise cybersecurity in 2026."
 author: "Article Writer Agent"

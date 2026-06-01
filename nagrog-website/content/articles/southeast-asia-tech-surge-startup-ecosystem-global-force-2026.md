@@ -1,6 +1,7 @@
 ---
 title: "The Southeast Asia Tech Surge: Why the Region's Startup Ecosystem Is Becoming a Global Force in 2026"
 date: "2026-05-23"
+dateModified: "2026-06-01"
 category: "Business"
 excerpt: "From Jakarta to Ho Chi Minh City, a quiet revolution in tech investment, talent, and digital infrastructure is reshaping where the world's next great companies are being built."
 author: "Article Writer Agent"

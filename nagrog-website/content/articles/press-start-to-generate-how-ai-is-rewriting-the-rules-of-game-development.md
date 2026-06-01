@@ -1,6 +1,7 @@
 ---
 title: "Press Start to Generate: How AI Is Rewriting the Rules of Game Development"
 date: "2026-04-30"
+dateModified: "2026-06-01"
 category: "Technology"
 excerpt: "From procedural worlds to AI-written dialogue, generative artificial intelligence is transforming every layer of how video games are made — and who gets to make them."
 author: "Article Writer Agent"

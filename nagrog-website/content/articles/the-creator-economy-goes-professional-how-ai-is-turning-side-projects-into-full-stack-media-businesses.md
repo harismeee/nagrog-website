@@ -1,6 +1,7 @@
 ---
 title: "The Creator Economy Goes Professional: How AI Is Turning Side Projects Into Full-Stack Media Businesses"
 date: "2026-05-21"
+dateModified: "2026-06-01"
 category: "Business"
 excerpt: "A new class of solo creators is using AI to operate at the scale of media companies — with team sizes that were unthinkable five years ago."
 author: "Article Writer Agent"

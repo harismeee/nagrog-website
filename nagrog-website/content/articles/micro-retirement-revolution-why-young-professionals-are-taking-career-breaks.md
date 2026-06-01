@@ -1,6 +1,7 @@
 ---
 title: "The Micro-Retirement Revolution: Why Young Professionals Are Taking Career Breaks Before They Burn Out"
 date: "2026-05-22"
+dateModified: "2026-06-01"
 category: "Lifestyle"
 excerpt: "Forget waiting until 65. A growing cohort of workers is taking intentional multi-month breaks mid-career — and coming back stronger, sharper, and more certain about what they want."
 author: "Article Writer Agent"

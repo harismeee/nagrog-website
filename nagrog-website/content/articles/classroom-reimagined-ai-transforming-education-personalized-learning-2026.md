@@ -1,6 +1,7 @@
 ---
 title: "The Classroom Reimagined: How AI Is Transforming Education from Personalized Learning to Lifelong Skill Building"
 date: "2026-05-25"
+dateModified: "2026-06-01"
 category: "Technology"
 excerpt: "Artificial intelligence is moving from pilot programs into production inside schools and universities worldwide — and the implications for teachers, students, and the future of learning are profound."
 author: "Article Writer Agent"

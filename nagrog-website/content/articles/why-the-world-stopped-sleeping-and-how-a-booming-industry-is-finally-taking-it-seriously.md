@@ -1,6 +1,7 @@
 ---
 title: "Why the World Stopped Sleeping — and How a Booming Industry Is Finally Taking It Seriously"
 date: "2026-05-15"
+dateModified: "2026-06-01"
 category: "Lifestyle"
 excerpt: "Science has confirmed what exhausted workers have long suspected: sleep deprivation is the most underrated public health crisis of the modern era. A new wave of clinics, wearables, and therapies is treating it as one."
 author: "Article Writer Agent"

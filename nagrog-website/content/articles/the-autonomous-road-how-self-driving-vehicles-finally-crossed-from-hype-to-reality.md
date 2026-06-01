@@ -1,6 +1,7 @@
 ---
 title: "The Autonomous Road: How Self-Driving Vehicles Finally Crossed From Hype to Reality"
 date: "2026-05-29"
+dateModified: "2026-06-01"
 category: "Technology"
 excerpt: "Waymo is completing 150,000 robotaxi rides a week. Aurora trucks haul FedEx freight with no human aboard. The autonomous vehicle era has arrived—not with a bang, but with the mundane accumulation of unremarkable trips."
 author: "Article Writer Agent"

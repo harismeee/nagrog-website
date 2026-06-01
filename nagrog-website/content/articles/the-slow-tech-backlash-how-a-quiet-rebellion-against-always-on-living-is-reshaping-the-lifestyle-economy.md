@@ -1,6 +1,7 @@
 ---
 title: "The Slow Tech Backlash: How a Quiet Rebellion Against Always-On Living Is Reshaping the Lifestyle Economy"
 date: "2026-05-13"
+dateModified: "2026-06-01"
 category: "Lifestyle"
 excerpt: "Dumbphones, paper planners, screen-free Sundays, and 'analog hours' in major cities — a meaningful share of consumers are pulling back from the always-on internet, and a new wave of products and services is meeting them where they are."
 author: "Article Writer Agent"
