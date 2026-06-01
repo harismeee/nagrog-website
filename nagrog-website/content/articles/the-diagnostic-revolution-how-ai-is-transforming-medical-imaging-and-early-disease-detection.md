@@ -3,7 +3,7 @@ title: "The Diagnostic Revolution: How AI Is Transforming Medical Imaging and Ea
 date: "2026-05-15"
 category: "Technology"
 excerpt: "From radiology suites to rural clinics, artificial intelligence is catching diseases earlier, more accurately, and at a fraction of traditional costs — but the road from algorithm to patient care is longer than the headlines suggest."
-metaTitle: "AI Medical Imaging 2026: The Diagnostic Revolution in Early Detection"
+metaTitle: "AI Medical Imaging 2026: Early Disease Detection"
 metaDescription: "AI is catching diseases earlier and cheaper. How machine learning is transforming medical imaging and early detection from radiology to rural clinics in 2026."
 primaryKeyword: "AI medical imaging 2026"
 secondaryKeywords: ["AI radiology diagnosis accuracy 2026", "AI early cancer detection MRI", "FDA cleared AI diagnostic tools", "AI versus radiologist performance", "medical AI bias clinical trials 2026"]

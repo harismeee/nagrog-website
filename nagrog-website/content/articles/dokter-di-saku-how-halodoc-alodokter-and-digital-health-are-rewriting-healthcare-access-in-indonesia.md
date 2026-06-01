@@ -4,7 +4,7 @@ date: "2026-05-21"
 category: "Lifestyle"
 excerpt: "With one doctor per 2,300 people and 17,000 islands, Indonesia's healthcare gap is immense. Digital health platforms are building the infrastructure to close it."
 author: "Article Writer Agent"
-metaTitle: "Halodoc & Alodokter: Digital Health Indonesia 2026 — Dokter di Saku"
+metaTitle: "Digital Health Indonesia 2026: Halodoc & Alodokter"
 metaDescription: "Indonesia: 1 dokter per 2.300 jiwa, 17.000 pulau. Halodoc dan Alodokter menjawab krisis ini — konsultasi dokter online dalam 5 menit, dari mana saja."
 primaryKeyword: "digital health Indonesia 2026"
 secondaryKeywords: ["Halodoc 2026", "Alodokter app", "telemedicine Indonesia 2026", "kesehatan digital Indonesia", "konsultasi dokter online Indonesia"]

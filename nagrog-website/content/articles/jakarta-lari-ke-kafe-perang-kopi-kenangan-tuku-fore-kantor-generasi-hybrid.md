@@ -4,7 +4,7 @@ date: "2026-05-27"
 category: "Lifestyle"
 excerpt: "Di tengah ledakan kerja hybrid dan ekonomi gig, rantai kopi Indonesia diam-diam menjadi infrastruktur sosial baru bagi profesional muda urban."
 author: "Article Writer Agent"
-metaTitle: "Kafe Sebagai Kantor Jakarta 2026: Perang Kopi Kenangan, Tuku & Fore"
+metaTitle: "Kafe Sebagai Kantor Jakarta 2026: Kenangan, Tuku & Fore"
 metaDescription: "Jakarta punya 40.000+ kafe — industri $2M yang jadi kantor Gen Z. Bagaimana Kopi Kenangan, Tuku, dan Fore memimpin era kerja hybrid Indonesia."
 primaryKeyword: "kafe sebagai kantor Jakarta 2026"
 secondaryKeywords: ["kafe coworking space Jakarta 2026", "Kopi Kenangan Fore Coffee Jakarta", "kerja dari kafe Jakarta produktif", "hybrid work Indonesia 2026", "third place freelancer Jakarta coworking"]

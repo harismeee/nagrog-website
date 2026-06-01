@@ -4,7 +4,7 @@ date: "2026-05-27"
 category: "Technology"
 excerpt: "Figure, Apptronik, Tesla, dan Boston Dynamics bukan lagi sekadar menjalankan demo — mereka menjalankan shift nyata di BMW, Mercedes, Hyundai, dan Amazon. Inilah mengapa 2026 adalah titik balik."
 author: "Article Writer Agent"
-metaTitle: "Humanoid Robots Manufacturing 2026: From Lab Demo to Factory Floor"
+metaTitle: "Humanoid Robots Manufacturing 2026: Factory Floor"
 metaDescription: "Humanoid robots from Figure, Agility, and Tesla are hitting real factory floors in 2026. How walking machines are reshaping labor, capital, and manufacturing."
 primaryKeyword: "humanoid robots manufacturing 2026"
 secondaryKeywords: ["Figure 02 BMW factory humanoid robot 2026", "Tesla Optimus manufacturing deployment 2026", "Apptronik Apollo Mercedes assembly line", "humanoid robot labor cost per unit 2026", "Agility Digit Amazon warehouse robot"]
