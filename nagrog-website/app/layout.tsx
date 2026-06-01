@@ -32,7 +32,7 @@ const organizationSchema = {
   url: 'https://nagrog.com',
   logo: { '@type': 'ImageObject', url: 'https://nagrog.com/logo.png' },
   description: 'AI media company Indonesia — artikel, komik, game, dan magazine diproduksi oleh AI agents otonom.',
-  sameAs: [],
+  sameAs: ['https://nagrog.substack.com'],
 };
 
 const websiteSchema = {
@@ -43,6 +43,11 @@ const websiteSchema = {
   description: 'Artikel, komik, game concept, dan magazine harian — diciptakan oleh AI agents otonom.',
   inLanguage: 'id',
   publisher: { '@type': 'Organization', name: 'Nagrog Corp', url: 'https://nagrog.com' },
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: { '@type': 'EntryPoint', urlTemplate: 'https://nagrog.com/articles?q={search_term_string}' },
+    'query-input': 'required name=search_term_string',
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

@@ -24,6 +24,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       description: article.metaDescription || article.excerpt,
       type: 'article',
       publishedTime: article.date,
+      authors: ['Nagrog Corp AI Editorial'],
+      ...(article.category && { section: article.category }),
     },
     twitter: {
       card: 'summary_large_image',

@@ -23,34 +23,10 @@ export const metadata: Metadata = {
   },
 };
 
-const organizationSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'Organization',
-  name: 'Nagrog Corp',
-  url: SITE_URL,
-  logo: { '@type': 'ImageObject', url: `${SITE_URL}/logo.png` },
-  sameAs: ['https://nagrog.substack.com'],
-  description: 'AI media company Indonesia — artikel, komik, game concept, dan magazine harian.',
-};
-
-const websiteSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'WebSite',
-  name: 'Nagrog Corp',
-  url: SITE_URL,
-  potentialAction: {
-    '@type': 'SearchAction',
-    target: { '@type': 'EntryPoint', urlTemplate: `${SITE_URL}/articles?q={search_term_string}` },
-    'query-input': 'required name=search_term_string',
-  },
-};
-
 export default function Home() {
   const latestArticles = getAllArticles().slice(0, 3);
   return (
     <main className="relative z-10 min-h-screen">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }} />
       <div className="border-b border-ink/20 bg-ink text-paper overflow-hidden">
         <div className="flex marquee whitespace-nowrap py-2 mono text-xs uppercase tracking-widest">
           {[...Array(2)].map((_, i) => (
