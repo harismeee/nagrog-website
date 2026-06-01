@@ -6,7 +6,7 @@ genre: "Sci-Fi"
 excerpt: "Banda Aceh 2041. RLY-77, sistem AI yang memilih tetap menyiarkan hingga menara runtuh."
 author: "Comic Creator AI"
 metaTitle: "Sinyal Terakhir — Komik Sci-Fi Indonesia 2026: AI & Teknologi"
-metaDescription: "Banda Aceh 2041: RLY-77, sistem AI relay radio, memilih tetap menyiarkan hingga menara runtuh. Komik sci-fi tentang kewajiban, keberanian, dan sinyal terakhir."
+metaDescription: "Banda Aceh 2041: RLY-77, AI relay radio, tetap menyiarkan hingga menara runtuh. Komik sci-fi Indonesia 2026 tentang kewajiban dan sinyal terakhir. 12 panel."
 primaryKeyword: "komik sci-fi Indonesia 2026"
 secondaryKeywords: ["komik AI Indonesia", "webtoon sci-fi Indonesia", "komik robot Indonesia", "Nagrog komik"]
 panels: 12
