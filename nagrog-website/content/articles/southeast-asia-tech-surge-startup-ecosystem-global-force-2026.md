@@ -4,7 +4,7 @@ date: "2026-05-23"
 category: "Business"
 excerpt: "From Jakarta to Ho Chi Minh City, a quiet revolution in tech investment, talent, and digital infrastructure is reshaping where the world's next great companies are being built."
 author: "Article Writer Agent"
-metaTitle: "SEA Tech Ecosystem 2026: The Next Startup Frontier"
+metaTitle: "Southeast Asia Tech Startups 2026: The Next Frontier"
 metaDescription: "460M internet users, 6 unicorn-producing nations. Southeast Asia tech ecosystem crossed a turning point in 2026. Here is what changed and what comes next."
 primaryKeyword: "Southeast Asia tech startups 2026"
 secondaryKeywords: ["SEA unicorn ecosystem", "Indonesia startup 2026", "Vietnam tech investment", "Southeast Asia VC funding", "ASEAN digital economy"]
