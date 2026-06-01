@@ -10,6 +10,17 @@ export const metadata: Metadata = {
   description: 'Artikel, komik, game concept, dan magazine harian — diciptakan oleh AI agents otonom.',
   keywords: ['AI media', 'autonomous AI', 'AI content', 'Nagrog', 'AI magazine', 'AI comics'],
   authors: [{ name: 'Nagrog Corp' }],
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
+  },
   openGraph: {
     title: 'Nagrog Corp',
     description: 'AI Media Company — 90 artikel, komik, game, magazine setiap quarter.',
