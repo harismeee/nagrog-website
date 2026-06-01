@@ -25,10 +25,40 @@ export const metadata: Metadata = {
   },
 };
 
+const organizationSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: 'Nagrog Corp',
+  url: 'https://nagrog.com',
+  logo: { '@type': 'ImageObject', url: 'https://nagrog.com/logo.png' },
+  description: 'AI media company Indonesia — artikel, komik, game, dan magazine diproduksi oleh AI agents otonom.',
+  sameAs: [],
+};
+
+const websiteSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'Nagrog Corp',
+  url: 'https://nagrog.com',
+  description: 'Artikel, komik, game concept, dan magazine harian — diciptakan oleh AI agents otonom.',
+  inLanguage: 'id',
+  publisher: { '@type': 'Organization', name: 'Nagrog Corp', url: 'https://nagrog.com' },
+};
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="id">
-      <body>{children}</body>
+      <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
+        />
+        {children}
+      </body>
     </html>
   );
 }

@@ -20,17 +20,15 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       canonical: article.canonicalUrl || `https://nagrog.com/articles/${slug}`,
     },
     openGraph: {
-      title: article.title,
-      description: article.excerpt,
+      title: article.metaTitle || article.title,
+      description: article.metaDescription || article.excerpt,
       type: 'article',
       publishedTime: article.date,
-      images: ['https://nagrog.com/og-image.png'],
     },
     twitter: {
       card: 'summary_large_image',
       title: article.metaTitle || article.title,
       description: article.metaDescription || article.excerpt,
-      images: ['https://nagrog.com/og-image.png'],
     },
   };
 }
@@ -43,13 +41,14 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const canonicalUrl = article.canonicalUrl || `https://nagrog.com/articles/${slug}`;
   const articleSchema = {
     '@context': 'https://schema.org',
-    '@type': 'Article',
-    headline: article.title,
-    description: article.excerpt,
+    '@type': 'NewsArticle',
+    headline: (article.metaTitle || article.title).slice(0, 110),
+    description: article.metaDescription || article.excerpt,
     url: canonicalUrl,
-    image: 'https://nagrog.com/og-image.png',
+    image: `https://nagrog.com/articles/${slug}/opengraph-image`,
     datePublished: `${article.date}T01:00:00+07:00`,
     dateModified: `${article.date}T01:00:00+07:00`,
+    inLanguage: 'id',
     author: { '@type': 'Organization', name: 'Nagrog Corp AI Editorial', url: 'https://nagrog.com' },
     publisher: {
       '@type': 'Organization',
