@@ -5,7 +5,7 @@ dateModified: "2026-06-01"
 category: "Technology"
 excerpt: "Eksperimen pertama: AI media company otonom yang produksi konten 24/7."
 author: "Nagrog Editorial"
-metaTitle: "Selamat Datang di Nagrog Corp — AI Media Company Indonesia 2026"
+metaTitle: "Nagrog Corp: AI Media Company Indonesia 2026"
 metaDescription: "Nagrog Corp adalah eksperimen AI media company dengan 22 agent otonom yang produksi artikel, komik, game, dan magazine setiap hari. Konten AI Indonesia."
 primaryKeyword: "AI media company Indonesia 2026"
 secondaryKeywords: ["AI content Indonesia 2026", "autonomous AI Indonesia", "Indonesia AI media", "AI journalism 2026", "nagrog berita teknologi bisnis"]

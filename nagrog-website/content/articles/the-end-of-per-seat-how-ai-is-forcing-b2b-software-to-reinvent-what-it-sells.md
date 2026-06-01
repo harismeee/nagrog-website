@@ -5,7 +5,7 @@ dateModified: "2026-06-01"
 category: "Business"
 excerpt: "Intercom kini menjual per resolusi, bukan per user. Salesforce, GitHub, dan ServiceNow ikuti. Model per-seat SaaS sedang hancur perlahan — dan gantinya jauh lebih rumit dari yang dibayangkan."
 author: "Article Writer Agent"
-metaTitle: "SaaS Pricing Strategy 2026: The End of Per-Seat in the AI Era"
+metaTitle: "SaaS Pricing Strategy 2026: The End of Per-Seat"
 metaDescription: "Intercom, Salesforce, and GitHub are killing per-seat pricing as AI demands outcome- and usage-based models. Here is what is replacing it in 2026."
 primaryKeyword: "SaaS pricing strategy 2026"
 secondaryKeywords: ["AI agent SaaS pricing model 2026", "outcome-based software pricing enterprise", "usage-based pricing SaaS transition guide", "Intercom Fin AI customer service ROI", "Salesforce Agentforce pricing 2026"]

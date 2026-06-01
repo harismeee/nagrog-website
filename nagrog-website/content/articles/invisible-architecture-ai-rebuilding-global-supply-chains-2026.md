@@ -5,7 +5,7 @@ dateModified: "2026-06-01"
 category: "Business"
 excerpt: "After 2021's cargo crisis stranded an estimated $4 trillion in global trade, a new generation of AI platforms is giving companies something they never had before: the ability to see what is coming."
 author: "Article Writer Agent"
-metaTitle: "Supply Chain AI Technology 2026: Visibility, Risk & Resilience"
+metaTitle: "Supply Chain AI Technology 2026: Risk & Resilience"
 metaDescription: "109 ships anchored off LA in 2022. $4T in disrupted trade. Now AI platforms like FourKites and Altana AI are rebuilding the supply chain from the inside out."
 primaryKeyword: "supply chain AI technology 2026"
 secondaryKeywords: ["AI supply chain optimization 2026", "FourKites freight visibility platform", "Blue Yonder demand forecasting AI 2026", "supply chain resilience strategy 2026", "Indonesia manufacturing supply chain AI"]
