@@ -55,6 +55,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     publisher: {
       '@type': 'Organization',
       name: 'Nagrog Corp',
+      url: 'https://nagrog.com',
       logo: { '@type': 'ImageObject', url: 'https://nagrog.com/logo.png' },
     },
     isAccessibleForFree: true,

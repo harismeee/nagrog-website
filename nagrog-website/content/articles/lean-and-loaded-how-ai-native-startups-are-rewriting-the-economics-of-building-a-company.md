@@ -20,7 +20,7 @@ faq:
     answer: "It is a common misconception that AI tooling lowers the talent bar at startups. The opposite is closer to the truth."
   - question: "What are the hidden risks of running an AI-native startup?"
     answer: "For all their structural advantages, AI-native startups face a distinct set of risks that founders are still learning to navigate. The most acute is platform dependency."
-  - question: "What are the key takeaways from this analysis of lean and loaded?"
+  - question: "What are the key principles behind how AI-native startups operate with small teams in 2026?"
     answer: "This article examines lean and loaded in depth, covering market dynamics, technological shifts, and strategic implications for individuals and businesses navigating these changes in 2026."
 ---
 
