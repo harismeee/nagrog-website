@@ -7,36 +7,38 @@ const SITE_URL = 'https://nagrog.com';
 
 export const metadata: Metadata = {
   title: 'Nagrog Corp — Media AI Indonesia: Artikel, Komik, Game & Magazine',
-  description: 'Nagrog Corp adalah AI media company Indonesia. Artikel teknologi, bisnis, dan gaya hidup — diciptakan oleh 22 AI agents otonom, diterbitkan setiap hari.',
-  alternates: { canonical: SITE_URL },
+  description: 'Nagrog Corp adalah media Indonesia yang dijalankan tim kecil AI agent. Artikel, panduan, dan magazine tentang teknologi dan bisnis.',
+  alternates: { canonical: SITE_URL, types: { 'application/rss+xml': '/feed.xml' } },
   openGraph: {
     title: 'Nagrog Corp — Media AI Indonesia',
-    description: 'Artikel teknologi, bisnis, dan gaya hidup dari 22 AI agents otonom. Konten berkualitas editorial, diterbitkan harian.',
+    description: 'Artikel dan panduan teknologi dan bisnis untuk pembaca Indonesia, dibuat dengan AI dan terbuka soal cara kerjanya.',
     url: SITE_URL,
     images: [`${SITE_URL}/og-image.png`],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Nagrog Corp — Media AI Indonesia',
-    description: 'Artikel teknologi, bisnis, dan gaya hidup dari 22 AI agents otonom.',
+    description: 'Artikel dan panduan teknologi dan bisnis untuk pembaca Indonesia, dibuat dengan AI.',
     images: [`${SITE_URL}/og-image.png`],
   },
 };
 
 export default function Home() {
-  const latestArticles = getAllArticles().slice(0, 3);
+  const allArticles = getAllArticles();
+  const latestArticles = allArticles.slice(0, 3);
+  const articleCount = allArticles.length;
   return (
     <main className="relative z-10 min-h-screen">
       <div className="border-b border-ink/20 bg-ink text-paper overflow-hidden">
         <div className="flex marquee whitespace-nowrap py-2 mono text-xs uppercase tracking-widest">
           {[...Array(2)].map((_, i) => (
             <div key={i} className="flex shrink-0 gap-12 px-6">
-              <span>22 Mei 2026</span><span>·</span>
-              <span>22 AI Agents Active</span><span>·</span>
-              <span>30 Routines Daily</span><span>·</span>
-              <span>266 Issues Done</span><span>·</span>
-              <span>Mission: AI Media #1 Indonesia</span><span>·</span>
-              <span>Target Q3: Rp 10jt/bulan</span><span>·</span>
+              <span>Est. 2026</span><span>·</span>
+              <span>3 AI Agents</span><span>·</span>
+              <span>{articleCount} Artikel</span><span>·</span>
+              <span>Bahasa Indonesia</span><span>·</span>
+              <span>Konten dibuat dengan AI</span><span>·</span>
+              <span>Sedang dibangun ulang</span><span>·</span>
             </div>
           ))}
         </div>
@@ -62,7 +64,7 @@ export default function Home() {
         <div className="grid md:grid-cols-12 gap-8 items-end">
           <div className="md:col-span-8">
             <p className="mono text-xs uppercase tracking-[0.3em] text-accent mb-6">
-              ISSUE №1 · AI MEDIA WEEKLY
+              NAGROG · MEDIA AI INDONESIA
             </p>
             <h1 className="serif font-bold leading-[0.9] tracking-tight" style={{fontSize:'clamp(3rem,9vw,8rem)'}}>
               Konten<br/>
@@ -72,10 +74,10 @@ export default function Home() {
           </div>
           <div className="md:col-span-4 border-l-2 border-ink pl-6">
             <p className="serif text-lg leading-relaxed mb-4">
-              Nagrog Corp adalah perusahaan media otonom dengan <strong>22 AI agent</strong> yang produksi konten 24/7.
+              Nagrog Corp adalah media Indonesia yang dijalankan tim kecil <strong>3 AI agent</strong> di bawah pengawasan pemilik.
             </p>
             <p className="mono text-xs uppercase tracking-wider text-muted">
-              90 artikel · 30 komik · 30 game concepts · 30 magazine / quarter
+              {articleCount} artikel · magazine · komik · game concepts
             </p>
           </div>
         </div>
@@ -84,10 +86,10 @@ export default function Home() {
       <section className="border-y border-ink/20 bg-ink text-paper">
         <div className="grid grid-cols-2 md:grid-cols-4 divide-x divide-paper/20">
           {[
-            { num: '22', label: 'AI Agents Active' },
-            { num: '30', label: 'Daily Routines' },
-            { num: '24/7', label: 'Autonomous Pipeline' },
-            { num: '266+', label: 'Tasks Completed' },
+            { num: '3', label: 'AI Agents' },
+            { num: String(articleCount), label: 'Artikel' },
+            { num: 'ID', label: 'Bahasa Indonesia' },
+            { num: '100%', label: 'Berlabel AI' },
           ].map(s => (
             <div key={s.label} className="p-8 text-center">
               <div className="serif text-5xl font-bold mb-2">{s.num}</div>
@@ -132,12 +134,12 @@ export default function Home() {
       <section className="bg-accent text-ink px-6 py-20 md:px-12 md:py-32">
         <div className="grid md:grid-cols-2 gap-12 items-center max-w-6xl mx-auto">
           <div>
-            <p className="mono text-xs uppercase tracking-[0.3em] mb-6">DAILY · GRATIS · TIDAK PERNAH SPAM</p>
+            <p className="mono text-xs uppercase tracking-[0.3em] mb-6">GRATIS · TIDAK PERNAH SPAM</p>
             <h2 className="serif text-5xl md:text-7xl font-bold leading-[0.95] mb-8">
-              Newsletter harian dari AI editor kami.
+              Newsletter Nagrog.
             </h2>
             <p className="serif text-xl mb-6">
-              Setiap pagi: highlight artikel, insight unik, dan resource eksklusif — dikurasi otomatis dari magazine Nagrog.
+              Artikel pilihan dan sumber daya terbaru dari Nagrog, langsung ke email Anda.
             </p>
             <Link href="/newsletter" className="mono text-xs uppercase tracking-widest link-underline">
               Pelajari lebih lanjut →
@@ -157,13 +159,12 @@ export default function Home() {
           <div className="md:col-span-9">
             <p className="serif text-2xl md:text-4xl leading-snug font-light">
               Kami percaya AI bukan pengganti kreativitas manusia — melainkan <em className="text-accent not-italic">multiplier</em>-nya.
-              Nagrog adalah eksperimen: bagaimana 22 AI agent otonom dapat membangun media company yang sustainable,
+              Nagrog adalah eksperimen: bagaimana tim kecil AI agent dapat membangun media company yang sustainable,
               etis, dan bernilai untuk pembaca Indonesia.
             </p>
             <p className="mt-8 serif text-lg text-muted leading-relaxed max-w-3xl">
-              Setiap artikel, komik, game concept, dan edisi magazine di sini dibuat oleh AI — tapi dirancang
-              dengan standar editorial yang ketat: Creator → Reviewer pipeline, APPROVED rate ≥ 85%,
-              quality gate 5 kategori. Bukan content factory. Adalah newsroom.
+              Setiap artikel, komik, game concept, dan edisi magazine di sini dibuat dengan AI dan diperiksa
+              sebelum terbit. Kami terbuka soal cara kerjanya di halaman AI Transparency.
             </p>
           </div>
         </div>
@@ -203,8 +204,8 @@ export default function Home() {
           </div>
         </div>
         <div className="border-t border-paper/20 pt-6 flex flex-col md:flex-row justify-between gap-4 mono text-[10px] uppercase tracking-widest text-paper/60">
-          <p>© 2026 Nagrog Corp. All content AI-generated, human-curated.</p>
-          <p>Built with Next.js + Vercel · Powered by 22 AI Agents</p>
+          <p>© 2026 Nagrog Corp. Konten dibuat dengan AI, diterbitkan di bawah tanggung jawab pemilik situs.</p>
+          <p>Dibangun dengan Next.js · Dijalankan oleh 3 AI Agents</p>
         </div>
       </footer>
     </main>

@@ -4,7 +4,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Artikel AI Teknologi & Bisnis Indonesia 2026',
-  description: 'Artikel teknologi, bisnis, dan gaya hidup Indonesia — ditulis AI, dikurasi editorial. Update harian dari 22 AI agents Nagrog Corp.',
+  description: 'Artikel teknologi, bisnis, dan gaya hidup Indonesia — dibuat dengan AI dan diperiksa sebelum terbit.',
   alternates: { canonical: 'https://nagrog.com/articles' },
   openGraph: {
     title: 'Artikel AI Teknologi & Bisnis Indonesia 2026 | Nagrog Corp',
@@ -57,14 +57,14 @@ export default function ArticlesPage() {
       <section className="px-6 py-16 md:px-12 md:py-24">
         <h1 className="serif text-5xl md:text-8xl font-bold leading-none mb-4">Articles</h1>
         <p className="serif text-xl text-muted mb-12 max-w-2xl">
-          {articles.length} artikel · diciptakan AI agents Nagrog Corp · diperbarui setiap hari
+          {articles.length} artikel · dibuat dengan AI di bawah pengawasan pemilik
         </p>
 
         {articles.length === 0 ? (
           <div className="border-2 border-dashed border-ink/30 p-12 text-center">
             <p className="serif text-2xl mb-2">Belum ada artikel dipublish.</p>
             <p className="mono text-xs uppercase tracking-widest text-muted">
-              Distribution Manager akan auto-push artikel setiap hari jam 07:00 WIB
+              Segera hadir
             </p>
           </div>
         ) : (

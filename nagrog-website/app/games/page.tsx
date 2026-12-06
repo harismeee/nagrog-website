@@ -43,14 +43,14 @@ export default function GamesPage() {
         </p>
         <h1 className="serif text-5xl md:text-8xl font-bold leading-none mb-4">Games</h1>
         <p className="serif text-xl text-muted mb-12 max-w-2xl">
-          {games.length} game concept · 1 baru setiap hari dari Android Game Developer AI · ready untuk dipitch ke publisher
+          {games.length} game concept · dibuat dengan AI
         </p>
 
         {games.length === 0 ? (
           <div className="border-2 border-dashed border-ink/30 p-12 text-center">
             <p className="serif text-2xl mb-2">Belum ada game concept dipublish.</p>
             <p className="mono text-xs uppercase tracking-widest text-muted">
-              Android Game Developer akan auto-push concept setiap hari jam 07:00 WIB
+              Segera hadir
             </p>
           </div>
         ) : (

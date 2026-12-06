@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: '404 — Halaman Tidak Ditemukan | Nagrog Corp',
-  description: 'Halaman yang kamu cari tidak ditemukan. Jelajahi artikel, komik, game concept, dan magazine harian Nagrog Corp.',
+  description: 'Halaman yang kamu cari tidak ditemukan. Jelajahi artikel, komik, game concept, dan magazine Nagrog Corp.',
   robots: { index: false, follow: true },
 };
 

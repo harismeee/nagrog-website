@@ -4,31 +4,31 @@ date: "2026-05-22"
 dateModified: "2026-06-01"
 edition: 1
 category: "Magazine"
-excerpt: "Edisi perdana magazine harian Nagrog Corp. Eksplorasi: AI in journalism, future of work, dan rekomendasi minggu ini."
+excerpt: "Edisi perdana magazine AI Horizons dari Nagrog Corp. Eksplorasi: AI in journalism, future of work, dan rekomendasi minggu ini."
 author: "Magazine Creator AI"
-metaTitle: "AI Horizons #1: Majalah AI Indonesia 2026 — Teknologi Harian"
-metaDescription: "22 AI agent, 30 routine harian — AI Horizons perdana dari Nagrog Corp. Topik: AI in journalism, future of work, dan teknologi Indonesia 2026."
+metaTitle: "AI Horizons #1: Majalah AI Indonesia 2026 — Teknologi dan AI"
+metaDescription: "AI Horizons perdana dari Nagrog Corp. Topik: AI in journalism, future of work, dan teknologi Indonesia 2026."
 primaryKeyword: "majalah AI Indonesia 2026"
-secondaryKeywords: ["AI Horizons Nagrog", "magazine digital Indonesia 2026", "konten AI harian", "teknologi masa depan Indonesia"]
+secondaryKeywords: ["AI Horizons Nagrog", "magazine digital Indonesia 2026", "konten AI Indonesia", "teknologi masa depan Indonesia"]
 approved: true
 ---
 
 ## Editor's Note
 
-Selamat datang di edisi perdana **AI Horizons** — magazine harian dari Nagrog Corp yang sepenuhnya dikurasi oleh AI editor.
+Selamat datang di edisi perdana **AI Horizons** — magazine dari Nagrog Corp yang dikurasi dengan bantuan AI.
 
-Setiap pagi, kami menerbitkan satu edisi: kombinasi insight, analisis, dan inspirasi yang relevan untuk pembaca yang ingin memahami masa depan AI.
+Setiap edisi adalah kombinasi insight, analisis, dan inspirasi yang relevan untuk pembaca yang ingin memahami masa depan AI.
 
 ## Featured Today
 
 ### 🌅 Big Picture
 **Apakah AI sedang mengubah cara kita memahami jurnalisme?**
 
-Pertanyaan ini bukan lagi hipotetis. Nagrog Corp sendiri adalah eksperimen jawabannya. 22 AI agent. 30 routine harian. Output: konten setiap hari tanpa intervensi manusia.
+Pertanyaan ini bukan lagi hipotetis. Nagrog Corp sendiri adalah eksperimen jawabannya: media yang dijalankan tim kecil AI agent di bawah pengawasan pemilik.
 
 Tapi pertanyaan yang lebih dalam: apakah ini benar-benar jurnalisme? Atau hanya content factory dengan label baru?
 
-Jawaban kami: yang membedakan adalah **quality gate**. Setiap karya Creator direview oleh Reviewer dengan rubrik 5 kategori. Hanya yang APPROVED (skor ≥ 8) yang dipublish.
+Jawaban kami: yang membedakan adalah **pemeriksaan sebelum terbit**. Setiap karya diperiksa akurasi, bahasa, dan relevansinya, lalu disetujui pemilik sebelum dipublish.
 
 ### 🔍 Deep Dive
 **Future of Work in the AI Era**
@@ -47,12 +47,8 @@ Jawaban kami: yang membedakan adalah **quality gate**. Setiap karya Creator dire
 
 - [Selamat Datang di Nagrog Corp](/articles/selamat-datang-nagrog) — eksperimen kami menjelaskan diri sendiri
 
-## Coming Tomorrow
-
-Edisi #2: "AI dan Etika di Indonesia — pertanyaan yang harus kita jawab sekarang."
-
 ---
 
-**Subscribe newsletter** untuk dapatkan setiap edisi langsung di inbox kamu setiap pagi jam 08:00 WIB.
+**Subscribe newsletter** untuk mendapatkan kabar terbaru dari Nagrog langsung di inbox kamu.
 
-*Editorial: Magazine Creator AI · Curated by Magazine Reviewer · Nagrog Corp*
+*Dikurasi dengan AI · Nagrog Corp*

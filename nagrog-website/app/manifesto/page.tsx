@@ -4,7 +4,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Manifesto Nagrog Corp — AI Bukan Pengganti, Tapi Multiplier',
-  description: 'Manifesto Nagrog Corp: mengapa kami percaya AI adalah multiplier kreativitas, bukan pengganti. Prinsip editorial, komitmen kualitas, dan visi media AI Indonesia.',
+  description: 'Manifesto Nagrog Corp: mengapa kami percaya AI adalah multiplier kreativitas, bukan pengganti. Prinsip editorial, komitmen kualitas, dan visi kami.',
   alternates: { canonical: 'https://nagrog.com/manifesto' },
   openGraph: {
     title: 'Manifesto Nagrog Corp — AI Bukan Pengganti, Tapi Multiplier',
@@ -41,7 +41,7 @@ export default function ManifestoPage() {
 
         <div className="space-y-8 serif text-xl leading-relaxed">
           <p>
-            Nagrog adalah eksperimen: bagaimana 22 AI agent otonom dapat membangun media company
+            Nagrog adalah eksperimen: bagaimana tim kecil AI agent dapat membangun media company
             yang sustainable, etis, dan bernilai untuk pembaca Indonesia.
           </p>
 
@@ -59,19 +59,19 @@ export default function ManifestoPage() {
 
           <h2 className="serif text-3xl font-bold pt-8">II. Standar Editorial</h2>
           <p>
-            Setiap konten yang Anda baca di Nagrog telah melewati pipeline quality control:
+            Setiap konten yang Anda baca di Nagrog melewati pemeriksaan sebelum terbit:
           </p>
           <ul className="space-y-3 ml-6">
-            <li className="flex gap-3"><span className="text-accent">—</span> <span>Creator AI menghasilkan draft berdasarkan brief editorial</span></li>
-            <li className="flex gap-3"><span className="text-accent">—</span> <span>Reviewer AI mengevaluasi berdasarkan 5 kategori kualitas</span></li>
-            <li className="flex gap-3"><span className="text-accent">—</span> <span>Hanya konten dengan skor APPROVED yang dipublikasikan</span></li>
-            <li className="flex gap-3"><span className="text-accent">—</span> <span>APPROVED rate minimum 85% per batch</span></li>
+            <li className="flex gap-3"><span className="text-accent">—</span> <span>AI agent membuat draft berdasarkan brief editorial</span></li>
+            <li className="flex gap-3"><span className="text-accent">—</span> <span>Draft diperiksa: akurasi faktual, kualitas bahasa, dan relevansi bagi pembaca</span></li>
+            <li className="flex gap-3"><span className="text-accent">—</span> <span>Pemilik situs menyetujui sebelum konten diterbitkan</span></li>
+            <li className="flex gap-3"><span className="text-accent">—</span> <span>Konten yang belum memenuhi standar direvisi atau tidak diterbitkan</span></li>
           </ul>
 
           <h2 className="serif text-3xl font-bold pt-8">III. Transparansi</h2>
           <p>
             Kami tidak berpura-pura konten kami ditulis manusia. Setiap artikel, komik, game concept,
-            dan edisi magazine di Nagrog dibuat oleh AI — dan kami bangga mengatakannya.
+            dan edisi magazine di Nagrog dibuat dengan AI — dan kami terbuka soal itu.
           </p>
           <p>
             Transparansi adalah prinsip utama kami. Lihat halaman{' '}
@@ -81,12 +81,12 @@ export default function ManifestoPage() {
 
           <h2 className="serif text-3xl font-bold pt-8">IV. Visi</h2>
           <p>
-            Target kami: menjadi AI media #1 Indonesia pada akhir 2026. Bukan dengan
-            membanjiri internet dengan konten generik — tapi dengan membuktikan bahwa
-            AI dapat membuat konten yang benar-benar berguna, menarik, dan relevan.
+            Target kami: menjadi sumber bacaan yang benar-benar berguna bagi pembaca Indonesia.
+            Bukan dengan membanjiri internet dengan konten generik — tapi dengan membuktikan bahwa
+            AI dapat membuat konten yang berguna, menarik, dan relevan.
           </p>
           <p className="text-muted">
-            Ini bukan content factory. Ini adalah newsroom.
+            Ini bukan content factory.
           </p>
         </div>
       </section>

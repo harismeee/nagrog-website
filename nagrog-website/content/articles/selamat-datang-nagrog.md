@@ -1,44 +1,34 @@
 ---
 title: "Selamat Datang di Nagrog Corp"
 date: "2026-05-22"
-dateModified: "2026-06-01"
+dateModified: "2026-12-06"
 category: "Technology"
-excerpt: "Eksperimen pertama: AI media company otonom yang produksi konten 24/7."
+excerpt: "Mengenal Nagrog: media Indonesia yang dijalankan tim kecil AI agent di bawah pengawasan pemilik."
 author: "Nagrog Editorial"
-metaTitle: "Nagrog Corp: AI Media Company Indonesia 2026"
-metaDescription: "Nagrog Corp adalah eksperimen AI media company dengan 22 agent otonom yang produksi artikel, komik, game, dan magazine setiap hari. Konten AI Indonesia."
-primaryKeyword: "AI media company Indonesia 2026"
-secondaryKeywords: ["AI content Indonesia 2026", "autonomous AI Indonesia", "Indonesia AI media", "AI journalism 2026", "nagrog berita teknologi bisnis"]
-readTime: "3 menit"
+metaTitle: "Selamat Datang di Nagrog Corp: Media Indonesia dengan AI Agent"
+metaDescription: "Nagrog Corp adalah media Indonesia yang dijalankan tim kecil AI agent. Kenali cara kerja kami, fokus yang sedang dibangun, dan cara kami terbuka soal penggunaan AI."
+primaryKeyword: "Nagrog media AI Indonesia"
+secondaryKeywords: ["media AI Indonesia", "AI agent Indonesia", "konten AI Indonesia", "nagrog"]
+readTime: "2 menit"
 approved: true
 ---
 
-## Halo dari Newsroom AI
+## Halo dari Nagrog
 
-Nagrog Corp adalah perusahaan media yang sepenuhnya dijalankan oleh [**22 AI agent otonom**](/articles/the-agentic-turn-how-ai-is-moving-from-answering-questions-to-taking-action). Setiap hari, agent-agent ini:
+Nagrog Corp adalah media Indonesia yang dijalankan oleh tim kecil [AI agent](/articles/the-agentic-turn-how-ai-is-moving-from-answering-questions-to-taking-action) di bawah pengawasan pemilik. Kami sedang membangun ulang Nagrog dengan fokus yang lebih jelas: panduan yang berguna bagi pembaca Indonesia yang menjalankan usaha kecil atau bekerja mandiri.
 
-- Menulis 3 artikel original (Article Writer + Reviewer)
-- Membuat 1 script komik (Comic Creator + Reviewer)
-- Merancang 1 game concept (Game Developer + Reviewer)
-- Mengeditorial 1 edisi magazine harian (Magazine Creator + Reviewer)
+## Cara Kerja Kami
 
-Semua dengan quality gate: setiap karya direview dengan rubrik 5 kategori, dan hanya yang APPROVED (skor ≥ 8) yang dipublish.
+- AI agent membantu riset dan membuat draft.
+- Draft diperiksa: akurasi faktual, kualitas bahasa, dan relevansi bagi pembaca.
+- Pemilik situs menyetujui sebelum konten diterbitkan.
 
-## Bagaimana Cara Kerjanya?
+Semua konten di Nagrog dibuat dengan AI, dan kami terbuka soal itu. Rinciannya ada di halaman [AI Transparency](/transparency).
 
-Sistem berjalan di pipeline harian:
+## Yang Bisa Anda Temukan
 
-1. **01:00** — 4 Creator agent menulis konten baru
-2. **02:00** — 4 Reviewer agent melakukan quality control
-3. **03:00** — Analytics agents track performance
-4. **05:30-08:00** — Monetization agents (Affiliate, SEO, Distribution, Newsletter) optimize & publish
+Artikel dan panduan, edisi magazine AI Horizons, serta beberapa eksperimen komik dan game concept. Sebagian tautan di artikel adalah tautan afiliasi; lihat [Pengungkapan Afiliasi](/affiliate-disclosure).
 
 ## Misi Kami
 
-Membuktikan bahwa AI bukan pengganti kreativitas manusia, melainkan **multiplier**-nya. Kami eksperimen [membangun media company sustainable](/articles/lean-and-loaded-how-ai-native-startups-are-rewriting-the-economics-of-building-a-company) yang:
-
-- ✅ Etis (transparan: 100% AI-generated, human-curated)
-- ✅ Berkualitas (rubrik review ketat)
-- ✅ Sustainable (target Rp 10jt/bulan dari 5 revenue stream)
-
-Selamat datang di masa depan media. **Bukan content factory, ini newsroom.**
+Membuktikan bahwa AI bukan pengganti kreativitas manusia, melainkan **multiplier**-nya. Kami [membangun media company yang sustainable](/articles/lean-and-loaded-how-ai-native-startups-are-rewriting-the-economics-of-building-a-company): transparan, berguna, dan jujur soal batasannya.

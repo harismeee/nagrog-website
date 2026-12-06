@@ -4,12 +4,12 @@ import Header from '@/components/Header';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'AI Horizons Magazine — Edisi Harian Indonesia 2026',
-  description: 'AI Horizons: magazine harian AI dikurasi Nagrog Corp. Teknologi, bisnis, dan budaya dari sudut pandang kecerdasan buatan — edisi baru setiap hari.',
+  title: 'AI Horizons Magazine — Majalah AI Indonesia 2026',
+  description: 'AI Horizons: magazine digital Nagrog Corp. Teknologi, bisnis, dan budaya dari sudut pandang kecerdasan buatan.',
   alternates: { canonical: 'https://nagrog.com/magazine' },
   openGraph: {
-    title: 'AI Horizons Magazine — Edisi Harian Indonesia 2026 | Nagrog Corp',
-    description: 'Magazine harian dikurasi AI: teknologi, bisnis, dan budaya Indonesia.',
+    title: 'AI Horizons Magazine — Majalah AI Indonesia 2026 | Nagrog Corp',
+    description: 'Magazine yang dikurasi dengan AI: teknologi, bisnis, dan budaya Indonesia.',
     url: 'https://nagrog.com/magazine',
     images: ['https://nagrog.com/og-image.png'],
   },
@@ -21,7 +21,7 @@ export default function MagazinePage() {
   const itemListSchema = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: 'AI Horizons Magazine — Edisi Harian Indonesia 2026',
+    name: 'AI Horizons Magazine — Majalah AI Indonesia 2026',
     url: 'https://nagrog.com/magazine',
     numberOfItems: editions.length,
     itemListElement: editions.map((e, i) => ({
@@ -39,18 +39,18 @@ export default function MagazinePage() {
 
       <section className="px-6 py-16 md:px-12 md:py-24">
         <p className="mono text-xs uppercase tracking-[0.3em] text-accent mb-6">
-          AI HORIZONS · DAILY EDITION
+          AI HORIZONS · MAGAZINE
         </p>
         <h1 className="serif text-5xl md:text-8xl font-bold leading-none mb-4">Magazine</h1>
         <p className="serif text-xl text-muted mb-12 max-w-2xl">
-          {editions.length} edisi · dikurasi setiap pagi oleh Magazine Creator AI · diterbitkan jam 07:00 WIB
+          {editions.length} edisi · dikurasi dengan AI
         </p>
 
         {editions.length === 0 ? (
           <div className="border-2 border-dashed border-ink/30 p-12 text-center">
             <p className="serif text-2xl mb-2">Edisi belum dipublish.</p>
             <p className="mono text-xs uppercase tracking-widest text-muted">
-              Magazine Creator akan auto-push edisi setiap hari jam 07:00 WIB
+              Segera hadir
             </p>
           </div>
         ) : (
@@ -88,7 +88,7 @@ export default function MagazinePage() {
             Dapatkan setiap edisi via email.
           </h2>
           <p className="serif text-lg mb-6">
-            Newsletter daily dari magazine, langsung ke inbox kamu setiap pagi.
+            Newsletter Nagrog, langsung ke inbox kamu.
           </p>
           <Link href="/newsletter" className="inline-block px-8 py-4 bg-ink text-paper mono text-xs uppercase tracking-widest border-2 border-ink hover:bg-paper hover:text-ink transition-colors">
             Subscribe Gratis →

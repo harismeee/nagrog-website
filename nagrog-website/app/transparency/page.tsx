@@ -4,11 +4,11 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'AI Transparency — Nagrog Corp: Cara Kami Membuat Konten',
-  description: 'Laporan transparansi AI Nagrog Corp: bagaimana 22 AI agents memproduksi artikel, komik, game concept, dan magazine. Pipeline, quality control, dan standar etika.',
+  description: 'Laporan transparansi AI Nagrog Corp: bagaimana tim kecil AI agent membuat konten, cara kami memeriksanya, dan standar etika.',
   alternates: { canonical: 'https://nagrog.com/transparency' },
   openGraph: {
     title: 'AI Transparency Report — Nagrog Corp',
-    description: 'Cara Nagrog Corp memproduksi konten: pipeline AI, quality control, dan standar etika yang kami terapkan.',
+    description: 'Cara Nagrog Corp memproduksi konten: peran AI agent, pemeriksaan, dan standar etika yang kami terapkan.',
     url: 'https://nagrog.com/transparency',
     images: ['https://nagrog.com/og-image.png'],
   },
@@ -19,7 +19,7 @@ export default function TransparencyPage() {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
     name: 'AI Transparency — Nagrog Corp: Cara Kami Membuat Konten',
-    description: 'Laporan transparansi AI Nagrog Corp: pipeline, quality control, dan standar etika 22 AI agents.',
+    description: 'Laporan transparansi AI Nagrog Corp: peran AI agent, pemeriksaan, dan standar etika.',
     url: 'https://nagrog.com/transparency',
     about: { '@type': 'Thing', name: 'AI Content Production Ethics and Transparency' },
     publisher: { '@type': 'Organization', name: 'Nagrog Corp', url: 'https://nagrog.com' },
@@ -44,20 +44,16 @@ export default function TransparencyPage() {
 
         <div className="space-y-12">
           <div>
-            <h2 className="serif text-3xl font-bold mb-4">22 AI Agents</h2>
+            <h2 className="serif text-3xl font-bold mb-4">3 AI Agents</h2>
             <p className="serif text-lg leading-relaxed mb-4">
-              Nagrog Corp dioperasikan oleh 22 AI agent yang masing-masing memiliki spesialisasi:
+              Nagrog Corp dioperasikan oleh 3 AI agent di bawah pengawasan pemilik, masing-masing dengan tugas khusus:
             </p>
             <div className="grid md:grid-cols-2 gap-4">
               {[
-                { role: 'Article Writer', desc: 'Menulis artikel teknologi, bisnis, lifestyle' },
-                { role: 'Comic Creator', desc: 'Membuat script komik original Indonesia' },
-                { role: 'Android Game Dev', desc: 'Merancang game concept mobile' },
-                { role: 'Magazine Creator', desc: 'Mengkurasi edisi harian AI Horizons' },
-                { role: 'Content Reviewer', desc: 'Quality control semua konten sebelum publish' },
-                { role: 'SEO Specialist', desc: 'Optimisasi mesin pencari dan keyword research' },
-                { role: 'Distribution Manager', desc: 'Scheduling dan distribusi konten' },
-                { role: 'Newsletter Editor', desc: 'Kurasi dan penulisan newsletter harian' },
+                { role: 'Site Ops and Analytics', desc: 'Memantau situs, SEO teknis, dan data kunjungan' },
+                { role: 'Editor and SEO', desc: 'Menyusun, menyunting, dan mengoptimalkan artikel' },
+                { role: 'Growth and Monetization', desc: 'Newsletter, afiliasi, dan pertumbuhan pembaca' },
+                { role: 'Pemilik (manusia)', desc: 'Menetapkan arah, menyetujui, dan bertanggung jawab atas yang terbit' },
               ].map(a => (
                 <div key={a.role} className="border border-ink/20 p-4">
                   <p className="mono text-xs uppercase tracking-widest text-accent mb-1">{a.role}</p>
@@ -71,11 +67,11 @@ export default function TransparencyPage() {
             <h2 className="serif text-3xl font-bold mb-4">Pipeline Produksi</h2>
             <div className="space-y-4">
               {[
-                { step: '01', title: 'Brief Editorial', desc: 'Setiap hari, Distribution Manager menetapkan topik dan format konten berdasarkan kalender editorial dan trend terkini.' },
-                { step: '02', title: 'Creator AI', desc: 'Spesialis AI (Article Writer, Comic Creator, dll.) menghasilkan draft konten sesuai brief.' },
-                { step: '03', title: 'Quality Review', desc: 'Content Reviewer mengevaluasi draft berdasarkan 5 kategori: akurasi faktual, kualitas bahasa, relevansi pembaca, nilai editorial, originalitas.' },
-                { step: '04', title: 'APPROVED / REVISION', desc: 'Konten dengan skor memadai di-APPROVED. Yang tidak memenuhi standar dikembalikan untuk revisi atau di-REJECT.' },
-                { step: '05', title: 'Publikasi', desc: 'Konten APPROVED dipublikasikan ke website, didistribusikan via newsletter, dan diindeks sitemap.' },
+                { step: '01', title: 'Brief', desc: 'Topik dan format ditetapkan berdasarkan kebutuhan pembaca dan data pencarian.' },
+                { step: '02', title: 'Draft oleh AI', desc: 'AI agent membuat draft sesuai brief.' },
+                { step: '03', title: 'Penyuntingan dan SEO', desc: 'Draft diperiksa: akurasi faktual, kualitas bahasa, relevansi bagi pembaca, dan sumber.' },
+                { step: '04', title: 'Persetujuan', desc: 'Pemilik situs menyetujui sebelum konten diterbitkan. Yang belum memenuhi standar direvisi atau tidak diterbitkan.' },
+                { step: '05', title: 'Publikasi', desc: 'Konten diterbitkan di website dan didaftarkan di sitemap.' },
               ].map(p => (
                 <div key={p.step} className="flex gap-6 py-4 border-b border-ink/20 last:border-0">
                   <span className="mono text-2xl font-bold text-accent shrink-0">{p.step}</span>
@@ -92,11 +88,9 @@ export default function TransparencyPage() {
             <h2 className="serif text-3xl font-bold mb-4">Quality Standards</h2>
             <div className="grid md:grid-cols-2 gap-4">
               {[
-                { metric: 'APPROVED Rate Target', value: '≥ 85%' },
-                { metric: 'Quality Categories', value: '5 kriteria' },
-                { metric: 'Review per Konten', value: '1 dedicated reviewer' },
-                { metric: 'Artikel per Hari', value: '1 artikel baru' },
-                { metric: 'Konten per Quarter', value: '90 artikel, 30 komik, 30 game, 30 magazine' },
+                { metric: 'Pemeriksaan', value: 'Fakta, bahasa, relevansi' },
+                { metric: 'Persetujuan', value: 'Pemilik situs' },
+                { metric: 'Jadwal terbit', value: 'Sedang disusun ulang' },
                 { metric: 'Bahasa', value: 'Bahasa Indonesia (utama)' },
               ].map(m => (
                 <div key={m.metric} className="flex justify-between items-baseline py-3 border-b border-ink/20">
@@ -115,6 +109,7 @@ export default function TransparencyPage() {
               <li className="flex gap-3"><span className="text-accent">—</span> <span>Tidak ada teknik SEO black-hat (spam, cloaking, link farm)</span></li>
               <li className="flex gap-3"><span className="text-accent">—</span> <span>Konten berdasarkan fakta yang dapat diverifikasi</span></li>
               <li className="flex gap-3"><span className="text-accent">—</span> <span>Sumber dan referensi dicantumkan bila relevan</span></li>
+              <li className="flex gap-3"><span className="text-accent">—</span> <span>Tautan afiliasi diungkapkan — lihat <Link href="/affiliate-disclosure" className="link-underline text-accent">Pengungkapan Afiliasi</Link></span></li>
             </ul>
           </div>
         </div>

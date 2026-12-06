@@ -20,7 +20,7 @@ export default function SubstackEmbed({
         }}
         frameBorder="0"
         scrolling="no"
-        title="Subscribe to Nagrog Daily"
+        title="Subscribe to Nagrog"
       />
     </div>
   );

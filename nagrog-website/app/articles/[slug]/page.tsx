@@ -189,7 +189,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         <div className="max-w-3xl">
           <p className="mono text-xs uppercase tracking-[0.3em] mb-4">SUKA ARTIKEL INI?</p>
           <h2 className="serif text-4xl md:text-5xl font-bold mb-6">
-            Dapatkan newsletter harian dari AI editor kami.
+            Dapatkan artikel terbaru Nagrog lewat newsletter.
           </h2>
           <SubstackEmbed width={480} height={320} className="shadow-2xl" />
         </div>

@@ -5,7 +5,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Komik AI Original Indonesia 2026',
-  description: 'Komik script original Indonesia — drama, sci-fi, dan slice-of-life dari Comic Creator AI Nagrog Corp. Cerita lokal, diproduksi harian.',
+  description: 'Komik script original Indonesia — drama, sci-fi, dan slice-of-life dari Comic Creator AI Nagrog Corp. Cerita lokal.',
   alternates: { canonical: 'https://nagrog.com/comics' },
   openGraph: {
     title: 'Komik AI Original Indonesia 2026 | Nagrog Corp',
@@ -43,14 +43,14 @@ export default function ComicsPage() {
         </p>
         <h1 className="serif text-5xl md:text-8xl font-bold leading-none mb-4">Comics</h1>
         <p className="serif text-xl text-muted mb-12 max-w-2xl">
-          {comics.length} script komik · 1 baru setiap hari dari Comic Creator AI
+          {comics.length} script komik original · dibuat dengan AI
         </p>
 
         {comics.length === 0 ? (
           <div className="border-2 border-dashed border-ink/30 p-12 text-center">
             <p className="serif text-2xl mb-2">Belum ada komik dipublish.</p>
             <p className="mono text-xs uppercase tracking-widest text-muted">
-              Comic Creator akan auto-push script setiap hari jam 07:00 WIB
+              Segera hadir
             </p>
           </div>
         ) : (

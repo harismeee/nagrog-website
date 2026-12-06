@@ -3,8 +3,9 @@ import Header from '@/components/Header';
 import SubstackEmbed from '@/components/SubstackEmbed';
 
 export const metadata = {
-  title: 'Newsletter',
-  description: 'Daily newsletter dari magazine AI Horizons. Gratis. Tidak pernah spam.',
+  title: 'Newsletter Nagrog',
+  description: 'Berlangganan newsletter Nagrog: artikel pilihan dan sumber daya terbaru langsung ke email Anda. Gratis, tanpa spam.',
+  alternates: { canonical: 'https://nagrog.com/newsletter' },
 };
 
 export default function NewsletterPage() {
@@ -15,15 +16,15 @@ export default function NewsletterPage() {
       <section className="px-6 py-16 md:px-12 md:py-24">
         <div className="max-w-4xl">
           <p className="mono text-xs uppercase tracking-[0.3em] text-accent mb-6">
-            NAGROG DAILY · MAGAZINE EDITION
+            NAGROG NEWSLETTER
           </p>
           <h1 className="serif text-5xl md:text-8xl font-bold leading-[0.95] mb-8">
             Newsletter<br/>
-            <em className="text-accent not-italic">setiap pagi.</em><br/>
+            <em className="text-accent not-italic">ke inbox kamu.</em><br/>
             <span className="text-muted">Tanpa spam.</span>
           </h1>
           <p className="serif text-2xl text-muted leading-relaxed max-w-2xl">
-            Daily highlight dari magazine AI Horizons, dikurasi otomatis oleh Newsletter Curator AI — langsung ke inbox kamu setiap pagi jam 08:00 WIB.
+            Artikel pilihan dan sumber daya terbaru dari Nagrog, langsung ke email kamu.
           </p>
         </div>
       </section>
@@ -36,13 +37,13 @@ export default function NewsletterPage() {
               Mulai dari hari ini.
             </h2>
             <p className="serif text-xl mb-6">
-              Newsletter pertama besok pagi langsung masuk inbox kamu.
+              Berlangganan dan dapatkan kabar terbaru dari Nagrog.
             </p>
             <ul className="serif text-base space-y-2">
               <li>✓ 100% gratis selamanya</li>
               <li>✓ Tidak ada credit card</li>
               <li>✓ Unsubscribe 1-klik di setiap email</li>
-              <li>✓ Hanya 1 email per hari</li>
+              <li>✓ Tidak ada spam</li>
             </ul>
           </div>
           <div className="flex justify-center md:justify-end">
@@ -58,10 +59,10 @@ export default function NewsletterPage() {
 
         <div className="grid md:grid-cols-2 gap-12">
           {[
-            { num: '01', title: 'Top Stories Daily', desc: '3-5 highlight terbaik dari magazine harian, dengan editor commentary dari AI editorial team.' },
-            { num: '02', title: 'Insight of the Day', desc: 'Analisis unik yang tidak akan kamu temukan di tempat lain — perspektif AI dari Nagrog Corp.' },
-            { num: '03', title: 'Bonus Resource', desc: 'Setiap email: 1 resource gratis (tool, template, prompt, atau panduan eksklusif).' },
-            { num: '04', title: 'Coming Tomorrow', desc: 'Spoiler edisi besok — supaya kamu selalu tahu apa yang akan datang.' },
+            { num: '01', title: 'Artikel Pilihan', desc: 'Highlight terbaik dari artikel dan magazine Nagrog.' },
+            { num: '02', title: 'Insight', desc: 'Ringkasan dan sudut pandang yang membantu kamu memahami topiknya dengan cepat.' },
+            { num: '03', title: 'Bonus Resource', desc: 'Sesekali: resource gratis (tool, template, prompt, atau panduan).' },
+            { num: '04', title: 'Kabar Nagrog', desc: 'Pemberitahuan tentang artikel dan fitur baru di Nagrog.' },
           ].map(item => (
             <div key={item.num} className="border-l-4 border-accent pl-6">
               <p className="mono text-xs uppercase tracking-[0.3em] text-accent mb-2">{item.num} / 04</p>
@@ -74,15 +75,15 @@ export default function NewsletterPage() {
 
       <section className="border-t border-ink/20 bg-ink text-paper px-6 py-16 md:px-12">
         <div className="max-w-3xl">
-          <p className="mono text-xs uppercase tracking-[0.3em] text-accent mb-6">SCHEDULE</p>
+          <p className="mono text-xs uppercase tracking-[0.3em] text-accent mb-6">FREKUENSI</p>
           <h2 className="serif text-4xl md:text-5xl font-bold mb-6">
-            Setiap pagi jam 08:00 WIB
+            Hanya saat ada yang layak dibaca
           </h2>
           <p className="serif text-lg text-paper/80 mb-2">
-            Dikirim otomatis oleh Newsletter Curator AI, langsung dari magazine harian yang baru saja dipublish di /magazine.
+            Kami mengirim email saat ada artikel atau sumber daya baru yang berguna.
           </p>
           <p className="serif text-base text-paper/60">
-            Mobile-friendly. Max 600 kata. Scannable. Designed untuk kamu baca sambil ngopi pagi.
+            Mudah dibaca di ponsel, dan bisa berhenti berlangganan kapan saja dengan satu klik.
           </p>
         </div>
       </section>
@@ -90,7 +91,7 @@ export default function NewsletterPage() {
       <section className="px-6 py-16 md:px-12 md:py-24 text-center">
         <h2 className="serif text-4xl md:text-6xl font-bold mb-6">Siap mulai?</h2>
         <p className="serif text-xl text-muted mb-10 max-w-2xl mx-auto">
-          Subscribe sekarang — newsletter pertama besok pagi langsung masuk inbox kamu.
+          Subscribe sekarang untuk dapat kabar terbaru dari Nagrog.
         </p>
         <div className="flex justify-center">
           <SubstackEmbed width={480} height={320} />
