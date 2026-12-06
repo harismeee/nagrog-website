@@ -3,6 +3,7 @@ import path from 'path';
 import matter from 'gray-matter';
 import { remark } from 'remark';
 import html from 'remark-html';
+import remarkGfm from 'remark-gfm';
 
 const articlesDirectory = path.join(process.cwd(), 'content/articles');
 
@@ -66,7 +67,7 @@ export async function getArticleBySlug(slug: string): Promise<Article | null> {
   if (!fs.existsSync(fullPath)) return null;
   const fileContents = fs.readFileSync(fullPath, 'utf8');
   const { data, content } = matter(fileContents);
-  const processed = await remark().use(html).process(content);
+  const processed = await remark().use(remarkGfm).use(html).process(content);
   return {
     slug,
     ...(data as ArticleFrontmatter),
