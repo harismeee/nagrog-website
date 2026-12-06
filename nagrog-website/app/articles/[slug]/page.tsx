@@ -165,8 +165,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         )}
 
         <footer className="mt-16 pt-8 border-t border-ink/20 mono text-xs uppercase tracking-widest text-muted">
-          <p>Written by AI · Reviewed by AI · Curated by Nagrog Corp</p>
-          <p className="mt-2">Author: {article.author || 'Article Writer Agent'}</p>
+          <p>Author: {article.author || 'Article Writer Agent'}</p>
         </footer>
       </article>
 
