@@ -16,9 +16,9 @@ faq:
   - question: "Why is personal branding no longer optional for professionals in 2026?"
     answer: "The professional landscape of 2026 looks radically different from the one most people entered the workforce expecting to navigate. Stable, decades-long employment at a single company has given way to portfolio careers, fractional roles, and gig-based expertise."
   - question: "Why should you focus on one platform before expanding your personal brand presence?"
-    answer: "Untuk mempercepat kurva belajar di platform pilihan Anda, [LinkedIn Learning](https://www.linkedin.com/learning/?utm_source=aimediaco&utm_medium=article&utm_campaign=affiliate_20260523&utm_content=art24-linkedin) menawarkan ribuan kursus personal branding dan content creation dengan akses premium. Alternatif lebih terjangkau,."
+    answer: "Untuk mempercepat kurva belajar di platform pilihan Anda, [LinkedIn Learning](https://www.linkedin.com/learning/) menawarkan ribuan kursus personal branding dan content creation dengan akses premium. Alternatif lebih terjangkau,."
   - question: "Why is a content system more effective than a content calendar for personal brand growth?"
-    answer: "Tools seperti [Canva Pro](https://www.canva.com/pro/?utm_source=aimediaco&utm_medium=article&utm_campaign=affiliate_20260523&utm_content=art24-canva) memungkinkan Anda membuat konten visual profesional yang konsisten tanpa perlu desainer grafis. Untuk editorial calendar dan sistem manajemen konten,."
+    answer: "Tools seperti [Canva Pro](https://www.canva.com/pro/) memungkinkan Anda membuat konten visual profesional yang konsisten tanpa perlu desainer grafis. Untuk editorial calendar dan sistem manajemen konten,."
   - question: "How should you authentically engage with your audience to build a personal brand?"
     answer: "One of the most counterintuitive truths about personal brand building is that distribution strategy matters far less than engagement quality. The algorithm on every major platform is designed, in some form, to amplify content that generates genuine human interaction — comments, replies, shares, saves."
   - question: "How does a personal brand become a long-term compounding business asset?"
@@ -37,7 +37,7 @@ This is not an exercise in self-promotion. It is an exercise in genuine specific
 
 ## Step 2: Choose One Platform and Go Deep Before You Go Wide
 
-Untuk mempercepat kurva belajar di platform pilihan Anda, [LinkedIn Learning](https://www.linkedin.com/learning/?utm_source=aimediaco&utm_medium=article&utm_campaign=affiliate_20260523&utm_content=art24-linkedin) menawarkan ribuan kursus personal branding dan content creation dengan akses premium. Alternatif lebih terjangkau, [Skillshare](https://www.skillshare.com/?utm_source=aimediaco&utm_medium=article&utm_campaign=affiliate_20260523&utm_content=art24-skillshare) cocok untuk kreator pemula yang ingin belajar desain, fotografi, dan penulisan.
+Untuk mempercepat kurva belajar di platform pilihan Anda, [LinkedIn Learning](https://www.linkedin.com/learning/) menawarkan ribuan kursus personal branding dan content creation dengan akses premium. Alternatif lebih terjangkau, [Skillshare](https://www.skillshare.com/) cocok untuk kreator pemula yang ingin belajar desain, fotografi, dan penulisan.
 
 Platform proliferation is one of the most paralyzing aspects of personal brand building in 2026. LinkedIn, X (formerly Twitter), Substack, YouTube, TikTok, Instagram, Threads, Bluesky — the options multiply faster than any individual can realistically manage. The temptation is to be everywhere simultaneously, cross-posting aggressively and hoping the algorithm gods smile. This approach produces mediocre results on all platforms rather than excellent results on any.
 
@@ -45,7 +45,7 @@ The research on personal brand growth consistently shows that depth on a single 
 
 ## Step 3: Build a Content System, Not a Content Calendar
 
-Tools seperti [Canva Pro](https://www.canva.com/pro/?utm_source=aimediaco&utm_medium=article&utm_campaign=affiliate_20260523&utm_content=art24-canva) memungkinkan Anda membuat konten visual profesional yang konsisten tanpa perlu desainer grafis. Untuk editorial calendar dan sistem manajemen konten, [Notion](https://www.notion.so/?utm_source=aimediaco&utm_medium=article&utm_campaign=affiliate_20260523&utm_content=art24-notion) adalah pilihan populer di kalangan solo creator.
+Tools seperti [Canva Pro](https://www.canva.com/pro/) memungkinkan Anda membuat konten visual profesional yang konsisten tanpa perlu desainer grafis. Untuk editorial calendar dan sistem manajemen konten, [Notion](https://www.notion.so/) adalah pilihan populer di kalangan solo creator.
 
 Consistency is the engine of personal brand growth, and consistency requires systems. A content calendar is a schedule; a content system is the infrastructure that makes that schedule sustainable without burning out. The distinction matters because most personal brand efforts collapse not from lack of ambition but from lack of sustainable production capacity.
 
@@ -59,7 +59,7 @@ Engage with your community the way a person does, not the way a brand does. Repl
 
 ## Step 5: Monetize Strategically and Protect Your Credibility at Every Step
 
-Fondasi monetisasi yang sering dilewatkan adalah website personal sendiri. [Hostinger](https://www.hostinger.co.id/?utm_source=aimediaco&utm_medium=article&utm_campaign=affiliate_20260523&utm_content=art24-hostinger) menawarkan hosting terjangkau mulai Rp 16.000/bulan dengan builder yang mudah digunakan, cocok untuk portfolio dan landing page professional. Domain dan hosting bisa dibeli juga via [Tokopedia Digital](https://www.tokopedia.com/search?q=domain+hosting+website&utm_source=aimediaco&utm_medium=article&utm_campaign=affiliate_20260523&utm_content=art24-toped-hosting) dengan metode pembayaran lokal.
+Fondasi monetisasi yang sering dilewatkan adalah website personal sendiri. [Hostinger](https://www.hostinger.co.id/) menawarkan hosting terjangkau mulai Rp 16.000/bulan dengan builder yang mudah digunakan, cocok untuk portfolio dan landing page professional. Domain dan hosting bisa dibeli juga via Tokopedia Digital dengan metode pembayaran lokal.
 
 At some point, a successful personal brand presents monetization opportunities — and how you navigate them will determine whether your brand continues to grow or begins to erode. The core principle is simple but frequently violated: never monetize in ways that compromise the trust you have built with your audience. Your audience follows you because they believe you are a genuine, credible voice on a specific set of topics. The moment they perceive that your content is being shaped by financial incentives rather than honest perspective, the relationship begins to fracture.
 

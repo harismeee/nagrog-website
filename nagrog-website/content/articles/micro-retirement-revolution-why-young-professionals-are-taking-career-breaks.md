@@ -18,11 +18,11 @@ faq:
   - question: "How does burnout affect young professionals and why is micro-retirement a solution?"
     answer: "To understand why micro-retirement is trending, you have to understand the scale of the burnout crisis that preceded and continues to fuel it. Multiple surveys conducted since 2020 have found that burnout — defined by the World Health Organization as a syndrome resulting from chronic workplace stress that has not been successfully managed —."
   - question: "How do young professionals afford micro-retirement financially?"
-    answer: "Sebelum mengambil micro-retirement, perencanaan keuangan matang adalah kunci. Aplikasi investasi seperti [Bibit](https://bibit.id/?utm_source=aimediaco&utm_medium=article&utm_campaign=affiliate_20260523&utm_content=art25-bibit) dan."
+    answer: "Sebelum mengambil micro-retirement, perencanaan keuangan matang adalah kunci. Aplikasi investasi seperti [Bibit](https://bibit.id/) dan."
   - question: "How are employers responding to employees who want to take career breaks?"
     answer: "For years, the primary obstacle to career breaks was not financial but reputational — the fear that a gap in a CV would be read by future employers as a red flag, an indicator of instability or lack of commitment. That stigma has not disappeared, but it has eroded significantly, driven by a combination of tight labor markets, changing cultural."
   - question: "Is micro-retirement a good idea financially?"
-    answer: "Jika berencana menggunakan micro-retirement untuk skill upgrade, [Udemy](https://www.udemy.com/?utm_source=aimediaco&utm_medium=article&utm_campaign=affiliate_20260523&utm_content=art25-udemy) sering memberikan diskon hingga 90% untuk kursus premium. Voucher Udemy juga tersedia di."
+    answer: "Jika berencana menggunakan micro-retirement untuk skill upgrade, [Udemy](https://www.udemy.com/) sering memberikan diskon hingga 90% untuk kursus premium. Voucher Udemy juga tersedia di."
 ---
 
 ## Rest Is the New Hustle
@@ -39,7 +39,7 @@ The traditional response to burnout was to push through it, take a two-week vaca
 
 ## Who Is Actually Doing It — and How They Are Making It Work Financially
 
-Sebelum mengambil micro-retirement, perencanaan keuangan matang adalah kunci. Aplikasi investasi seperti [Bibit](https://bibit.id/?utm_source=aimediaco&utm_medium=article&utm_campaign=affiliate_20260523&utm_content=art25-bibit) dan [Ajaib](https://ajaib.co.id/?utm_source=aimediaco&utm_medium=article&utm_campaign=affiliate_20260523&utm_content=art25-ajaib) membantu membangun dana darurat dan portofolio investasi yang cukup sebelum berhenti bekerja. Untuk literasi finansial yang lebih dalam, buku [*The Psychology of Money* oleh Morgan Housel tersedia di Tokopedia](https://www.tokopedia.com/search?q=psychology+of+money+morgan+housel&utm_source=aimediaco&utm_medium=article&utm_campaign=affiliate_20260523&utm_content=art25-toped-book) adalah bacaan wajib.
+Sebelum mengambil micro-retirement, perencanaan keuangan matang adalah kunci. Aplikasi investasi seperti [Bibit](https://bibit.id/) dan [Ajaib](https://ajaib.co.id/) membantu membangun dana darurat dan portofolio investasi yang cukup sebelum berhenti bekerja. Untuk literasi finansial yang lebih dalam, buku *The Psychology of Money* oleh Morgan Housel tersedia di Tokopedia adalah bacaan wajib.
 
 The popular media image of the micro-retiree as a wealthy tech worker with a seven-figure exit is misleading. While some who take extended career breaks do have significant savings cushions, a growing number are middle-income professionals who have made deliberate financial trade-offs — lower lifestyle spending for several years, geographic arbitrage by spending their break in lower-cost countries, or freelancing part-time during their break to cover essential expenses while reserving the majority of their time for recovery and exploration.
 
@@ -47,7 +47,7 @@ The popular media image of the micro-retiree as a wealthy tech worker with a sev
 
 ## What People Actually Do — and What They Come Back With
 
-Bagi yang memanfaatkan micro-retirement untuk perjalanan atau menjadi digital nomad, perlengkapan yang tepat membuat perbedaan besar: [tas travel backpack ergonomis di Shopee](https://shopee.co.id/search?keyword=backpack+travel+laptop+anti+air&utm_source=aimediaco&utm_medium=article&utm_campaign=affiliate_20260523&utm_content=art25-shopee-backpack) dan [portable laptop stand ringkas di Tokopedia](https://www.tokopedia.com/search?q=laptop+stand+portable+foldable&utm_source=aimediaco&utm_medium=article&utm_campaign=affiliate_20260523&utm_content=art25-toped-laptopstand) untuk tetap produktif di cafe atau co-working space mana pun.
+Bagi yang memanfaatkan micro-retirement untuk perjalanan atau menjadi digital nomad, perlengkapan yang tepat membuat perbedaan besar: tas travel backpack ergonomis di Shopee dan portable laptop stand ringkas di Tokopedia untuk tetap produktif di cafe atau co-working space mana pun.
 
 The activities that fill micro-retirement vary enormously by individual, but patterns emerge. Many use the time for extended travel that short vacations cannot accommodate — not the packaged, check-the-boxes tourism of a two-week holiday, but slower, more immersive engagement with different cultures and ways of living. Others invest in skill development: learning a language, completing a degree or certification, pursuing a creative practice that professional life has crowded out.
 
@@ -61,7 +61,7 @@ Forward-thinking companies have begun institutionalizing what was previously an 
 
 ## Is Micro-Retirement Right for You?
 
-Jika berencana menggunakan micro-retirement untuk skill upgrade, [Udemy](https://www.udemy.com/?utm_source=aimediaco&utm_medium=article&utm_campaign=affiliate_20260523&utm_content=art25-udemy) sering memberikan diskon hingga 90% untuk kursus premium. Voucher Udemy juga tersedia di [Shopee](https://shopee.co.id/search?keyword=voucher+udemy+kursus+online&utm_source=aimediaco&utm_medium=article&utm_campaign=affiliate_20260523&utm_content=art25-shopee-udemy) dengan harga yang lebih hemat.
+Jika berencana menggunakan micro-retirement untuk skill upgrade, [Udemy](https://www.udemy.com/) sering memberikan diskon hingga 90% untuk kursus premium. Voucher Udemy juga tersedia di Shopee dengan harga yang lebih hemat.
 
 The micro-retirement trend is not for everyone, and it would be dishonest to suggest otherwise. Financial fragility makes extended career breaks genuinely risky, and not all industries or career stages are equally forgiving of professional gaps. For professionals early in their careers or in highly competitive specialisms where continuous experience accumulation matters, the opportunity cost of time away may outweigh the benefits.
 

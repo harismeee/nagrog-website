@@ -11,7 +11,7 @@ primaryKeyword: "four day work week 2026"
 secondaryKeywords: ["four day work week results", "future of work 2026", "employee productivity", "workplace transformation", "talent retention strategy"]
 readTime: "8 menit"
 approved: true
-affiliateDisclosure: "Artikel ini mengandung affiliate link. Kami mendapat komisi jika kamu beli, tanpa tambahan biaya untuk kamu."
+affiliateDisclosure: false
 faq:
   - question: "Apakah four-day work week benar-benar terbukti meningkatkan produktivitas?"
     answer: "Ya. Data dari 61 uji coba di berbagai negara — termasuk Iceland, Inggris, dan Jepang — menunjukkan produktivitas stabil atau meningkat di hampir semua kasus. Microsoft Japan melaporkan lonjakan output 40% dan Perpetual Guardian mempertahankan jadwal 4 hari setelah trial karena hasilnya terlalu baik untuk ditinggalkan."
@@ -53,7 +53,7 @@ The secondary mechanism is recovery. Decades of research on physical performance
 
 The downstream health effects reinforce this picture. The UK trial documented a 65 percent reduction in sick days over six months, reflecting the well-established relationship between chronic overwork, stress-driven immune suppression, and the frequency of minor illness that keeps knowledge workers out of commission. Organizations bear a direct cost for presenteeism that rarely appears on a balance sheet but is real, measurable, and substantial. A workforce that is healthier, less fatigued, and better recovered is not merely a social good; it is a production input that the five-day week systematically undersupplies.
 
-**Bacaan Lanjutan:** [Deep Work: Rules for Focused Success in a Distracted World — Cal Newport](https://www.tokopedia.com/find/buku-deep-work-cal-newport?utm_source=nagrog&utm_medium=article&utm_campaign=four-day-work-week) | [Four Thousand Weeks — Oliver Burkeman](https://shopee.co.id/search?keyword=buku+four+thousand+weeks+oliver+burkeman&utm_source=nagrog&utm_medium=article&utm_campaign=four-day-work-week)
+**Bacaan Lanjutan:** Deep Work: Rules for Focused Success in a Distracted World — Cal Newport | Four Thousand Weeks — Oliver Burkeman
 
 ## The Business Case Nobody Expected
 
@@ -65,7 +65,7 @@ The retention side is, if anything, more financially compelling. The 4 Day Week 
 
 There is also a less-discussed competitive dynamic: differentiation in the creative quality of output. Several companies that adopted four-day weeks report qualitative improvements in the originality and risk-taking of their teams' work, consistent with research suggesting that creative problem-solving draws on diffuse cognitive processes that benefit disproportionately from unstructured rest time. In product development, design, research, and strategy environments — categories that increasingly define competitive advantage in knowledge-intensive industries — this is not a soft benefit. It compounds into measurable business outcomes over multi-year time horizons.
 
-**Tingkatkan produktivitas tim kamu:** [Time Management Mastery — Kursus Online](https://www.udemy.com/courses/search/?src=ukw&q=time+management+mastery+productivity+work+life+balance&utm_source=nagrog&utm_medium=article&utm_campaign=four-day-work-week) | [HR Management & Employee Engagement](https://www.udemy.com/courses/search/?src=ukw&q=hr+management+employee+engagement+workplace+culture&utm_source=nagrog&utm_medium=article&utm_campaign=four-day-work-week)
+**Tingkatkan produktivitas tim kamu:** [Time Management Mastery — Kursus Online](https://www.udemy.com/courses/search/?src=ukw&q=time+management+mastery+productivity+work+life+balance) | [HR Management & Employee Engagement](https://www.udemy.com/courses/search/?src=ukw&q=hr+management+employee+engagement+workplace+culture)
 
 ## What Companies Got Wrong First — and How They Fixed It
 
@@ -79,4 +79,4 @@ The third lesson is about pace. The companies that moved from five days to four 
 
 The four-day work week is not a universal solution. It is poorly suited to industries where demand is genuinely constant and understaffing has immediate consequences — emergency medicine, 24/7 infrastructure operations, manufacturing with just-in-time supply dependencies. But for the knowledge workers who now constitute the majority of the workforce in developed economies, and an increasingly large share in emerging markets, the evidence has become difficult to dismiss. Giving people more time to be human does not make them less productive at work. The companies that understood this first are building hiring advantages, retention advantages, and output quality advantages that compound year over year, while competitors still debate whether a shorter week is a luxury they can afford. The question was never what the data says. The question is whether the businesses reading it are willing to act before their competitors do.
 
-**Workspace produktif untuk kerja 4 hari:** [Standing Desk Ergonomis](https://www.tokopedia.com/find/standing-desk-adjustable-meja-berdiri-ergonomis?utm_source=nagrog&utm_medium=article&utm_campaign=four-day-work-week) | [Noise Cancelling Headphones](https://shopee.co.id/search?keyword=noise+cancelling+headphones+fokus+kerja+produktivitas&utm_source=nagrog&utm_medium=article&utm_campaign=four-day-work-week) | [Stolen Focus — Johann Hari](https://www.amazon.com/s?k=stolen+focus+johann+hari&utm_source=nagrog&utm_medium=article&utm_campaign=four-day-work-week)
+**Workspace produktif untuk kerja 4 hari:** Standing Desk Ergonomis | Noise Cancelling Headphones | Stolen Focus — Johann Hari

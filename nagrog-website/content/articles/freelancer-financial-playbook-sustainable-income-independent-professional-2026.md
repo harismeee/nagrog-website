@@ -16,13 +16,13 @@ faq:
   - question: "Why do many freelancers struggle financially despite earning high hourly rates?"
     answer: "There is a version of freelancing that looks like pure liberation: no commute, no boss, no performance reviews, no office politics. Work from anywhere, choose your clients, set your rates, own your time."
   - question: "How do freelancers build a solid financial infrastructure for independent work?"
-    answer: "Infrastruktur keuangan freelancer Indonesia wajib mencakup: software akuntansi [Jurnal.id](https://www.jurnal.id/?utm_source=aimediaco&utm_medium=article&utm_campaign=affiliate_20260523&utm_content=art27-jurnal) untuk pembukuan otomatis dan laporan keuangan, plus setup home office yang ergonomis karena ini investasi produktivitas jangka panjang.."
+    answer: "Infrastruktur keuangan freelancer Indonesia wajib mencakup: software akuntansi [Jurnal.id](https://www.jurnal.id/) untuk pembukuan otomatis dan laporan keuangan, plus setup home office yang ergonomis karena ini investasi produktivitas jangka panjang.."
   - question: "How do freelancers manage variable and inconsistent monthly income?"
     answer: "Variable income is simultaneously the most exciting and the most psychologically difficult aspect of freelancing. A month with three major project completions can feel like abundance; a month where three clients go silent feels like professional crisis even when your annual income is perfectly healthy."
   - question: "How should freelancers price their services to build a sustainable business?"
     answer: "Most freelancers underprice their work -- not because they lack confidence, but because they compare their rates to employment salaries without accounting for all the costs that employment absorbs invisibly. The correct framework is the fully-loaded hourly rate: take your target annual income, add your estimated annual costs (health insurance,."
   - question: "How much emergency savings should a freelancer have?"
-    answer: "Untuk asuransi kesehatan mandiri sebagai freelancer, [Lifepal](https://www.lifepal.co.id/?utm_source=aimediaco&utm_medium=article&utm_campaign=affiliate_20260523&utm_content=art27-lifepal) adalah marketplace perbandingan asuransi terpercaya di Indonesia - bandingkan puluhan produk dalam satu platform. Dana darurat sebaiknya disimpan terpisah di."
+    answer: "Untuk asuransi kesehatan mandiri sebagai freelancer, [Lifepal](https://www.lifepal.co.id/) adalah marketplace perbandingan asuransi terpercaya di Indonesia - bandingkan puluhan produk dalam satu platform. Dana darurat sebaiknya disimpan terpisah di."
 ---
 
 ## The Freedom Trap
@@ -35,7 +35,7 @@ The good news is that this complexity is manageable, and mastering it is one of 
 
 ## Step 1: Build Your Financial Infrastructure
 
-Infrastruktur keuangan freelancer Indonesia wajib mencakup: software akuntansi [Jurnal.id](https://www.jurnal.id/?utm_source=aimediaco&utm_medium=article&utm_campaign=affiliate_20260523&utm_content=art27-jurnal) untuk pembukuan otomatis dan laporan keuangan, plus setup home office yang ergonomis karena ini investasi produktivitas jangka panjang. [Kursi ergonomis dan meja adjustable di Tokopedia](https://www.tokopedia.com/search?q=kursi+ergonomis+kerja+rumah&utm_source=aimediaco&utm_medium=article&utm_campaign=affiliate_20260523&utm_content=art27-toped-chair) bisa mengurangi kelelahan dan meningkatkan output kerja harian.
+Infrastruktur keuangan freelancer Indonesia wajib mencakup: software akuntansi [Jurnal.id](https://www.jurnal.id/) untuk pembukuan otomatis dan laporan keuangan, plus setup home office yang ergonomis karena ini investasi produktivitas jangka panjang. Kursi ergonomis dan meja adjustable di Tokopedia bisa mengurangi kelelahan dan meningkatkan output kerja harian.
 
 The first thing every freelancer should do -- ideally before their first invoice is paid -- is separate their business and personal finances completely. Open a dedicated business checking account and direct all client payments into it. Never pay personal expenses directly from this account; instead, pay yourself a regular 'salary' transfer to your personal account on a consistent schedule.
 
@@ -53,7 +53,7 @@ This approach requires accepting that not all the money in your business account
 
 ## Step 3: Taxes Are Your Superpower
 
-Di Indonesia, freelancer bisa mengurus perpajakan secara digital dengan [OnlinePajak](https://www.online-pajak.com/?utm_source=aimediaco&utm_medium=article&utm_campaign=affiliate_20260523&utm_content=art27-onlinepajak) untuk lapor SPT dan hitung PPh 21/23. Buku [*Panduan Perpajakan UMKM dan Freelancer*](https://www.tokopedia.com/search?q=buku+panduan+pajak+umkm+freelancer&utm_source=aimediaco&utm_medium=article&utm_campaign=affiliate_20260523&utm_content=art27-toped-taxbook) tersedia di Tokopedia sebagai referensi praktis.
+Di Indonesia, freelancer bisa mengurus perpajakan secara digital dengan [OnlinePajak](https://www.online-pajak.com/) untuk lapor SPT dan hitung PPh 21/23. Buku *Panduan Perpajakan UMKM dan Freelancer* tersedia di Tokopedia sebagai referensi praktis.
 
 Taxes are the area where freelancers most commonly underestimate their obligations -- and also the area where understanding the rules delivers the greatest financial advantage.
 
@@ -71,7 +71,7 @@ A freelancer targeting $80,000 in personal income who accounts for $25,000 in ta
 
 ## Step 5: Build the Safety Net That Makes Risk Worth Taking
 
-Untuk asuransi kesehatan mandiri sebagai freelancer, [Lifepal](https://www.lifepal.co.id/?utm_source=aimediaco&utm_medium=article&utm_campaign=affiliate_20260523&utm_content=art27-lifepal) adalah marketplace perbandingan asuransi terpercaya di Indonesia - bandingkan puluhan produk dalam satu platform. Dana darurat sebaiknya disimpan terpisah di instrumen likuid dengan return kompetitif seperti [reksa dana pasar uang di Bibit](https://bibit.id/?utm_source=aimediaco&utm_medium=article&utm_campaign=affiliate_20260523&utm_content=art27-bibit) yang bisa dicairkan kapan saja.
+Untuk asuransi kesehatan mandiri sebagai freelancer, [Lifepal](https://www.lifepal.co.id/) adalah marketplace perbandingan asuransi terpercaya di Indonesia - bandingkan puluhan produk dalam satu platform. Dana darurat sebaiknya disimpan terpisah di instrumen likuid dengan return kompetitif seperti [reksa dana pasar uang di Bibit](https://bibit.id/) yang bisa dicairkan kapan saja.
 
 Financial resilience for a freelancer is not just about having enough money; it is about building the structural conditions that allow you to take the risks -- turning down poor clients, investing in skill development, taking on ambitious projects -- that make an independent career genuinely fulfilling.
 

@@ -12,7 +12,7 @@ readTime: "9 menit"
 approved: true
 score: 8.2
 reviewedSession: "Sesi #4"
-affiliateDisclosure: true
+affiliateDisclosure: false
 tags: ["financial-literacy", "indonesia", "southeast-asia", "personal-finance", "fintech", "investing", "gen-z", "digital-education", "financial-inclusion"]
 faq:
   - question: "Apa itu literasi finansial dan mengapa penting bagi gen Z Indonesia?"
@@ -30,8 +30,6 @@ faq:
 # Literasi Finansial di Era Digital: Bagaimana Generasi Muda Indonesia Belajar Mengelola Uang Lewat Konten dan Aplikasi
 
 *From TikTok to robo-advisors, a new generation of Indonesian and Southeast Asian young adults is building financial knowledge outside the classroom — and transforming their relationship with money in the process.*
-> *Artikel ini mengandung affiliate link. Jika kamu mendaftar atau membeli melalui link di bawah, kami mendapat komisi kecil — tanpa biaya tambahan untuk kamu.*
-
 ## A Generation Entering the Economy Without a Map
 
 In 2024, Bank Indonesia released data showing that the national financial literacy index had reached 65.4 percent — meaning roughly one in three Indonesian adults still lacked a basic understanding of financial products, planning concepts, or risk management. The figure represented meaningful progress from 38 percent in 2016, but it also illuminated a persistent gap that formal education has historically failed to close. Financial literacy has never been a mandatory component of Indonesia's national curriculum, leaving millions of young people to enter the workforce, encounter credit products, and face investment decisions with little formal preparation.
@@ -48,17 +46,17 @@ The creator economy around personal finance in Indonesia has produced several di
 
 The investment platforms that have scaled alongside this creator ecosystem have been deliberate about integrating financial education into their product experience. Bibit, a mutual fund and stock investment app founded in 2019 that was acquired by Sea Group in 2022, built a 'learn-before-you-invest' content layer directly into its onboarding flow, arguing that educated investors retain better and invest more responsibly. By 2024, Bibit had over 10 million registered users, a figure that would have seemed implausible for a mutual fund platform in Indonesia a decade earlier. Ajaib, another app targeting millennial investors, similarly integrated educational content and achieved $1 billion in assets under management within three years of launch — a milestone that reflects both the depth of latent demand for accessible investing infrastructure and the effectiveness of education as a customer acquisition strategy.
 
-Bagi yang ingin langsung mencoba, [Bibit](https://bibit.id/?utm_source=nagrog&utm_medium=article&utm_campaign=literasi-finansial) menawarkan onboarding berbasis tujuan keuangan yang memandu investor pemula. [Ajaib](https://ajaib.co.id/?utm_source=nagrog&utm_medium=article&utm_campaign=literasi-finansial) cocok untuk pemula saham dengan modal mulai Rp 100.000.
+Bagi yang ingin langsung mencoba, [Bibit](https://bibit.id/) menawarkan onboarding berbasis tujuan keuangan yang memandu investor pemula. [Ajaib](https://ajaib.co.id/) cocok untuk pemula saham dengan modal mulai Rp 100.000.
 
 **Perbandingan Platform Investasi Terpopuler Indonesia:**
 
 | Platform | Produk Unggulan | Min. Investasi | Biaya | Cocok Untuk |
 |---|---|---|---|---|
-| [Bibit](https://bibit.id/?ref=nagrog&utm_source=nagrog&utm_medium=article&utm_campaign=literasi-finansial) | Reksa Dana (kurasi AI) | Rp 10.000 | 0% beli | Pemula yang mau simple |
-| [Ajaib](https://ajaib.co.id/?ref=nagrog&utm_source=nagrog&utm_medium=article&utm_campaign=literasi-finansial) | Saham + Reksa Dana | Rp 100.000 | 0.1% saham | Yang mau saham juga |
-| [Pluang](https://pluang.com/?utm_source=nagrog&utm_medium=article&utm_campaign=literasi-finansial) | Emas Digital + Kripto | Rp 5.000 | 0.5% | Diversifikasi aset alternatif |
+| [Bibit](https://bibit.id/) | Reksa Dana (kurasi AI) | Rp 10.000 | 0% beli | Pemula yang mau simple |
+| [Ajaib](https://ajaib.co.id/) | Saham + Reksa Dana | Rp 100.000 | 0.1% saham | Yang mau saham juga |
+| [Pluang](https://pluang.com/) | Emas Digital + Kripto | Rp 5.000 | 0.5% | Diversifikasi aset alternatif |
 
-> **Top Pick:** Mulai dengan [Bibit](https://bibit.id/?ref=nagrog&utm_source=nagrog&utm_medium=article&utm_campaign=literasi-finansial) untuk reksa dana — antarmuka paling ramah pemula, sudah dipakai 10+ juta pengguna Indonesia.
+> **Top Pick:** Mulai dengan [Bibit](https://bibit.id/) untuk reksa dana — antarmuka paling ramah pemula, sudah dipakai 10+ juta pengguna Indonesia.
 
 ## Apps, Robo-Advisors, and the Democratization of Investing
 
@@ -70,7 +68,7 @@ The mutual fund space has been similarly transformed by the integration of robo-
 
 The insurance sector has followed a parallel trajectory. Fintech companies including PasarPolis and Rey have developed micro-insurance products sold entirely through digital channels, including integrations with ride-hailing apps and e-commerce platforms, making basic health and accident coverage accessible to gig economy workers and low-income households that traditional insurers have never served effectively. As of 2023, Indonesia's insurance penetration rate was 3.1 percent of GDP according to the Financial Services Authority (OJK) — low by regional standards and far below the potential of a 277-million-person population, suggesting that digital distribution channels have significant remaining runway. Digital assets — particularly [dollar-pegged stablecoins](/articles/the-stablecoin-surge-how-dollar-pegged-digital-currencies-are-quietly-rewiring-global-commerce) — have entered the conversation for Indonesian Gen Z seeking cross-border payment tools and rupiah diversification, with platforms like Pintu bringing mobile-first crypto access to a generation already comfortable transacting digitally.
 
-Untuk memperkuat landasan teori sebelum berinvestasi, buku [*The Psychology of Money* (Morgan Housel)](https://www.tokopedia.com/search?st=product&q=psychology+of+money+morgan+housel&utm_source=nagrog&utm_medium=article&utm_campaign=literasi-finansial) tersedia di Tokopedia dan menjadi bacaan wajib komunitas investor Indonesia. Kursus [Personal Finance & Investing di Udemy](https://www.udemy.com/topic/personal-finance/?utm_source=nagrog&utm_medium=article&utm_campaign=literasi-finansial) juga tersedia dalam format self-paced yang bisa diselesaikan dalam satu akhir pekan.
+Untuk memperkuat landasan teori sebelum berinvestasi, buku *The Psychology of Money* (Morgan Housel) tersedia di Tokopedia dan menjadi bacaan wajib komunitas investor Indonesia. Kursus [Personal Finance & Investing di Udemy](https://www.udemy.com/topic/personal-finance/) juga tersedia dalam format self-paced yang bisa diselesaikan dalam satu akhir pekan.
 
 ## The Limits of DIY Financial Education and the Case for Policy
 
@@ -88,11 +86,11 @@ The goal is not to replace the vibrant informal ecosystem that market forces hav
 
 > **Mulai Perjalanan Finansialmu**
 >
-> - **Reksa Dana:** [Bibit](https://bibit.id/?utm_source=nagrog&utm_medium=article&utm_campaign=literasi-finansial) — portofolio cerdas berbasis tujuan
-> - **Saham:** [Ajaib](https://ajaib.co.id/?utm_source=nagrog&utm_medium=article&utm_campaign=literasi-finansial) — modal mulai Rp 100.000
-> - **Buku Wajib:** [The Psychology of Money — Morgan Housel](https://www.tokopedia.com/search?st=product&q=psychology+of+money+morgan+housel&utm_source=nagrog&utm_medium=article&utm_campaign=literasi-finansial) (Tokopedia)
-> - **Kursus Online:** [Personal Finance di Udemy](https://www.udemy.com/topic/personal-finance/?utm_source=nagrog&utm_medium=article&utm_campaign=literasi-finansial)
-> - **Micro-Insurance:** [PasarPolis di Shopee](https://shopee.co.id/search?keyword=pasarpolis+asuransi&utm_source=nagrog&utm_medium=article&utm_campaign=literasi-finansial) — mulai Rp 10.000/bulan
+> - **Reksa Dana:** [Bibit](https://bibit.id/) — portofolio cerdas berbasis tujuan
+> - **Saham:** [Ajaib](https://ajaib.co.id/) — modal mulai Rp 100.000
+> - **Buku Wajib:** The Psychology of Money — Morgan Housel (Tokopedia)
+> - **Kursus Online:** [Personal Finance di Udemy](https://www.udemy.com/topic/personal-finance/)
+> - **Micro-Insurance:** PasarPolis di Shopee — mulai Rp 10.000/bulan
 
 
 

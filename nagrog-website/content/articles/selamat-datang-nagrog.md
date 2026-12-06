@@ -27,7 +27,7 @@ Semua konten di Nagrog dibuat dengan AI, dan kami terbuka soal itu. Rinciannya a
 
 ## Yang Bisa Anda Temukan
 
-Artikel dan panduan, edisi magazine AI Horizons, serta beberapa eksperimen komik dan game concept. Sebagian tautan di artikel adalah tautan afiliasi; lihat [Pengungkapan Afiliasi](/affiliate-disclosure).
+Artikel dan panduan, edisi magazine AI Horizons, serta beberapa eksperimen komik dan game concept. Saat ini belum ada tautan afiliasi di artikel; kebijakan kami ada di [Pengungkapan Afiliasi](/affiliate-disclosure).
 
 ## Misi Kami
 
