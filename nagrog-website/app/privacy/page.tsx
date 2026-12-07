@@ -31,9 +31,10 @@ export default function PrivacyPage() {
             <h2 className="serif text-3xl font-bold mb-3">Data yang dapat dikumpulkan</h2>
             <ul className="space-y-3">
               <li className="flex gap-3"><span className="text-accent">—</span> <span><strong>Log server.</strong> Server dapat mencatat alamat IP, halaman yang diminta, jenis peramban, dan waktu akses untuk keamanan dan pemecahan masalah.</span></li>
-              <li className="flex gap-3"><span className="text-accent">—</span> <span><strong>Newsletter.</strong> Jika Anda berlangganan, alamat email Anda dikirim ke dan disimpan oleh Buttondown, penyedia layanan newsletter kami, bukan oleh server Nagrog. Kami mengirim email konfirmasi sebelum Anda terdaftar, dan setiap email memuat tautan berhenti berlangganan. Buttondown menerapkan kebijakan privasinya sendiri.</span></li>
+              <li className="flex gap-3"><span className="text-accent">—</span> <span><strong>Newsletter.</strong> Jika Anda berlangganan, alamat email Anda dikirim ke dan disimpan oleh Buttondown, penyedia layanan newsletter kami, bukan oleh server Nagrog, dan server penyedia itu dapat berada di luar Indonesia. Kami mengirim email konfirmasi sebelum Anda terdaftar, dan setiap email memuat tautan berhenti berlangganan. Buttondown menerapkan kebijakan privasinya sendiri.</span></li>
               <li className="flex gap-3"><span className="text-accent">—</span> <span><strong>Analytics.</strong> Jika diaktifkan, kami memakai analytics tanpa cookie untuk menghitung jumlah kunjungan dan halaman populer. Data tidak dipakai untuk melacak Anda lintas situs.</span></li>
-              <li className="flex gap-3"><span className="text-accent">—</span> <span><strong>Tautan afiliasi.</strong> Saat Anda mengklik tautan afiliasi, situs mitra dapat memasang cookie atau mencatat kunjungan sesuai kebijakan mereka. Lihat <Link href="/affiliate-disclosure" className="link-underline text-accent">Pengungkapan Afiliasi</Link>.</span></li>
+              <li className="flex gap-3"><span className="text-accent">—</span> <span><strong>Font dari Google.</strong> Halaman kami memuat font dari layanan Google Fonts. Saat halaman dibuka, peramban Anda terhubung ke server Google sehingga alamat IP dan informasi peramban Anda dapat diterima Google sesuai kebijakan privasi mereka.</span></li>
+              <li className="flex gap-3"><span className="text-accent">—</span> <span><strong>Tautan afiliasi.</strong> Saat ini belum ada tautan afiliasi di artikel kami. Jika nanti ada, situs mitra dapat memasang cookie atau mencatat kunjungan sesuai kebijakan mereka, dan artikelnya akan ditandai. Lihat <Link href="/affiliate-disclosure" className="link-underline text-accent">Pengungkapan Afiliasi</Link>.</span></li>
               <li className="flex gap-3"><span className="text-accent">—</span> <span><strong>Email ke kami.</strong> Jika Anda menulis ke kami, kami menyimpan email tersebut selama diperlukan untuk membalasnya.</span></li>
             </ul>
           </div>
@@ -42,7 +43,7 @@ export default function PrivacyPage() {
             <h2 className="serif text-3xl font-bold mb-3">Cookie</h2>
             <p>
               Situs Nagrog sendiri tidak memasang cookie pelacak. Cookie hanya dapat berasal dari layanan pihak
-              ketiga yang Anda gunakan lewat situs ini, seperti formulir Buttondown dan situs mitra afiliasi.
+              ketiga yang Anda gunakan lewat situs ini, seperti Google Fonts, formulir Buttondown, dan (jika nanti ada) situs mitra afiliasi.
             </p>
           </div>
 
