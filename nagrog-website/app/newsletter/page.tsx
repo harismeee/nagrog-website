@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import Header from '@/components/Header';
-import SubstackEmbed from '@/components/SubstackEmbed';
+import NewsletterForm from '@/components/NewsletterForm';
 
 export const metadata = {
   title: 'Newsletter Nagrog',
@@ -47,7 +47,7 @@ export default function NewsletterPage() {
             </ul>
           </div>
           <div className="flex justify-center md:justify-end">
-            <SubstackEmbed width={480} height={320} className="shadow-2xl" />
+            <NewsletterForm />
           </div>
         </div>
       </section>
@@ -94,7 +94,7 @@ export default function NewsletterPage() {
           Subscribe sekarang untuk dapat kabar terbaru dari Nagrog.
         </p>
         <div className="flex justify-center">
-          <SubstackEmbed width={480} height={320} />
+          <NewsletterForm />
         </div>
       </section>
     </main>

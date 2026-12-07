@@ -3,7 +3,13 @@ export const SITE = {
   name: 'Nagrog Corp',
   url: 'https://nagrog.com',
   contactEmail: 'harismwd@gmail.com',
-  updated: '6 Desember 2026',
+  updated: '7 Desember 2026',
+};
+
+// Newsletter lewat Buttondown. Isi username setelah akun dibuat (buttondown.com/<username>).
+// Selama kosong, formulir tidak tampil dan pengunjung melihat pemberitahuan singkat.
+export const NEWSLETTER = {
+  buttondownUsername: '',
 };
 
 // Analytics tanpa cookie (Umami). Biarkan kosong untuk menonaktifkan.

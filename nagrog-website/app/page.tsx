@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import SubstackEmbed from '@/components/SubstackEmbed';
+import NewsletterForm from '@/components/NewsletterForm';
 import { getAllArticles } from '@/lib/articles';
 import type { Metadata } from 'next';
 
@@ -146,7 +146,7 @@ export default function Home() {
             </Link>
           </div>
           <div className="flex justify-center md:justify-end">
-            <SubstackEmbed width={480} height={320} className="shadow-2xl" />
+            <NewsletterForm />
           </div>
         </div>
       </section>
@@ -191,7 +191,6 @@ export default function Home() {
             <h4 className="mono text-[10px] uppercase tracking-widest text-paper/40 mb-3">Subscribe</h4>
             <ul className="space-y-2 serif">
               <li><Link href="/newsletter" className="link-underline">Newsletter (gratis)</Link></li>
-              <li><a href="https://nagrog.substack.com" className="link-underline" target="_blank" rel="noopener noreferrer">Baca di Substack</a></li>
             </ul>
           </div>
           <div>

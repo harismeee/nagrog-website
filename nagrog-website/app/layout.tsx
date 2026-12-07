@@ -46,7 +46,6 @@ const organizationSchema = {
   url: 'https://nagrog.com',
   logo: { '@type': 'ImageObject', url: 'https://nagrog.com/logo.png' },
   description: 'Media company Indonesia — artikel, magazine, komik, dan game concept yang dibuat dengan AI agent.',
-  sameAs: ['https://nagrog.substack.com'],
 };
 
 const websiteSchema = {

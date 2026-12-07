@@ -2,7 +2,7 @@
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import type { Metadata } from 'next';
-import SubstackEmbed from '@/components/SubstackEmbed';
+import NewsletterForm from '@/components/NewsletterForm';
 
 export async function generateStaticParams() {
   return getAllArticleSlugs().map(slug => ({ slug }));
@@ -190,7 +190,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           <h2 className="serif text-4xl md:text-5xl font-bold mb-6">
             Dapatkan artikel terbaru Nagrog lewat newsletter.
           </h2>
-          <SubstackEmbed width={480} height={320} className="shadow-2xl" />
+          <NewsletterForm />
         </div>
       </section>
     </main>
