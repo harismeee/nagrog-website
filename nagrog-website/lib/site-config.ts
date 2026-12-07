@@ -15,6 +15,6 @@ export const NEWSLETTER = {
 // Analytics tanpa cookie (Umami). Biarkan kosong untuk menonaktifkan.
 // Isi websiteId dari dashboard Umami setelah situs didaftarkan, lalu deploy ulang.
 export const ANALYTICS = {
-  umamiWebsiteId: '',
+  umamiWebsiteId: 'f1f07ab0-3e71-48e3-b71e-c06dbc9f62b9',
   umamiScriptUrl: 'https://cloud.umami.is/script.js',
 };
