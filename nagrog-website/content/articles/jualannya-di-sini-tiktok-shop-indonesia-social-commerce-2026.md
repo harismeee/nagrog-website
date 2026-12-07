@@ -79,3 +79,8 @@ Berdasarkan riset ekosistem live commerce Indonesia, berikut tools yang paling b
 ---
 
 What remains true after the ban, the merger, and the relaunch is that the consumer behavior that made TikTok Shop successful in Indonesia — the integration of entertainment, social proof, and frictionless purchase — is not going to reverse. The behavioral shift is durable. The competitive and regulatory frameworks through which it is channeled remain genuinely unsettled, and Indonesia's choices in navigating that settlement will set terms not just for its own digital economy but for the larger Southeast Asian market that watches, and often follows, what the region's largest consumer market does.
+
+
+---
+
+*Berjualan di TikTok Shop sendiri? Hitung dulu potongannya di [Cara Jualan di TikTok Shop 2026: Biaya, Komisi & Untung Bersih](/articles/biaya-jualan-tiktok-shop-2026).*
