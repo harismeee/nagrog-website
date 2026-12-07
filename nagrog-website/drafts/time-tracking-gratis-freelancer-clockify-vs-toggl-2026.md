@@ -37,10 +37,10 @@ Freelancer yang menagih per jam atau per proyek biasanya perlu catatan waktu yan
 | Batas pengguna gratis | Tabel: hingga 5 pengguna; FAQ: undang hingga 4 orang (tidak konsisten di halaman) | Tabel: "limited number of users"; FAQ: hingga 3 pengguna |
 | Fitur gratis yang disebut | Pelacakan tanpa batas, timesheet, kalender, auto tracker, aplikasi mobile dan desktop, Pomodoro, laporan, proyek tanpa batas | Timer manual dan real-time, integrasi kalender, tugas, board, estimasi tugas, Toggl AI, laporan tingkat pribadi |
 | Batasan gratis yang disebut | Laporan 1 bulan data, ekspor PDF saja, API 30 permintaan per jam, 3 webhook, hanya proyek publik; tanpa tarif tagihan, invoice, time off, approval, anggaran | Hanya laporan pribadi; tugas hanya bisa ditugaskan ke diri sendiri; tanpa tarif tagihan, timeline, laporan tim; ekspor CSV/XLSX/PDF tidak tercantum untuk Free |
-| Paket berbayar termurah | Basic: $3,99 per pengguna per bulan (tahunan) atau $4,99 (bulanan) | Starter: $9 per pengguna per bulan (tahunan) atau $12 (bulanan)* |
+| Paket berbayar termurah | Basic: $3,99 per pengguna per bulan (tahunan) atau $4,99 (bulanan) | Starter: $9 per pengguna per bulan (pilihan "Annual") atau $12 (pilihan "Monthly") |
 | Mata uang | USD (halaman menampilkan sesuai lokasi) | Tidak disebut; hanya tanda "$" |
 
-*Halaman Toggl tidak melabeli harga mana yang tahunan; kami mengasumsikan angka lebih rendah adalah tahunan karena tombol bertuliskan "Save up to 33% a year". Tanggal cek: 7 Desember 2026. Semua harga dalam USD sebagaimana tertulis di halaman dan tidak kami konversi ke rupiah.
+Pada halaman Toggl, harga $9 dan $16 muncul saat pilihan "Annual" aktif, dan $12 serta $24 saat pilihan "Monthly" aktif. Tanggal cek: 7 Desember 2026. Semua harga dalam USD sebagaimana tertulis di halaman dan tidak kami konversi ke rupiah.
 
 ## Paket gratis Clockify
 
@@ -58,7 +58,7 @@ Paket Free Toggl Track mencakup timer manual dan real-time, integrasi kalender, 
 
 Batas pengguna ditulis "limited number of users" di tabel, dan FAQ menyebut hingga 3 pengguna. Halaman tidak mencantumkan ekspor CSV/XLSX/PDF untuk paket Free, tetapi kami tidak bisa memastikan apakah itu berarti tidak ada atau hanya tidak dicantumkan.
 
-Paket berbayar: Starter ($9 atau $12 per pengguna per bulan) dan Premium ($16 atau $24); Enterprise tanpa harga terbuka. Halaman tidak menyebut mata uang, jadi kami tidak bisa memastikan angka itu USD.
+Paket berbayar: Starter ($9 per pengguna per bulan jika tahunan, $12 jika bulanan) dan Premium ($16 tahunan, $24 bulanan); Enterprise tanpa harga terbuka. Halaman hanya memakai tanda "$" tanpa menyebut mata uang, jadi kami tidak bisa memastikan angka itu USD.
 
 ## Siapa cocok memakai yang mana
 
@@ -75,7 +75,7 @@ Setelah jam tercatat, langkah berikutnya biasanya menagih klien. Lihat [tools in
 
 - Kami belum menguji Clockify maupun Toggl Track: kecepatan, kemudahan pakai, akurasi pencatatan, dan kualitas aplikasi mobile belum kami nilai.
 - Mana yang benar antara 5 pengguna dan 4 undangan di Clockify.
-- Mata uang harga Toggl Track, dan label harga tahunan vs bulanan.
+- Mata uang harga Toggl Track (halaman hanya memakai tanda "$").
 - Ketersediaan ekspor di paket gratis Toggl Track.
 - Metode pembayaran, ketersediaan bahasa Indonesia, dan kebijakan privasi data kedua layanan.
 - Harga dan batas di atas bisa berubah; data per 7 Desember 2026.

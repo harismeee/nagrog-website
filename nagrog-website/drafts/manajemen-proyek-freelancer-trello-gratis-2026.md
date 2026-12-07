@@ -66,9 +66,9 @@ Jika Anda juga mencatat jam kerja per klien, bandingkan alat pencatat waktu di [
 | Batas file | 10 MB per file | 5 MB per file | 100 MB per file |
 | Penyimpanan total | Tanpa batas | 512 MB | Tanpa batas |
 | Tampilan | Papan (kanban) | Belum kami periksa | Daftar, papan, kalender |
-| Paket berbayar terendah | Standard US$5 per pengguna per bulan (tahunan) | Plus US$10 per kursi per bulan | Starter US$10,99 per pengguna per bulan (tahunan) |
+| Paket berbayar terendah | Standard US$5 per pengguna per bulan (tahunan) | Plus US$10 per kursi per bulan (tahunan) | Starter US$10,99 per pengguna per bulan (tahunan) |
 
-Sumber: trello.com/pricing, notion.com/pricing, asana.com/pricing. Harga Asana bulanan tercantum US$13,49 untuk Starter. Notion hanya menulis "hemat hingga 20% dengan tahunan" tanpa harga tahunan per kursi.
+Sumber: trello.com/pricing, notion.com/pricing, asana.com/pricing. Notion Plus berharga US$12 per kursi per bulan jika ditagih bulanan. Harga bulanan Asana Starter belum bisa kami konfirmasi.
 
 ## Siapa cocok memakai yang mana
 
@@ -85,4 +85,5 @@ Ini perbandingan berdasarkan data harga, bukan pengalaman memakai. Pilihan terba
 - Tampilan, fitur, dan batas pengguna Notion belum kami periksa; hanya harga dan batas penyimpanan paket gratis yang kami catat.
 - Kami belum memeriksa apakah alur di atas pas untuk tim lebih dari satu orang.
 - Alternatif lain selain Notion dan Asana belum kami cek.
+- Harga bulanan Asana Starter belum kami konfirmasi.
 - Harga dalam USD apa adanya dari halaman resmi; kami tidak mengonversi ke rupiah dan tidak membahas biaya tambahan seperti pajak.

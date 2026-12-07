@@ -14,3 +14,11 @@ Perubahan dari draf agen: tautan kasir di NAG-7 dibuang (kurang relevan); baris 
 Sebelum dipindah ke `content/articles` (setelah data Search Console 14 Des):
 1. Buka sendiri clockify.me/pricing, toggl.com/track/pricing, trello.com/pricing, notion.com/pricing, asana.com/pricing dan cek ulang semua angka (harga NAG-8 awalnya dibaca lewat ringkasan otomatis).
 2. Ubah `approved` ke true dan atur tanggal terbit akhir. Jangan terbit sekaligus dengan antrean lain.
+
+## Cek ulang langsung ke halaman resmi (7 Des 2026, dibuka di browser)
+- Trello: semua angka cocok (10 papan, 10 kolaborator, 10 MB per file, 250 command run, Standard US$5/US$6, Premium US$10/US$12,50, Enterprise US$17,50).
+- Notion: Free 5 MB per file dan 512 MB penyimpanan cocok; Plus US$10 (tahunan) / US$12 (bulanan) sekarang tercantum.
+- Asana: Personal (2 pengguna, 100 MB per file, tampilan daftar/papan/kalender) dan Starter US$10,99 tahunan cocok; harga bulanan belum terkonfirmasi, kalimatnya dihapus dari artikel.
+- Clockify: paket Free "hingga 5 pengguna", batas laporan 1 bulan, PDF saja, API 30/jam, 3 webhook, Basic US$3,99/US$4,99 cocok. Soal "4 undangan" di FAQ Clockify belum dicek ulang.
+- Toggl: Starter $9/$12 dan Premium $16/$24 sekarang terkonfirmasi (pilihan Annual vs Monthly di halaman); asumsi lama dihapus. Mata uang tetap hanya tanda "$".
+Cek ulang sekali lagi mendekati tanggal terbit.
