@@ -45,7 +45,7 @@ Credit underwriting has been transformed by AI in ways that are both commerciall
 
 In wealth management, AI has enabled a democratization of sophisticated investment analysis that was previously available only to institutional investors and ultra-high-net-worth individuals. Robo-advisory platforms now manage hundreds of billions of dollars in assets using AI-driven portfolio construction, tax-loss harvesting, and rebalancing algorithms that execute with a consistency and cost efficiency no human portfolio manager can match at scale. At the institutional end of the market, hedge funds and asset managers are deploying machine learning systems to identify trading signals in alternative data sources — satellite imagery as a proxy for retail traffic, shipping data as a leading indicator of [supply chain dynamics](/articles/invisible-architecture-ai-rebuilding-global-supply-chains-2026), earnings call transcript analysis for management sentiment — that are invisible to conventional fundamental analysis and give the funds deploying them a genuine informational edge.
 
-Untuk pembaca Indonesia yang ingin merasakan langsung manfaat robo-advisory, [Bibit](https://bibit.id/) dan [Ajaib](https://ajaib.co.id/) adalah dua platform terdepan yang menerapkan prinsip portfolio AI ini di pasar reksa dana dan saham domestik — dengan minimum investasi mulai Rp 100.000.
+Untuk pembaca Indonesia yang ingin melihat contoh robo-advisory, [Bibit](https://bibit.id/) dan [Ajaib](https://ajaib.co.id/) adalah dua contoh platform yang menyediakan produk reksa dana dan saham domestik. Penyebutan ini bukan rekomendasi. Investasi mengandung risiko, nilainya bisa naik maupun turun, dan tulisan ini bukan nasihat investasi. Pastikan platform dan produk yang Anda pilih berizin dan diawasi OJK, dan periksa syarat serta biayanya di situs resmi masing-masing.
 
 Customer service is the AI application most retail banking customers encounter directly, through the AI-powered chatbots and virtual assistants that have replaced or supplemented human agents across banking, insurance, and payment platforms. The best of these — built on large language model foundations with financial domain fine-tuning and secure access to account data — can handle a genuinely broad range of customer needs: explaining account charges, initiating transfers, answering product questions, and providing personalized financial guidance. The spread between the best and worst AI customer service implementations has itself become a competitive differentiator, as consumers have grown sophisticated about distinguishing institutions that deploy AI as a genuine service improvement from those using it primarily as a cost-cutting measure.
 
@@ -71,13 +71,15 @@ For consumers navigating this competitive landscape, the practical implications 
 
 ---
 
-> **Rekomendasi untuk Memahami AI & Finance Lebih Dalam**
+> **Bacaan dan Contoh untuk Memahami AI & Finance Lebih Dalam**
 >
-> - **Investasi Reksa Dana AI-Driven:** [Bibit](https://bibit.id/) — robo-advisory portofolio berbasis tujuan keuangan
-> - **Investasi Saham:** [Ajaib](https://ajaib.co.id/) — platform saham untuk investor ritel Indonesia
+> - **Contoh platform reksa dana:** [Bibit](https://bibit.id/), robo-advisory portofolio berbasis tujuan keuangan (bukan rekomendasi)
+> - **Contoh platform saham:** [Ajaib](https://ajaib.co.id/), platform saham untuk investor ritel Indonesia (bukan rekomendasi)
 > - **Kursus AI in Finance:** [AI & Machine Learning for Finance di Udemy](https://www.udemy.com/topic/finance/)
 > - **Buku Rekomendasi:** *The Age of Surveillance Capitalism* di Tokopedia — konteks kritis adopsi AI di industri keuangan
 > - **Buku Praktis:** *Prediction Machines* (Agrawal et al.) di Amazon — framework ekonomi AI untuk bisnis
+>
+> *Bukan nasihat investasi. Investasi mengandung risiko; pastikan produk dan platform berizin OJK.*
 
 
 ---

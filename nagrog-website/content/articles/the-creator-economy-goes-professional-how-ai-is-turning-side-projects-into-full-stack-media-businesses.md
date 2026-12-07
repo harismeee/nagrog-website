@@ -22,7 +22,7 @@ faq:
   - question: "How does Opus Clip work for video content creators?"
     answer: "Opus Clip uses AI to automatically identify the most engaging 30-90 second clips from long-form video content, adds captions, and formats them for TikTok, YouTube Shorts, and Instagram Reels. Creators report cutting video production time from 8 hours to 2 hours per video. It processes over 2 million videos monthly."
   - question: "What hosting is best for a creator website in Indonesia 2026?"
-    answer: "Niagahoster and IDCloudhost are the top Indonesian hosting providers, offering 30%+ affiliate commissions and local payment options (transfer bank, GoPay, OVO). Both support WordPress and Next.js. Niagahoster has strong 24/7 Indonesian-language support; IDCloudhost offers better pricing for VPS if you need AI workloads."
+    answer: "Niagahoster and IDCloudhost are two Indonesian hosting providers. Compare current plans, pricing, and support on their official sites before choosing."
 ---
 
 The creator economy reached 50 million active participants globally by 2024. But the next shift isn't about more creators — it's about the small fraction who are using AI to operate at the scale of media companies, with team sizes that would have been unthinkable five years ago.
@@ -53,7 +53,7 @@ The economic model that has emerged for the AI-enabled professional creator is m
 | [Canva Pro](https://www.canva.com/pro/) | Desain visual konten | $12.99/bln | Desain thumbnail, grafis, brand kit |
 | [Udemy Creator Masterclass](https://www.udemy.com/courses/search/?src=ukw&q=youtube+creator+content+strategy+2026) | Skill upgrade video/newsletter | One-time | Mulai membangun sistem konten |
 
-> **Rekomendasi:** [Niagahoster](https://www.niagahoster.co.id/) untuk newsletter + website — komisi 30%+ recurring, support bahasa Indonesia 24/7.
+> **Catatan:** [Niagahoster](https://www.niagahoster.co.id/) adalah salah satu pilihan hosting Indonesia untuk newsletter dan website. Bandingkan paket dan harga terkini di situs resminya.
 
 **Setup Produksi Video & Podcast:**
 - Ring Light LED Profesional (Shopee) — pencahayaan studio under Rp 300k

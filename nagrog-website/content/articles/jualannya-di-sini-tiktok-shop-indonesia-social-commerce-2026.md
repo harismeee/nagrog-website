@@ -74,7 +74,7 @@ Berdasarkan riset ekosistem live commerce Indonesia, berikut tools yang paling b
 | Thermal Label Printer | Tokopedia | Efisiensi packing order massal | [Lihat di Tokopedia →](https://tokopedia.com/search?q=thermal+printer+label+pengiriman+UMKM) |
 | Kursus TikTok & Social Commerce | Udemy | Strategi live selling & konversi | [Lihat di Udemy →](https://www.udemy.com/courses/search/?q=tiktok+marketing+social+commerce) |
 
-*Semua link mengandung UTM tracking nagrog. Harga dan ketersediaan dapat berubah.*
+*Harga dan ketersediaan dapat berubah.*
 
 ---
 
