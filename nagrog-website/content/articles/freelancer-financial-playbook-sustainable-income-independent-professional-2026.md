@@ -56,6 +56,8 @@ Sumber utama: Coretaxpedia DJP, "Penghasilan dari pekerjaan bebas", diperbarui 1
 
 **PPh Final 0,5% untuk UMKM tidak otomatis berlaku untuk freelancer.** Menurut FAQ resmi DJP tentang PP Nomor 20 Tahun 2026, penghasilan dari jasa sehubungan pekerjaan bebas tidak termasuk penghasilan usaha yang dikenai PPh Final 0,5%, dan ini juga berlaku untuk influencer, content creator, dan profesi sejenis. Untuk kegiatan digital, yang menentukan adalah karakteristik penghasilannya. Dicek 7 Des 2026 di pajak.go.id (FAQ PP Nomor 20 Tahun 2026, pertanyaan 13 sampai 18). Jika ragu apakah penghasilan Anda termasuk pekerjaan bebas atau usaha, tanyakan ke KPP atau konsultan pajak.
 
+Satu hal lagi dari FAQ yang sama (pertanyaan 28 dan 31): penghasilan dari usaha dan dari pekerjaan bebas sama-sama dihitung dalam batas peredaran bruto Rp4,8 miliar per tahun, tetapi hanya peredaran dari kegiatan usaha yang menjadi dasar pengenaan PPh Final 0,5%. Gaji dan dividen tidak dihitung.
+
 Soal PPh 21/23 untuk freelancer dan cara lapor SPT: tidak kami bahas di sini karena belum diverifikasi.
 
 ### 3B. Aturan Amerika Serikat (hanya bila Anda wajib pajak AS)
