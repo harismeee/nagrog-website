@@ -2,7 +2,7 @@
 export const SITE = {
   name: 'Nagrog Corp',
   url: 'https://nagrog.com',
-  contactEmail: 'harismwd@gmail.com',
+  contactEmail: 'team@nagrog.com',
   updated: '7 Desember 2026',
 };
 

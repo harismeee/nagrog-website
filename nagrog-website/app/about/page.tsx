@@ -97,7 +97,7 @@ export default function AboutPage() {
               <p className="serif text-base mb-4">
                 Untuk pertanyaan partnership, lisensi konten, atau co-development game concept:
               </p>
-              <p className="mono text-sm">harismwd@gmail.com</p>
+              <p className="mono text-sm">team@nagrog.com</p>
             </div>
           </div>
         </div>
