@@ -9,7 +9,7 @@ export const SITE = {
 // Newsletter lewat Buttondown. Isi username setelah akun dibuat (buttondown.com/<username>).
 // Selama kosong, formulir tidak tampil dan pengunjung melihat pemberitahuan singkat.
 export const NEWSLETTER = {
-  buttondownUsername: '',
+  buttondownUsername: 'nagrog',
 };
 
 // Analytics tanpa cookie (Umami). Biarkan kosong untuk menonaktifkan.
