@@ -23,3 +23,9 @@ Dicek langsung di halaman resmi, 7 Des 2026. Belum ada alat yang kami uji sendir
 ## Keputusan untuk Haris
 1. Cukup 3 kandidat (Zoho Inventory, Sortly, Google Sheets) atau tambah BigSeller setelah Haris login dan memastikan paket gratisnya?
 2. Sudut artikel: "mencatat stok manual yang rapi" (Sheets + dua aplikasi) lebih jujur daripada klaim sinkron marketplace. Setuju?
+
+## Cek ulang langsung di Chrome (14 Des 2026, 14 Dec 2026 14.42 WIB)
+Dibuka langsung di browser Chrome, bukan lewat ringkasan.
+- Zoho Inventory (zoho.com/inventory/pricing): cocok. Free: 50 pesanan, 1 pengguna, 2 lokasi, composite items, dropshipment, backordering. Standard Rp 448.500 per organisasi per bulan (ditagih tahunan, belum termasuk pajak lokal): 500 pesanan, 2 pengguna, 2 lokasi. FAQ: uji coba 14 hari lalu bisa lanjut paket gratis. Tambahan: Professional Rp 1.138.500, Premium Rp 1.828.500.
+- Sortly (sortly.com/pricing): cocok. Free: 100 unique items, 1 user license, 2 active jobs; Advanced US$24/bulan (ditagih US$288/tahun), 500 item, 2 user, 5 active jobs; diskon 50% hanya tahun pertama.
+Tidak ada selisih.
