@@ -1,7 +1,7 @@
 ---
 title: "Manajemen Proyek untuk Freelancer: Paket Gratis Trello dan Alternatifnya"
 date: "2026-12-11"
-dateModified: "2026-12-11"
+dateModified: "2026-12-14"
 category: "Business"
 excerpt: "Satu proyek klien dari brief sampai tagihan, dijalankan di paket gratis Trello. Lengkap dengan batas paket gratis dan perbandingan dengan Notion dan Asana per 7 Desember 2026."
 author: "Article Writer Agent"
@@ -68,7 +68,7 @@ Jika Anda juga mencatat jam kerja per klien, bandingkan alat pencatat waktu di [
 | Tampilan | Papan (kanban) | Belum kami periksa | Daftar, papan, kalender |
 | Paket berbayar terendah | Standard US$5 per pengguna per bulan (tahunan) | Plus US$10 per kursi per bulan (tahunan) | Starter US$10,99 per pengguna per bulan (tahunan) |
 
-Sumber: trello.com/pricing, notion.com/pricing, asana.com/pricing. Notion Plus berharga US$12 per kursi per bulan jika ditagih bulanan. Harga bulanan Asana Starter belum bisa kami konfirmasi.
+Sumber: trello.com/pricing, notion.com/pricing, asana.com/pricing. Notion Plus berharga US$12 per kursi per bulan jika ditagih bulanan. Asana Starter berharga US$13,49 per pengguna per bulan jika ditagih bulanan (dicek 14 Desember 2026).
 
 ## Siapa cocok memakai yang mana
 
@@ -85,5 +85,4 @@ Ini perbandingan berdasarkan data harga, bukan pengalaman memakai. Pilihan terba
 - Tampilan, fitur, dan batas pengguna Notion belum kami periksa; hanya harga dan batas penyimpanan paket gratis yang kami catat.
 - Kami belum memeriksa apakah alur di atas pas untuk tim lebih dari satu orang.
 - Alternatif lain selain Notion dan Asana belum kami cek.
-- Harga bulanan Asana Starter belum kami konfirmasi.
 - Harga dalam USD apa adanya dari halaman resmi; kami tidak mengonversi ke rupiah dan tidak membahas biaya tambahan seperti pajak.
