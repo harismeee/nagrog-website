@@ -22,3 +22,12 @@ Sebelum dipindah ke `content/articles` (setelah data Search Console 14 Des):
 - Clockify: paket Free "hingga 5 pengguna", batas laporan 1 bulan, PDF saja, API 30/jam, 3 webhook, Basic US$3,99/US$4,99 cocok. Soal "4 undangan" di FAQ Clockify belum dicek ulang.
 - Toggl: Starter $9/$12 dan Premium $16/$24 sekarang terkonfirmasi (pilihan Annual vs Monthly di halaman); asumsi lama dihapus. Mata uang tetap hanya tanda "$".
 Cek ulang sekali lagi mendekati tanggal terbit.
+
+## Cek ulang langsung di Chrome (14 Des 2026, 14 Dec 2026 14.42 WIB)
+Semua halaman dibuka langsung di browser Chrome, bukan lewat ringkasan.
+- Trello (trello.com/pricing): semua angka cocok dengan draf (Free hingga 10 kolaborator dan 10 papan per Workspace, 10 MB per file, 250 command run; Standard US$5 tahunan / US$6 bulanan; Premium US$10 / US$12,50; Enterprise US$17,50).
+- Notion (notion.com/pricing): cocok. Free: file hingga 5 MB, penyimpanan 512 MB. Plus US$10 (Pay yearly) / US$12 (Pay monthly). Tambahan: Business US$20 / US$24.
+- Asana (asana.com/pricing): Personal (2 pengguna, 100 MB per file) cocok. SELISIH: harga bulanan Starter sekarang terkonfirmasi US$13,49 per pengguna per bulan (tahunan US$10,99). Draf masih menulis 'belum bisa dikonfirmasi'; kalimat itu bisa diganti.
+- Clockify (clockify.me/pricing): Free 'hingga 5 pengguna' di tabel, laporan 1 bulan, PDF saja, API 30/jam, 3 webhook; Basic US$3,99 tahunan / US$4,99 bulanan cocok. FAQ 4 undangan DICEK: FAQ masih menulis 'invite up to 4 people for free' sementara tabel 'up to 5 users'. Ketidakkonsistenan di halaman tetap ada, penjelasannya belum ada.
+- Toggl (toggl.com/pricing): cocok. Starter US$9 (Annual) / US$12 (Monthly); Premium US$16 / US$24; FAQ 'free for teams: up to 3 users'. Mata uang: halaman hanya memakai tanda $, tetap tidak menyebut USD.
+Catatan: artikel Clockify vs Toggl (10 Des), manajemen proyek (11 Des) dan stok (12 Des) sudah tayang di main; temuan di atas hanya perlu diterapkan bila artikel diperbarui.
